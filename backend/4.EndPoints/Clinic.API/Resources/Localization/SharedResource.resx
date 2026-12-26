@@ -1,0 +1,1912 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="api.success" xml:space="preserve">
+    <value>عملیات با موفقیت انجام شد.</value>
+  </data>
+  <data name="api.created" xml:space="preserve">
+    <value>با موفقیت ایجاد شد.</value>
+  </data>
+  <data name="api.unauthorized" xml:space="preserve">
+    <value>احراز هویت لازم است یا توکن منقضی شده است.</value>
+  </data>
+  <data name="api.forbidden" xml:space="preserve">
+    <value>شما به این بخش دسترسی ندارید.</value>
+  </data>
+  <data name="api.invalidModel" xml:space="preserve">
+    <value>اطلاعات ارسالی معتبر نیست.</value>
+  </data>
+  <data name="api.invalidRequest" xml:space="preserve">
+    <value>درخواست ارسالی معتبر نیست.</value>
+  </data>
+  <data name="api.unexpected" xml:space="preserve">
+    <value>خطای غیرمنتظره‌ای در سرور رخ داد. لطفاً بعداً تلاش کنید.</value>
+  </data>
+  <data name="api.rateLimited" xml:space="preserve">
+    <value>تعداد درخواست‌های شما بیش از حد مجاز است. لطفاً چند لحظه بعد تلاش کنید.</value>
+  </data>
+  <data name="auth.invalidCredentials" xml:space="preserve">
+    <value>ایمیل یا رمز عبور نادرست است.</value>
+  </data>
+  <data name="auth.accountUnavailable" xml:space="preserve">
+    <value>حساب کاربری در دسترس نیست.</value>
+  </data>
+  <data name="auth.sessionInvalid" xml:space="preserve">
+    <value>نشست شما معتبر نیست. لطفاً دوباره وارد شوید.</value>
+  </data>
+  <data name="auth.sessionRevoked" xml:space="preserve">
+    <value>نشست شما باطل شده است. لطفاً دوباره وارد شوید.</value>
+  </data>
+  <data name="auth.sessionExpired" xml:space="preserve">
+    <value>نشست شما منقضی شده است. لطفاً دوباره وارد شوید.</value>
+  </data>
+  <data name="auth.invalidOtpPurpose" xml:space="preserve">
+    <value>هدف کد یک‌بارمصرف نامعتبر است.</value>
+  </data>
+  <data name="auth.mobileInvalid" xml:space="preserve">
+    <value>شمارهٔ موبایل معتبر نیست. نمونهٔ درست: ۰۹۱۲۳۴۵۶۷۸۹</value>
+  </data>
+  <data name="auth.userNotFound" xml:space="preserve">
+    <value>کاربر پیدا نشد.</value>
+  </data>
+  <data name="auth.userNotIdentified" xml:space="preserve">
+    <value>کاربر شناسایی نشد.</value>
+  </data>
+  <data name="auth.invalidCode" xml:space="preserve">
+    <value>کد تأیید نادرست است.</value>
+  </data>
+  <data name="auth.invalidCodeWithAttempts" xml:space="preserve">
+    <value>کد تأیید نادرست است. ({0} تلاش باقی مانده است.)</value>
+  </data>
+  <data name="auth.codeRequired" xml:space="preserve">
+    <value>کد تأیید را وارد کنید.</value>
+  </data>
+  <data name="auth.noCodeRequested" xml:space="preserve">
+    <value>کدی برای این شماره ثبت نشده است. لطفاً دوباره درخواست دهید.</value>
+  </data>
+  <data name="auth.codeExpired" xml:space="preserve">
+    <value>کد تأیید منقضی شده است. لطفاً دوباره درخواست دهید.</value>
+  </data>
+  <data name="auth.tooManyAttempts" xml:space="preserve">
+    <value>تعداد تلاش‌های ناموفق بیش از حد مجاز است. لطفاً کد تازه درخواست دهید.</value>
+  </data>
+  <data name="auth.codeAlreadyUsed" xml:space="preserve">
+    <value>این کد قبلاً استفاده شده است. لطفاً کد تازه درخواست دهید.</value>
+  </data>
+  <data name="auth.accountDisabled" xml:space="preserve">
+    <value>حساب کاربری شما غیرفعال است. با پشتیبانی تماس بگیرید.</value>
+  </data>
+  <data name="auth.profileAlreadyCompleted" xml:space="preserve">
+    <value>پروفایل شما قبلاً تکمیل شده است.</value>
+  </data>
+  <data name="auth.roleNotAllowed" xml:space="preserve">
+    <value>نقش انتخاب‌شده مجاز نیست.</value>
+  </data>
+  <data name="auth.roleAlreadyActive" xml:space="preserve">
+    <value>این نقش قبلاً برای شما فعال است.</value>
+  </data>
+  <data name="auth.rolePendingApproval" xml:space="preserve">
+    <value>درخواست این نقش در انتظار تأیید ادمین است.</value>
+  </data>
+  <data name="auth.roleInactive" xml:space="preserve">
+    <value>این نقش غیرفعال شده و فقط ادمین می‌تواند آن را فعال کند.</value>
+  </data>
+  <data name="auth.sensitiveOwnerInvalid" xml:space="preserve">
+    <value>مالک درخواست نامعتبر است.</value>
+  </data>
+  <data name="auth.sensitiveFieldNotAllowed" xml:space="preserve">
+    <value>فیلد درخواستی برای تغییر حساس مجاز نیست.</value>
+  </data>
+  <data name="auth.sensitiveAlreadyReviewed" xml:space="preserve">
+    <value>این درخواست قبلاً بررسی شده است.</value>
+  </data>
+  <data name="auth.validation.emailRequired" xml:space="preserve">
+    <value>ایمیل الزامی است.</value>
+  </data>
+  <data name="auth.validation.emailMaxLength" xml:space="preserve">
+    <value>ایمیل نمی‌تواند بیش از ۲۵۶ کاراکتر باشد.</value>
+  </data>
+  <data name="auth.validation.emailInvalid" xml:space="preserve">
+    <value>قالب ایمیل معتبر نیست.</value>
+  </data>
+  <data name="auth.validation.passwordRequired" xml:space="preserve">
+    <value>رمز عبور الزامی است.</value>
+  </data>
+  <data name="auth.validation.passwordMinLength" xml:space="preserve">
+    <value>رمز عبور باید حداقل ۸ کاراکتر باشد.</value>
+  </data>
+  <data name="auth.validation.passwordMaxLength" xml:space="preserve">
+    <value>رمز عبور نمی‌تواند بیش از ۱۲۸ کاراکتر باشد.</value>
+  </data>
+  <data name="auth.validation.refreshTokenRequired" xml:space="preserve">
+    <value>توکن تازه‌سازی الزامی است.</value>
+  </data>
+  <data name="auth.validation.refreshTokenInvalid" xml:space="preserve">
+    <value>توکن تازه‌سازی معتبر نیست.</value>
+  </data>
+  <data name="auth.validation.mobileRequired" xml:space="preserve">
+    <value>شمارهٔ موبایل الزامی است.</value>
+  </data>
+  <data name="auth.validation.mobileInvalid" xml:space="preserve">
+    <value>شمارهٔ موبایل معتبر نیست.</value>
+  </data>
+  <data name="auth.validation.purposeInvalid" xml:space="preserve">
+    <value>هدف درخواست معتبر نیست.</value>
+  </data>
+  <data name="auth.validation.codeRequired" xml:space="preserve">
+    <value>کد تأیید الزامی است.</value>
+  </data>
+  <data name="auth.validation.codeInvalid" xml:space="preserve">
+    <value>کد تأیید معتبر نیست.</value>
+  </data>
+  <data name="auth.validation.roleRequired" xml:space="preserve">
+    <value>انتخاب نقش الزامی است.</value>
+  </data>
+  <data name="auth.validation.roleInvalid" xml:space="preserve">
+    <value>نقش معتبر نیست.</value>
+  </data>
+  <data name="auth.validation.fullNameRequired" xml:space="preserve">
+    <value>نام و نام خانوادگی الزامی است.</value>
+  </data>
+  <data name="auth.validation.fullNameMinLength" xml:space="preserve">
+    <value>نام و نام خانوادگی باید حداقل ۳ کاراکتر باشد.</value>
+  </data>
+  <data name="auth.validation.fullNameMaxLength" xml:space="preserve">
+    <value>نام و نام خانوادگی حداکثر ۲۰۰ کاراکتر است.</value>
+  </data>
+  <data name="auth.validation.fieldRequired" xml:space="preserve">
+    <value>انتخاب فیلد الزامی است.</value>
+  </data>
+  <data name="auth.validation.fieldInvalid" xml:space="preserve">
+    <value>فیلد معتبر نیست.</value>
+  </data>
+  <data name="auth.validation.newValueRequired" xml:space="preserve">
+    <value>مقدار جدید الزامی است.</value>
+  </data>
+  <data name="auth.validation.newValueMaxLength" xml:space="preserve">
+    <value>مقدار جدید حداکثر ۵۰۰ کاراکتر است.</value>
+  </data>
+  <data name="auth.otpSent" xml:space="preserve">
+    <value>کد تأیید ارسال شد.</value>
+  </data>
+  <data name="auth.loginSuccess" xml:space="preserve">
+    <value>ورود با موفقیت انجام شد.</value>
+  </data>
+  <data name="auth.logoutSuccess" xml:space="preserve">
+    <value>از حساب خارج شدید.</value>
+  </data>
+  <data name="auth.profileUpdated" xml:space="preserve">
+    <value>پروفایل به‌روزرسانی شد.</value>
+  </data>
+  <data name="auth.profileCompleted" xml:space="preserve">
+    <value>پروفایل شما تکمیل شد.</value>
+  </data>
+  <data name="auth.sensitiveChangeSubmitted" xml:space="preserve">
+    <value>درخواست شما ثبت شد و در صف تأیید است.</value>
+  </data>
+  <data name="validation.textMinLength" xml:space="preserve">
+    <value>{0} باید حداقل {1} کاراکتر باشد.</value>
+  </data>
+  <data name="validation.textMaxLength" xml:space="preserve">
+    <value>{0} حداکثر {1} کاراکتر است.</value>
+  </data>
+  <data name="validation.valueMaxLength" xml:space="preserve">
+    <value>مقدار واردشده حداکثر {0} کاراکتر است.</value>
+  </data>
+  <data name="company.field.name" xml:space="preserve">
+    <value>نام شرکت</value>
+  </data>
+  <data name="company.field.projectTitle" xml:space="preserve">
+    <value>عنوان پروژه</value>
+  </data>
+  <data name="company.validation.industryInvalid" xml:space="preserve">
+    <value>گروه صنعت شرکت نامعتبر است.</value>
+  </data>
+  <data name="company.validation.ownerInvalid" xml:space="preserve">
+    <value>مالک شرکت نامعتبر است.</value>
+  </data>
+  <data name="company.validation.statusInvalid" xml:space="preserve">
+    <value>وضعیت شرکت نامعتبر است.</value>
+  </data>
+  <data name="company.validation.slugLength" xml:space="preserve">
+    <value>نشانی شرکت باید بین ۳ تا ۸۰ کاراکتر باشد.</value>
+  </data>
+  <data name="company.validation.slugChars" xml:space="preserve">
+    <value>نشانی شرکت فقط می‌تواند شامل حروف لاتین، رقم و خط تیره باشد.</value>
+  </data>
+  <data name="company.validation.staffInvalid" xml:space="preserve">
+    <value>شرکت یا کاربر نامعتبر است.</value>
+  </data>
+  <data name="company.validation.projectCompanyInvalid" xml:space="preserve">
+    <value>شرکت نامعتبر است.</value>
+  </data>
+  <data name="company.notFound" xml:space="preserve">
+    <value>شرکت موردنظر پیدا نشد.</value>
+  </data>
+  <data name="company.featuredNeedsVerify" xml:space="preserve">
+    <value>فقط شرکت تأییدشده را می‌توان به ویژه‌ها افزود.</value>
+  </data>
+  <data name="company.alreadyExists" xml:space="preserve">
+    <value>شما قبلاً یک شرکت ثبت کرده‌اید.</value>
+  </data>
+  <data name="company.slugTaken" xml:space="preserve">
+    <value>این نشانی شرکت قبلاً استفاده شده است.</value>
+  </data>
+  <data name="company.userNotFound" xml:space="preserve">
+    <value>کاربری با این مشخصات پیدا نشد.</value>
+  </data>
+  <data name="company.ownerCannotBeStaff" xml:space="preserve">
+    <value>مالک شرکت به‌عنوان کارمند قابل افزودن نیست.</value>
+  </data>
+  <data name="company.userAlreadyStaff" xml:space="preserve">
+    <value>این کاربر قبلاً کارمند شرکت است.</value>
+  </data>
+  <data name="company.staffLimit" xml:space="preserve">
+    <value>حداکثر {0} کارمند برای هر شرکت مجاز است.</value>
+  </data>
+  <data name="company.mobileOrEmailRequired" xml:space="preserve">
+    <value>شمارهٔ موبایل یا ایمیل کاربر الزامی است.</value>
+  </data>
+  <data name="company.userNotStaff" xml:space="preserve">
+    <value>این کاربر کارمند شرکت نیست.</value>
+  </data>
+  <data name="company.projectNotFound" xml:space="preserve">
+    <value>پروژهٔ موردنظر پیدا نشد.</value>
+  </data>
+  <data name="farm.field.name" xml:space="preserve">
+    <value>نام دامداری</value>
+  </data>
+  <data name="farm.notFound" xml:space="preserve">
+    <value>دامداری موردنظر پیدا نشد.</value>
+  </data>
+  <data name="farm.featuredNeedsActive" xml:space="preserve">
+    <value>فقط دامداری فعال را می‌توان به ویژه‌ها افزود.</value>
+  </data>
+  <data name="farm.forbidden" xml:space="preserve">
+    <value>به این دامداری دسترسی ندارید.</value>
+  </data>
+  <data name="farm.editForbidden" xml:space="preserve">
+    <value>اجازهٔ تغییر این دامداری را ندارید.</value>
+  </data>
+  <data name="farm.userNotFound" xml:space="preserve">
+    <value>کاربری با این مشخصات پیدا نشد.</value>
+  </data>
+  <data name="farm.memberAlready" xml:space="preserve">
+    <value>این کاربر قبلاً عضو دامداری است.</value>
+  </data>
+  <data name="farm.mobileOrEmailRequired" xml:space="preserve">
+    <value>شمارهٔ موبایل یا ایمیل کاربر الزامی است.</value>
+  </data>
+  <data name="farm.ownerCannotRemove" xml:space="preserve">
+    <value>مالک دامداری قابل حذف نیست.</value>
+  </data>
+  <data name="farm.userNotMember" xml:space="preserve">
+    <value>این کاربر عضو دامداری نیست.</value>
+  </data>
+  <data name="farm.validation.ownerInvalid" xml:space="preserve">
+    <value>مالک دامداری نامعتبر است.</value>
+  </data>
+  <data name="farm.validation.herdRange" xml:space="preserve">
+    <value>تعداد دام باید بین ۰ تا ۱٬۰۰۰٬۰۰۰ باشد.</value>
+  </data>
+  <data name="farm.validation.establishedYear" xml:space="preserve">
+    <value>سال تأسیس معتبر نیست.</value>
+  </data>
+  <data name="farm.validation.nameLength" xml:space="preserve">
+    <value>نام دامداری باید بین ۳ تا ۱۶۰ کاراکتر باشد.</value>
+  </data>
+  <data name="farm.validation.memberInvalid" xml:space="preserve">
+    <value>دامداری یا کاربر نامعتبر است.</value>
+  </data>
+  <data name="farm.validation.roleInvalid" xml:space="preserve">
+    <value>نقش عضو دامداری نامعتبر است.</value>
+  </data>
+  <data name="farm.validation.herdCountInvalid" xml:space="preserve">
+    <value>تعداد دام نامعتبر است.</value>
+  </data>
+  <data name="farm.validation.mortalityTooHigh" xml:space="preserve">
+    <value>تعداد تلفات نمی‌تواند از تعداد دام بیشتر باشد.</value>
+  </data>
+  <data name="farm.validation.milkNegative" xml:space="preserve">
+    <value>مقدار شیر نمی‌تواند منفی باشد.</value>
+  </data>
+  <data name="farm.validation.reportTitleLength" xml:space="preserve">
+    <value>عنوان گزارش باید بین ۳ تا ۲۰۰ کاراکتر باشد.</value>
+  </data>
+  <data name="farm.validation.historyScope" xml:space="preserve">
+    <value>دامنهٔ مشاهدهٔ تاریخچه باید managers یا members باشد.</value>
+  </data>
+  <data name="farm.historyVisibilitySaved" xml:space="preserve">
+    <value>دامنهٔ مشاهدهٔ تاریخچهٔ چک‌لیست ذخیره شد.</value>
+  </data>
+  <data name="company.created" xml:space="preserve">
+    <value>شرکت ثبت شد و در صف تأیید است.</value>
+  </data>
+  <data name="company.updated" xml:space="preserve">
+    <value>اطلاعات شرکت به‌روزرسانی شد.</value>
+  </data>
+  <data name="company.statusChanged" xml:space="preserve">
+    <value>وضعیت شرکت تغییر کرد.</value>
+  </data>
+  <data name="company.staffAdded" xml:space="preserve">
+    <value>کارمند به شرکت اضافه شد.</value>
+  </data>
+  <data name="company.staffRemoved" xml:space="preserve">
+    <value>کارمند از شرکت حذف شد.</value>
+  </data>
+  <data name="company.projectCreated" xml:space="preserve">
+    <value>پروژه ایجاد شد.</value>
+  </data>
+  <data name="company.projectUpdated" xml:space="preserve">
+    <value>پروژه به‌روزرسانی شد.</value>
+  </data>
+  <data name="farm.created" xml:space="preserve">
+    <value>دامداری ثبت شد.</value>
+  </data>
+  <data name="farm.updated" xml:space="preserve">
+    <value>دامداری به‌روزرسانی شد.</value>
+  </data>
+  <data name="farm.profileSaved" xml:space="preserve">
+    <value>پروفایل دامداری ذخیره شد.</value>
+  </data>
+  <data name="farm.statusChanged" xml:space="preserve">
+    <value>وضعیت دامداری تغییر کرد.</value>
+  </data>
+  <data name="farm.memberAdded" xml:space="preserve">
+    <value>عضو به دامداری اضافه شد.</value>
+  </data>
+  <data name="farm.memberRemoved" xml:space="preserve">
+    <value>عضو از دامداری حذف شد.</value>
+  </data>
+  <data name="farm.reportCreated" xml:space="preserve">
+    <value>گزارش ثبت شد.</value>
+  </data>
+  <data name="validation.textLengthRange" xml:space="preserve">
+    <value>{0} باید بین {1} تا {2} کاراکتر باشد.</value>
+  </data>
+  <data name="company.profileRequired" xml:space="preserve">
+    <value>ابتدا پروفایل شرکت را تکمیل کنید.</value>
+  </data>
+  <data name="product.field.title" xml:space="preserve">
+    <value>عنوان محصول</value>
+  </data>
+  <data name="product.field.unit" xml:space="preserve">
+    <value>واحد فروش</value>
+  </data>
+  <data name="product.validation.ownerInvalid" xml:space="preserve">
+    <value>شرکت مالک محصول نامعتبر است.</value>
+  </data>
+  <data name="product.validation.priceNegative" xml:space="preserve">
+    <value>قیمت محصول نمی‌تواند منفی باشد.</value>
+  </data>
+  <data name="product.validation.minOrderRange" xml:space="preserve">
+    <value>حداقل سفارش باید بین ۱ تا ۱۰۰۰۰۰ باشد.</value>
+  </data>
+  <data name="product.validation.discountRange" xml:space="preserve">
+    <value>درصد تخفیف باید بین ۰ تا ۹۰ باشد.</value>
+  </data>
+  <data name="product.validation.statusInvalid" xml:space="preserve">
+    <value>وضعیت محصول نامعتبر است.</value>
+  </data>
+  <data name="product.publishNeedsPrice" xml:space="preserve">
+    <value>محصول بدون قیمت قابل انتشار نیست.</value>
+  </data>
+  <data name="product.validation.slugInvalid" xml:space="preserve">
+    <value>اسلاگ محصول باید ۳ تا ۸۰ کاراکتر لاتین کوچک، رقم یا خط تیره باشد.</value>
+  </data>
+  <data name="product.notFound" xml:space="preserve">
+    <value>محصول موردنظر پیدا نشد.</value>
+  </data>
+  <data name="product.notOwned" xml:space="preserve">
+    <value>این محصول متعلق به شرکت شما نیست.</value>
+  </data>
+  <data name="product.slugTaken" xml:space="preserve">
+    <value>این اسلاگ محصول قبلاً استفاده شده است.</value>
+  </data>
+  <data name="product.companyNotFound" xml:space="preserve">
+    <value>شرکت متعلق به شما پیدا نشد.</value>
+  </data>
+  <data name="product.manufacturerNotFound" xml:space="preserve">
+    <value>شرکت سازندهٔ محصول پیدا نشد.</value>
+  </data>
+  <data name="product.unpublishedQuote" xml:space="preserve">
+    <value>برای محصول منتشرنشده نمی‌توان استعلام ثبت کرد.</value>
+  </data>
+  <data name="product.doc.notFound" xml:space="preserve">
+    <value>سند موردنظر پیدا نشد.</value>
+  </data>
+  <data name="product.doc.notOwned" xml:space="preserve">
+    <value>این سند متعلق به شرکت شما نیست.</value>
+  </data>
+  <data name="product.doc.invalid" xml:space="preserve">
+    <value>محصول یا فایل سند نامعتبر است.</value>
+  </data>
+  <data name="product.doc.titleLength" xml:space="preserve">
+    <value>عنوان سند باید بین ۱ تا ۱۶۰ کاراکتر باشد.</value>
+  </data>
+  <data name="product.docAccess.notFound" xml:space="preserve">
+    <value>درخواست دسترسی پیدا نشد.</value>
+  </data>
+  <data name="product.docAccess.reviewed" xml:space="preserve">
+    <value>این درخواست دسترسی قبلاً بررسی شده است.</value>
+  </data>
+  <data name="product.docAccess.decisionInvalid" xml:space="preserve">
+    <value>وضعیت بررسی‌شده باید approved یا rejected باشد.</value>
+  </data>
+  <data name="product.docAccess.notOwned" xml:space="preserve">
+    <value>این درخواست متعلق به محصولات شرکت شما نیست.</value>
+  </data>
+  <data name="product.docAccess.ownProduct" xml:space="preserve">
+    <value>این محصول متعلق به خود شماست و مستنداتش برایتان باز است.</value>
+  </data>
+  <data name="product.docAccess.pending" xml:space="preserve">
+    <value>درخواست شما در انتظار تأیید شرکت است.</value>
+  </data>
+  <data name="product.docAccess.alreadyApproved" xml:space="preserve">
+    <value>دسترسی شما به مستندات این محصول قبلاً تأیید شده است.</value>
+  </data>
+  <data name="product.docAccess.idsInvalid" xml:space="preserve">
+    <value>شناسه‌های درخواست دسترسی نامعتبر است.</value>
+  </data>
+  <data name="product.docAccess.noteMaxLength" xml:space="preserve">
+    <value>توضیح حداکثر ۵۰۰ کاراکتر است.</value>
+  </data>
+  <data name="product.quote.notFound" xml:space="preserve">
+    <value>استعلام موردنظر پیدا نشد.</value>
+  </data>
+  <data name="product.quote.notOwned" xml:space="preserve">
+    <value>این استعلام متعلق به شرکت شما نیست.</value>
+  </data>
+  <data name="product.quote.idsInvalid" xml:space="preserve">
+    <value>شناسه‌های استعلام نامعتبر است.</value>
+  </data>
+  <data name="product.quote.quantityPositive" xml:space="preserve">
+    <value>مقدار درخواستی باید بیشتر از صفر باشد.</value>
+  </data>
+  <data name="product.quote.alreadyAnswered" xml:space="preserve">
+    <value>این استعلام قبلاً پاسخ داده شده است.</value>
+  </data>
+  <data name="product.quote.priceNegative" xml:space="preserve">
+    <value>قیمت پیشنهادی نمی‌تواند منفی باشد.</value>
+  </data>
+  <data name="product.created" xml:space="preserve">
+    <value>محصول ایجاد شد.</value>
+  </data>
+  <data name="product.updated" xml:space="preserve">
+    <value>محصول به‌روزرسانی شد.</value>
+  </data>
+  <data name="product.statusChanged" xml:space="preserve">
+    <value>وضعیت محصول تغییر کرد.</value>
+  </data>
+  <data name="product.docAdded" xml:space="preserve">
+    <value>سند محصول افزوده شد.</value>
+  </data>
+  <data name="product.docRemoved" xml:space="preserve">
+    <value>سند محصول حذف شد.</value>
+  </data>
+  <data name="product.quoteCreated" xml:space="preserve">
+    <value>استعلام قیمت ثبت شد.</value>
+  </data>
+  <data name="product.quoteAnswered" xml:space="preserve">
+    <value>پاسخ استعلام ثبت شد.</value>
+  </data>
+  <data name="product.quoteRejected" xml:space="preserve">
+    <value>استعلام رد شد.</value>
+  </data>
+  <data name="product.docAccessRequested" xml:space="preserve">
+    <value>درخواست دسترسی ثبت شد و برای شرکت ارسال شد.</value>
+  </data>
+  <data name="product.docAccessDecided" xml:space="preserve">
+    <value>وضعیت درخواست دسترسی ثبت شد.</value>
+  </data>
+  <data name="checklist.field.title" xml:space="preserve">
+    <value>عنوان چک‌لیست</value>
+  </data>
+  <data name="checklist.validation.itemTypeInvalid" xml:space="preserve">
+    <value>نوع سوال چک‌لیست نامعتبر است.</value>
+  </data>
+  <data name="checklist.validation.ownerInvalid" xml:space="preserve">
+    <value>شرکت مالک چک‌لیست نامعتبر است.</value>
+  </data>
+  <data name="checklist.validation.scopeInvalid" xml:space="preserve">
+    <value>حوزهٔ چک‌لیست نامعتبر است.</value>
+  </data>
+  <data name="checklist.validation.productInvalid" xml:space="preserve">
+    <value>محصول انتخاب‌شده نامعتبر است.</value>
+  </data>
+  <data name="checklist.validation.statusInvalid" xml:space="preserve">
+    <value>وضعیت چک‌لیست نامعتبر است.</value>
+  </data>
+  <data name="checklist.validation.itemTextLength" xml:space="preserve">
+    <value>متن سوال باید بین ۳ تا ۱۲۰۰ کاراکتر باشد.</value>
+  </data>
+  <data name="checklist.validation.orderInvalid" xml:space="preserve">
+    <value>ترتیب سوال نامعتبر است.</value>
+  </data>
+  <data name="checklist.validation.optionsMin" xml:space="preserve">
+    <value>سوال گزینه‌ای باید حداقل دو گزینه داشته باشد.</value>
+  </data>
+  <data name="checklist.validation.optionsMax" xml:space="preserve">
+    <value>هر سوال حداکثر {0} گزینه می‌تواند داشته باشد.</value>
+  </data>
+  <data name="checklist.validation.optionLengthMax" xml:space="preserve">
+    <value>هر گزینه حداکثر {0} کاراکتر می‌تواند باشد.</value>
+  </data>
+  <data name="checklist.validation.optionsDuplicate" xml:space="preserve">
+    <value>گزینه‌های سوال نباید تکراری باشند.</value>
+  </data>
+  <data name="checklist.validation.productRequired" xml:space="preserve">
+    <value>محصول چک‌لیست را انتخاب کنید.</value>
+  </data>
+  <data name="checklist.validation.productNotFound" xml:space="preserve">
+    <value>محصول انتخاب‌شده پیدا نشد.</value>
+  </data>
+  <data name="checklist.publishNeedsItems" xml:space="preserve">
+    <value>چک‌لیست بدون آیتم قابل انتشار نیست.</value>
+  </data>
+  <data name="checklist.publishedLocked" xml:space="preserve">
+    <value>چک‌لیست منتشرشده قابل ویرایش آیتم‌ها نیست.</value>
+  </data>
+  <data name="checklist.item.notFound" xml:space="preserve">
+    <value>آیتم چک‌لیست پیدا نشد.</value>
+  </data>
+  <data name="checklist.notFound" xml:space="preserve">
+    <value>چک‌لیست موردنظر پیدا نشد.</value>
+  </data>
+  <data name="checklist.notOwned" xml:space="preserve">
+    <value>این چک‌لیست متعلق به شرکت شما نیست.</value>
+  </data>
+  <data name="checklist.run.idsInvalid" xml:space="preserve">
+    <value>شناسه‌های اجرای چک‌لیست نامعتبر است.</value>
+  </data>
+  <data name="checklist.run.closed" xml:space="preserve">
+    <value>این چک‌لیست بسته شده و قابل ویرایش نیست.</value>
+  </data>
+  <data name="checklist.run.alreadyCompleted" xml:space="preserve">
+    <value>این چک‌لیست قبلاً بسته شده است.</value>
+  </data>
+  <data name="checklist.run.notPublished" xml:space="preserve">
+    <value>این چک‌لیست هنوز منتشر نشده است.</value>
+  </data>
+  <data name="checklist.run.notFound" xml:space="preserve">
+    <value>اجرای چک‌لیست پیدا نشد.</value>
+  </data>
+  <data name="checklist.run.notOwned" xml:space="preserve">
+    <value>این اجرا متعلق به شما نیست.</value>
+  </data>
+  <data name="checklist.answer.idsInvalid" xml:space="preserve">
+    <value>شناسه‌های پاسخ نامعتبر است.</value>
+  </data>
+  <data name="checklist.answer.itemMismatch" xml:space="preserve">
+    <value>سوال ارسالی به این چک‌لیست تعلق ندارد.</value>
+  </data>
+  <data name="checklist.answer.required" xml:space="preserve">
+    <value>پاسخ سوال «{0}» الزامی است.</value>
+  </data>
+  <data name="checklist.answer.textMaxLength" xml:space="preserve">
+    <value>پاسخ توضیحی حداکثر {0} کاراکتر می‌تواند باشد.</value>
+  </data>
+  <data name="checklist.answer.singleOption" xml:space="preserve">
+    <value>برای سوال تک‌گزینه‌ای فقط یک گزینه انتخاب کنید.</value>
+  </data>
+  <data name="checklist.answer.optionInvalid" xml:space="preserve">
+    <value>گزینهٔ انتخاب‌شده جزو پاسخ‌های این سوال نیست.</value>
+  </data>
+  <data name="checklist.created" xml:space="preserve">
+    <value>چک‌لیست ایجاد شد.</value>
+  </data>
+  <data name="checklist.itemAdded" xml:space="preserve">
+    <value>آیتم افزوده شد.</value>
+  </data>
+  <data name="checklist.itemRemoved" xml:space="preserve">
+    <value>آیتم حذف شد.</value>
+  </data>
+  <data name="checklist.statusChanged" xml:space="preserve">
+    <value>وضعیت چک‌لیست تغییر کرد.</value>
+  </data>
+  <data name="checklist.runStarted" xml:space="preserve">
+    <value>اجرای چک‌لیست شروع شد.</value>
+  </data>
+  <data name="checklist.runSubmitted" xml:space="preserve">
+    <value>اجرای چک‌لیست ثبت شد.</value>
+  </data>
+  <data name="checklist.entitlementRequired" xml:space="preserve">
+    <value>این چک‌لیست مخصوص دامداری‌هایی است که محصول را خریداری کرده‌اند.</value>
+  </data>
+  <data name="checklist.farmRequired" xml:space="preserve">
+    <value>برای اجرای چک‌لیست محصول، دامداری را انتخاب کنید.</value>
+  </data>
+  <data name="checklist.historyForbidden" xml:space="preserve">
+    <value>اجازهٔ مشاهدهٔ تاریخچهٔ این چک‌لیست را ندارید.</value>
+  </data>
+  <data name="checklist.visibilityForbidden" xml:space="preserve">
+    <value>تنها مالک یا مدیر دامداری می‌تواند دامنهٔ مشاهدهٔ تاریخچه را تعیین کند.</value>
+  </data>
+  <data name="checklist.action.idsInvalid" xml:space="preserve">
+    <value>شناسهٔ چک‌لیست یا سوال برای اکشن نامعتبر است.</value>
+  </data>
+  <data name="checklist.action.triggerInvalid" xml:space="preserve">
+    <value>مقدار محرک اکشن نامعتبر است.</value>
+  </data>
+  <data name="checklist.action.templateMax" xml:space="preserve">
+    <value>متن پیام اکشن حداکثر {0} کاراکتر است.</value>
+  </data>
+  <data name="checklist.action.recipientRequired" xml:space="preserve">
+    <value>حداقل یک گیرنده برای اکشن انتخاب کنید.</value>
+  </data>
+  <data name="checklist.action.mobilesMax" xml:space="preserve">
+    <value>حداکثر {0} شمارهٔ آزاد برای هر اکشن مجاز است.</value>
+  </data>
+  <data name="checklist.action.mobileInvalid" xml:space="preserve">
+    <value>شمارهٔ موبایل گیرنده معتبر نیست.</value>
+  </data>
+  <data name="checklist.action.channelInvalid" xml:space="preserve">
+    <value>کانال ارسال اکشن نامعتبر است.</value>
+  </data>
+  <data name="checklist.action.statusInvalid" xml:space="preserve">
+    <value>وضعیت ارسال اکشن نامعتبر است.</value>
+  </data>
+  <data name="checklist.rule.notFound" xml:space="preserve">
+    <value>قاعدهٔ اکشن پیدا نشد.</value>
+  </data>
+  <data name="checklist.rule.triggerMismatch" xml:space="preserve">
+    <value>مقدار محرک با نوع یا گزینه‌های این سوال هم‌خوان نیست.</value>
+  </data>
+  <data name="checklist.rule.saved" xml:space="preserve">
+    <value>قواعد اکشن ذخیره شد.</value>
+  </data>
+  <data name="checklist.rule.tooMany" xml:space="preserve">
+    <value>حداکثر {0} قاعده برای هر سوال مجاز است.</value>
+  </data>
+  <data name="checklist.rule.duplicateTrigger" xml:space="preserve">
+    <value>برای یک پاسخ فقط یک قاعده مجاز است.</value>
+  </data>
+  <data name="checklist.action.notificationTitle" xml:space="preserve">
+    <value>هشدار چک‌لیست دستگاه</value>
+  </data>
+  <data name="checklist.action.answerYes" xml:space="preserve">
+    <value>بله</value>
+  </data>
+  <data name="checklist.action.answerNo" xml:space="preserve">
+    <value>خیر</value>
+  </data>
+  <data name="checklist.action.autoMessage" xml:space="preserve">
+    <value>چک‌لیست «{0}» در دامداری «{1}»: پاسخ «{2}» = {3}</value>
+  </data>
+  <data name="job.field.title" xml:space="preserve">
+    <value>عنوان آگهی</value>
+  </data>
+  <data name="job.field.description" xml:space="preserve">
+    <value>شرح آگهی</value>
+  </data>
+  <data name="job.field.fullName" xml:space="preserve">
+    <value>نام کامل</value>
+  </data>
+  <data name="job.validation.companyInvalid" xml:space="preserve">
+    <value>شرکت آگهی‌دهنده نامعتبر است.</value>
+  </data>
+  <data name="job.validation.cooperationTypeInvalid" xml:space="preserve">
+    <value>نوع همکاری نامعتبر است.</value>
+  </data>
+  <data name="job.validation.expiresInFuture" xml:space="preserve">
+    <value>تاریخ انقضا باید در آینده باشد.</value>
+  </data>
+  <data name="job.validation.statusInvalid" xml:space="preserve">
+    <value>وضعیت آگهی نامعتبر است.</value>
+  </data>
+  <data name="job.validation.slugInvalid" xml:space="preserve">
+    <value>اسلاگ آگهی باید ۳ تا ۹۰ کاراکتر لاتین کوچک، رقم یا خط تیره باشد.</value>
+  </data>
+  <data name="job.validation.salaryNegative" xml:space="preserve">
+    <value>حقوق نمی‌تواند منفی باشد.</value>
+  </data>
+  <data name="job.validation.salaryMaxLessThanMin" xml:space="preserve">
+    <value>حداکثر حقوق نباید کمتر از حداقل باشد.</value>
+  </data>
+  <data name="job.validation.seekerCategoryInvalid" xml:space="preserve">
+    <value>دستهٔ کارجو نامعتبر است.</value>
+  </data>
+  <data name="job.validation.resumeUserInvalid" xml:space="preserve">
+    <value>کاربر رزومه نامعتبر است.</value>
+  </data>
+  <data name="job.validation.expectedSalaryNegative" xml:space="preserve">
+    <value>حقوق موردانتظار نمی‌تواند منفی باشد.</value>
+  </data>
+  <data name="job.application.idsInvalid" xml:space="preserve">
+    <value>شناسه‌های درخواست نامعتبر است.</value>
+  </data>
+  <data name="job.application.coverLetterMax" xml:space="preserve">
+    <value>متن درخواست حداکثر ۳۰۰۰ کاراکتر است.</value>
+  </data>
+  <data name="job.application.statusInvalid" xml:space="preserve">
+    <value>وضعیت درخواست نامعتبر است.</value>
+  </data>
+  <data name="job.application.hiredLocked" xml:space="preserve">
+    <value>درخواست استخدام‌شده قابل تغییر نیست.</value>
+  </data>
+  <data name="job.application.alreadyApplied" xml:space="preserve">
+    <value>قبلاً برای این آگهی درخواست داده‌اید.</value>
+  </data>
+  <data name="job.application.notFound" xml:space="preserve">
+    <value>درخواست شغلی پیدا نشد.</value>
+  </data>
+  <data name="job.application.notOwned" xml:space="preserve">
+    <value>این درخواست متعلق به شرکت شما نیست.</value>
+  </data>
+  <data name="job.notFound" xml:space="preserve">
+    <value>آگهی شغلی پیدا نشد.</value>
+  </data>
+  <data name="job.notOwned" xml:space="preserve">
+    <value>این آگهی متعلق به شرکت شما نیست.</value>
+  </data>
+  <data name="job.notOpen" xml:space="preserve">
+    <value>این آگهی باز نیست.</value>
+  </data>
+  <data name="job.seekerNotFound" xml:space="preserve">
+    <value>کارجوی موردنظر پیدا نشد.</value>
+  </data>
+  <data name="job.slugTaken" xml:space="preserve">
+    <value>این اسلاگ آگهی قبلاً استفاده شده است.</value>
+  </data>
+  <data name="job.created" xml:space="preserve">
+    <value>آگهی شغلی ایجاد شد.</value>
+  </data>
+  <data name="job.updated" xml:space="preserve">
+    <value>آگهی شغلی به‌روزرسانی شد.</value>
+  </data>
+  <data name="job.statusChanged" xml:space="preserve">
+    <value>وضعیت آگهی تغییر کرد.</value>
+  </data>
+  <data name="job.applicationCreated" xml:space="preserve">
+    <value>درخواست شغلی ثبت شد.</value>
+  </data>
+  <data name="job.applicationStatusChanged" xml:space="preserve">
+    <value>وضعیت درخواست تغییر کرد.</value>
+  </data>
+  <data name="job.resumeSaved" xml:space="preserve">
+    <value>رزومه ذخیره شد.</value>
+  </data>
+  <data name="job.saved" xml:space="preserve">
+    <value>آگهی ذخیره شد.</value>
+  </data>
+  <data name="job.unsaved" xml:space="preserve">
+    <value>آگهی از ذخیره‌ها حذف شد.</value>
+  </data>
+  <data name="job.rejectionReasonRequired" xml:space="preserve">
+    <value>برای رد آگهی، نوشتن دلیل رد الزامی است.</value>
+  </data>
+  <data name="job.approved" xml:space="preserve">
+    <value>آگهی تأیید و منتشر شد.</value>
+  </data>
+  <data name="job.rejected" xml:space="preserve">
+    <value>آگهی رد شد.</value>
+  </data>
+  <data name="vet.case.idsInvalid" xml:space="preserve">
+    <value>دام، دامداری یا دامپزشک پرونده نامعتبر است.</value>
+  </data>
+  <data name="vet.case.complaintLength" xml:space="preserve">
+    <value>شکایت اصلی باید بین ۳ تا ۵۰۰ کاراکتر باشد.</value>
+  </data>
+  <data name="vet.case.followUpBeforeVisit" xml:space="preserve">
+    <value>تاریخ پیگیری نمی‌تواند پیش از تاریخ بازدید باشد.</value>
+  </data>
+  <data name="vet.case.closedLocked" xml:space="preserve">
+    <value>پروندهٔ بسته‌شده قابل ویرایش نیست؛ ابتدا بازش کنید.</value>
+  </data>
+  <data name="vet.case.notFound" xml:space="preserve">
+    <value>پروندهٔ بالینی پیدا نشد.</value>
+  </data>
+  <data name="vet.case.forbidden" xml:space="preserve">
+    <value>به این پروندهٔ بالینی دسترسی ندارید.</value>
+  </data>
+  <data name="vet.case.statusInvalid" xml:space="preserve">
+    <value>وضعیت پرونده نامعتبر است.</value>
+  </data>
+  <data name="vet.case.animalNotFound" xml:space="preserve">
+    <value>دام موردنظر پیدا نشد.</value>
+  </data>
+  <data name="vet.case.created" xml:space="preserve">
+    <value>پروندهٔ بالینی ثبت شد.</value>
+  </data>
+  <data name="vet.case.updated" xml:space="preserve">
+    <value>پروندهٔ بالینی به‌روزرسانی شد.</value>
+  </data>
+  <data name="vet.case.statusChanged" xml:space="preserve">
+    <value>وضعیت پرونده تغییر کرد.</value>
+  </data>
+  <data name="consulting.note.idsInvalid" xml:space="preserve">
+    <value>نوبت یا مشاور یادداشت نامعتبر است.</value>
+  </data>
+  <data name="consulting.note.contentLength" xml:space="preserve">
+    <value>متن یادداشت باید بین ۲ تا ۴۰۰۰ کاراکتر باشد.</value>
+  </data>
+  <data name="consulting.note.appointmentNotFound" xml:space="preserve">
+    <value>نوبت موردنظر پیدا نشد.</value>
+  </data>
+  <data name="consulting.note.notProvider" xml:space="preserve">
+    <value>این نوبت متعلق به شما نیست.</value>
+  </data>
+  <data name="consulting.note.saved" xml:space="preserve">
+    <value>یادداشت جلسه ذخیره شد.</value>
+  </data>
+  <data name="consulting.note.deleted" xml:space="preserve">
+    <value>یادداشت جلسه حذف شد.</value>
+  </data>
+  <data name="support.field.requestTitle" xml:space="preserve">
+    <value>عنوان درخواست</value>
+  </data>
+  <data name="support.field.requestDescription" xml:space="preserve">
+    <value>شرح درخواست</value>
+  </data>
+  <data name="support.field.ticketSubject" xml:space="preserve">
+    <value>موضوع تیکت</value>
+  </data>
+  <data name="support.field.ticketBody" xml:space="preserve">
+    <value>متن تیکت</value>
+  </data>
+  <data name="support.field.complaintSubject" xml:space="preserve">
+    <value>موضوع شکایت</value>
+  </data>
+  <data name="support.field.complaintBody" xml:space="preserve">
+    <value>متن شکایت</value>
+  </data>
+  <data name="support.validation.requesterInvalid" xml:space="preserve">
+    <value>متقاضی نامعتبر است.</value>
+  </data>
+  <data name="support.validation.budgetNegative" xml:space="preserve">
+    <value>بودجه نمی‌تواند منفی باشد.</value>
+  </data>
+  <data name="support.validation.requestStatusInvalid" xml:space="preserve">
+    <value>وضعیت درخواست نامعتبر است.</value>
+  </data>
+  <data name="support.validation.ticketUserInvalid" xml:space="preserve">
+    <value>کاربر تیکت نامعتبر است.</value>
+  </data>
+  <data name="support.validation.priorityInvalid" xml:space="preserve">
+    <value>اولویت تیکت نامعتبر است.</value>
+  </data>
+  <data name="support.validation.ticketStatusInvalid" xml:space="preserve">
+    <value>وضعیت تیکت نامعتبر است.</value>
+  </data>
+  <data name="support.validation.complaintUserInvalid" xml:space="preserve">
+    <value>کاربر شکایت نامعتبر است.</value>
+  </data>
+  <data name="support.validation.complaintStatusInvalid" xml:space="preserve">
+    <value>وضعیت شکایت نامعتبر است.</value>
+  </data>
+  <data name="support.validation.reviewStatusInvalid" xml:space="preserve">
+    <value>وضعیت دیدگاه نامعتبر است.</value>
+  </data>
+  <data name="support.request.locked" xml:space="preserve">
+    <value>این درخواست بسته شده و قابل تغییر نیست.</value>
+  </data>
+  <data name="support.request.statusChanged" xml:space="preserve">
+    <value>وضعیت درخواست تغییر کرد.</value>
+  </data>
+  <data name="support.adRequest.idsInvalid" xml:space="preserve">
+    <value>شناسه‌های درخواست نامعتبر است.</value>
+  </data>
+  <data name="support.adRequest.messageLength" xml:space="preserve">
+    <value>متن درخواست باید بین ۲ تا ۲۰۰۰ کاراکتر باشد.</value>
+  </data>
+  <data name="support.adRequest.pendingLocked" xml:space="preserve">
+    <value>بازگشت به وضعیت انتظار ممکن نیست.</value>
+  </data>
+  <data name="support.adRequest.notFound" xml:space="preserve">
+    <value>درخواست پیدا نشد.</value>
+  </data>
+  <data name="support.adRequest.created" xml:space="preserve">
+    <value>درخواست شما ثبت شد.</value>
+  </data>
+  <data name="support.ticket.notFound" xml:space="preserve">
+    <value>تیکت پیدا نشد.</value>
+  </data>
+  <data name="support.ticket.notOwner" xml:space="preserve">
+    <value>این تیکت متعلق به شما نیست.</value>
+  </data>
+  <data name="support.ticket.changeForbidden" xml:space="preserve">
+    <value>اجازهٔ تغییر وضعیت این تیکت را ندارید.</value>
+  </data>
+  <data name="support.ticket.closedForReply" xml:space="preserve">
+    <value>تیکت بسته‌شده قابل پاسخ نیست.</value>
+  </data>
+  <data name="support.ticket.created" xml:space="preserve">
+    <value>تیکت ثبت شد.</value>
+  </data>
+  <data name="support.ticket.replied" xml:space="preserve">
+    <value>پاسخ ثبت شد.</value>
+  </data>
+  <data name="support.ticket.statusChanged" xml:space="preserve">
+    <value>وضعیت تیکت تغییر کرد.</value>
+  </data>
+  <data name="support.reply.length" xml:space="preserve">
+    <value>متن پاسخ باید بین ۲ تا ۴۰۰۰ کاراکتر باشد.</value>
+  </data>
+  <data name="support.complaint.notFound" xml:space="preserve">
+    <value>شکایت پیدا نشد.</value>
+  </data>
+  <data name="support.complaint.created" xml:space="preserve">
+    <value>شکایت ثبت شد.</value>
+  </data>
+  <data name="support.complaint.statusChanged" xml:space="preserve">
+    <value>وضعیت شکایت تغییر کرد.</value>
+  </data>
+  <data name="support.review.idsInvalid" xml:space="preserve">
+    <value>شناسه‌های دیدگاه نامعتبر است.</value>
+  </data>
+  <data name="support.review.targetInvalid" xml:space="preserve">
+    <value>نوع هدف دیدگاه نامعتبر است.</value>
+  </data>
+  <data name="support.review.scoreRange" xml:space="preserve">
+    <value>امتیاز باید بین ۱ تا ۵ باشد.</value>
+  </data>
+  <data name="support.review.bodyMax" xml:space="preserve">
+    <value>متن دیدگاه حداکثر ۲۰۰۰ کاراکتر است.</value>
+  </data>
+  <data name="support.review.alreadyExists" xml:space="preserve">
+    <value>برای این مورد قبلاً دیدگاه ثبت کرده‌اید.</value>
+  </data>
+  <data name="support.review.notFound" xml:space="preserve">
+    <value>دیدگاه پیدا نشد.</value>
+  </data>
+  <data name="support.review.created" xml:space="preserve">
+    <value>دیدگاه شما ثبت شد و در انتظار تأیید است.</value>
+  </data>
+  <data name="support.review.statusChanged" xml:space="preserve">
+    <value>وضعیت دیدگاه تغییر کرد.</value>
+  </data>
+  <data name="support.favorite.idsInvalid" xml:space="preserve">
+    <value>شناسه‌های نشان‌شده نامعتبر است.</value>
+  </data>
+  <data name="support.favorite.targetInvalid" xml:space="preserve">
+    <value>نوع هدف نامعتبر است.</value>
+  </data>
+  <data name="support.favorite.notFound" xml:space="preserve">
+    <value>نشان‌شده پیدا نشد.</value>
+  </data>
+  <data name="support.favorite.added" xml:space="preserve">
+    <value>به نشان‌شده‌ها افزوده شد.</value>
+  </data>
+  <data name="support.favorite.removed" xml:space="preserve">
+    <value>از نشان‌شده‌ها حذف شد.</value>
+  </data>
+  <data name="support.serviceRequest.notFound" xml:space="preserve">
+    <value>درخواست خدمت پیدا نشد.</value>
+  </data>
+  <data name="support.serviceRequest.notOwner" xml:space="preserve">
+    <value>این درخواست متعلق به شما نیست.</value>
+  </data>
+  <data name="support.serviceRequest.created" xml:space="preserve">
+    <value>درخواست خدمت ثبت شد.</value>
+  </data>
+  <data name="ad.notFound" xml:space="preserve">
+    <value>آگهی پیدا نشد.</value>
+  </data>
+  <data name="ad.notOwned" xml:space="preserve">
+    <value>این آگهی متعلق به شما نیست.</value>
+  </data>
+  <data name="content.field.articleTitle" xml:space="preserve">
+    <value>عنوان مقاله</value>
+  </data>
+  <data name="content.field.articleBody" xml:space="preserve">
+    <value>متن مقاله</value>
+  </data>
+  <data name="content.field.videoTitle" xml:space="preserve">
+    <value>عنوان ویدئو</value>
+  </data>
+  <data name="content.field.courseTitle" xml:space="preserve">
+    <value>عنوان دوره</value>
+  </data>
+  <data name="content.validation.authorInvalid" xml:space="preserve">
+    <value>نویسنده نامعتبر است.</value>
+  </data>
+  <data name="content.validation.articleStatusInvalid" xml:space="preserve">
+    <value>وضعیت مقاله نامعتبر است.</value>
+  </data>
+  <data name="content.validation.slugInvalid" xml:space="preserve">
+    <value>اسلاگ باید ۳ تا ۹۰ کاراکتر لاتین کوچک، رقم یا خط تیره باشد.</value>
+  </data>
+  <data name="content.validation.commentLength" xml:space="preserve">
+    <value>متن دیدگاه باید بین ۲ تا ۲۰۰۰ کاراکتر باشد.</value>
+  </data>
+  <data name="content.validation.storyFileInvalid" xml:space="preserve">
+    <value>فایل استوری نامعتبر است.</value>
+  </data>
+  <data name="content.validation.storyKindInvalid" xml:space="preserve">
+    <value>نوع استوری نامعتبر است.</value>
+  </data>
+  <data name="content.validation.bannerImageInvalid" xml:space="preserve">
+    <value>تصویر بنر نامعتبر است.</value>
+  </data>
+  <data name="content.validation.bannerRangeInvalid" xml:space="preserve">
+    <value>پایان نمایش باید بعد از شروع باشد.</value>
+  </data>
+  <data name="content.validation.bannerPlacementInvalid" xml:space="preserve">
+    <value>جایگاه بنر نامعتبر است.</value>
+  </data>
+  <data name="content.validation.videoUrlRequired" xml:space="preserve">
+    <value>نشانی ویدئو الزامی است.</value>
+  </data>
+  <data name="content.validation.videoDurationRange" xml:space="preserve">
+    <value>مدت ویدئو باید بین ۰ تا ۷۲۰۰ ثانیه باشد.</value>
+  </data>
+  <data name="content.validation.lessonTitleLength" xml:space="preserve">
+    <value>عنوان درس باید بین ۳ تا ۲۰۰ کاراکتر باشد.</value>
+  </data>
+  <data name="content.validation.lessonDurationRange" xml:space="preserve">
+    <value>مدت درس باید بین ۰ تا ۶۰۰ دقیقه باشد.</value>
+  </data>
+  <data name="content.course.publishNeedsLessons" xml:space="preserve">
+    <value>دورهٔ بدون درس قابل انتشار نیست.</value>
+  </data>
+  <data name="content.article.notFound" xml:space="preserve">
+    <value>مقاله موردنظر پیدا نشد.</value>
+  </data>
+  <data name="content.article.statusForbidden" xml:space="preserve">
+    <value>اجازهٔ تغییر وضعیت این مقاله را ندارید.</value>
+  </data>
+  <data name="content.article.slugTaken" xml:space="preserve">
+    <value>این اسلاگ مقاله قبلاً استفاده شده است.</value>
+  </data>
+  <data name="content.article.notAuthor" xml:space="preserve">
+    <value>این مقاله را شما ننوشته‌اید.</value>
+  </data>
+  <data name="content.article.created" xml:space="preserve">
+    <value>مقاله ایجاد شد.</value>
+  </data>
+  <data name="content.article.updated" xml:space="preserve">
+    <value>مقاله به‌روزرسانی شد.</value>
+  </data>
+  <data name="content.article.statusChanged" xml:space="preserve">
+    <value>وضعیت مقاله تغییر کرد.</value>
+  </data>
+  <data name="content.comment.notPublished" xml:space="preserve">
+    <value>برای مقالهٔ منتشرنشده دیدگاه ثبت نمی‌شود.</value>
+  </data>
+  <data name="content.comment.notFound" xml:space="preserve">
+    <value>دیدگاه موردنظر پیدا نشد.</value>
+  </data>
+  <data name="content.comment.created" xml:space="preserve">
+    <value>دیدگاه ثبت شد.</value>
+  </data>
+  <data name="content.comment.statusChanged" xml:space="preserve">
+    <value>وضعیت دیدگاه تغییر کرد.</value>
+  </data>
+  <data name="content.story.notFound" xml:space="preserve">
+    <value>استوری موردنظر پیدا نشد.</value>
+  </data>
+  <data name="content.story.created" xml:space="preserve">
+    <value>استوری ایجاد شد.</value>
+  </data>
+  <data name="content.story.deactivated" xml:space="preserve">
+    <value>استوری غیرفعال شد.</value>
+  </data>
+  <data name="content.banner.notFound" xml:space="preserve">
+    <value>بنر موردنظر پیدا نشد.</value>
+  </data>
+  <data name="content.banner.created" xml:space="preserve">
+    <value>بنر ایجاد شد.</value>
+  </data>
+  <data name="content.banner.updated" xml:space="preserve">
+    <value>بنر به‌روزرسانی شد.</value>
+  </data>
+  <data name="content.banner.deactivated" xml:space="preserve">
+    <value>بنر غیرفعال شد.</value>
+  </data>
+  <data name="content.video.notFound" xml:space="preserve">
+    <value>ویدئو موردنظر پیدا نشد.</value>
+  </data>
+  <data name="content.video.created" xml:space="preserve">
+    <value>ویدئو ایجاد شد.</value>
+  </data>
+  <data name="content.video.statusChanged" xml:space="preserve">
+    <value>وضعیت انتشار ویدئو تغییر کرد.</value>
+  </data>
+  <data name="content.course.notFound" xml:space="preserve">
+    <value>دورهٔ آموزشی پیدا نشد.</value>
+  </data>
+  <data name="content.course.created" xml:space="preserve">
+    <value>دورهٔ آموزشی ایجاد شد.</value>
+  </data>
+  <data name="content.course.statusChanged" xml:space="preserve">
+    <value>وضعیت انتشار دوره تغییر کرد.</value>
+  </data>
+  <data name="content.lesson.added" xml:space="preserve">
+    <value>درس افزوده شد.</value>
+  </data>
+  <data name="provider.validation.ownerInvalid" xml:space="preserve">
+    <value>مالک پروفایل نامعتبر است.</value>
+  </data>
+  <data name="provider.validation.kindInvalid" xml:space="preserve">
+    <value>نوع ارائه‌دهنده نامعتبر است.</value>
+  </data>
+  <data name="provider.validation.ratingRange" xml:space="preserve">
+    <value>امتیاز باید بین ۱ تا ۵ باشد.</value>
+  </data>
+  <data name="provider.validation.experienceRange" xml:space="preserve">
+    <value>سابقهٔ کار باید بین ۰ تا ۶۰ سال باشد.</value>
+  </data>
+  <data name="provider.validation.workingDayInvalid" xml:space="preserve">
+    <value>روز ساعات پاسخگویی نامعتبر است.</value>
+  </data>
+  <data name="provider.validation.workingTimeInvalid" xml:space="preserve">
+    <value>ساعت پایان باید بعد از ساعت شروع باشد.</value>
+  </data>
+  <data name="provider.validation.documentTitle" xml:space="preserve">
+    <value>عنوان مدرک معتبر نیست.</value>
+  </data>
+  <data name="provider.validation.documentStatus" xml:space="preserve">
+    <value>وضعیت مدرک نامعتبر است.</value>
+  </data>
+  <data name="provider.validation.displayNameLength" xml:space="preserve">
+    <value>نام نمایشی باید بین ۳ تا ۱۶۰ کاراکتر باشد.</value>
+  </data>
+  <data name="provider.validation.offeringProviderInvalid" xml:space="preserve">
+    <value>ارائه‌دهنده نامعتبر است.</value>
+  </data>
+  <data name="provider.validation.offeringTitleLength" xml:space="preserve">
+    <value>عنوان خدمت باید بین ۳ تا ۱۶۰ کاراکتر باشد.</value>
+  </data>
+  <data name="provider.validation.offeringDurationRange" xml:space="preserve">
+    <value>مدت خدمت باید بین ۵ تا ۴۸۰ دقیقه باشد.</value>
+  </data>
+  <data name="provider.validation.priceNegative" xml:space="preserve">
+    <value>قیمت نمی‌تواند منفی باشد.</value>
+  </data>
+  <data name="provider.validation.appointmentPartyInvalid" xml:space="preserve">
+    <value>ارائه‌دهنده یا متقاضی نامعتبر است.</value>
+  </data>
+  <data name="provider.validation.appointmentPast" xml:space="preserve">
+    <value>زمان نوبت باید در آینده باشد.</value>
+  </data>
+  <data name="provider.validation.appointmentTooFar" xml:space="preserve">
+    <value>نوبت حداکثر تا ۱۲۰ روز آینده قابل ثبت است.</value>
+  </data>
+  <data name="provider.validation.appointmentStatusInvalid" xml:space="preserve">
+    <value>وضعیت نوبت نامعتبر است.</value>
+  </data>
+  <data name="provider.appointment.completedLocked" xml:space="preserve">
+    <value>نوبت انجام‌شده قابل تغییر نیست.</value>
+  </data>
+  <data name="provider.appointment.cancelledRestoreOnly" xml:space="preserve">
+    <value>نوبت لغوشده فقط می‌تواند دوباره در انتظار تأیید شود.</value>
+  </data>
+  <data name="provider.notFound" xml:space="preserve">
+    <value>ارائه‌دهندهٔ خدمات پیدا نشد.</value>
+  </data>
+  <data name="provider.profileRequired" xml:space="preserve">
+    <value>ابتدا پروفایل ارائه‌دهنده را تکمیل کنید.</value>
+  </data>
+  <data name="provider.offering.notFound" xml:space="preserve">
+    <value>خدمت موردنظر پیدا نشد.</value>
+  </data>
+  <data name="provider.offering.notOwned" xml:space="preserve">
+    <value>این خدمت متعلق به شما نیست.</value>
+  </data>
+  <data name="provider.offering.created" xml:space="preserve">
+    <value>خدمت ایجاد شد.</value>
+  </data>
+  <data name="provider.offering.updated" xml:space="preserve">
+    <value>خدمت به‌روزرسانی شد.</value>
+  </data>
+  <data name="provider.offering.deleted" xml:space="preserve">
+    <value>خدمت حذف شد.</value>
+  </data>
+  <data name="provider.appointment.notFound" xml:space="preserve">
+    <value>نوبت موردنظر پیدا نشد.</value>
+  </data>
+  <data name="provider.appointment.notOwned" xml:space="preserve">
+    <value>این نوبت متعلق به شما نیست.</value>
+  </data>
+  <data name="provider.appointment.statusProviderOnly" xml:space="preserve">
+    <value>تغییر وضعیت نوبت فقط توسط ارائه‌دهنده مجاز است.</value>
+  </data>
+  <data name="provider.appointment.slotTaken" xml:space="preserve">
+    <value>برای این زمان نوبت دیگری ثبت شده است.</value>
+  </data>
+  <data name="provider.appointment.created" xml:space="preserve">
+    <value>درخواست نوبت ثبت شد.</value>
+  </data>
+  <data name="provider.appointment.statusChanged" xml:space="preserve">
+    <value>وضعیت نوبت تغییر کرد.</value>
+  </data>
+  <data name="provider.saved" xml:space="preserve">
+    <value>پروفایل ارائه‌دهنده ذخیره شد.</value>
+  </data>
+  <data name="provider.verified" xml:space="preserve">
+    <value>وضعیت تأیید تغییر کرد.</value>
+  </data>
+  <data name="provider.featured" xml:space="preserve">
+    <value>فهرست ویژه‌ها به‌روزرسانی شد.</value>
+  </data>
+  <data name="ad.validation.ownerInvalid" xml:space="preserve">
+    <value>مالک آگهی نامعتبر است.</value>
+  </data>
+  <data name="ad.validation.priceNegative" xml:space="preserve">
+    <value>قیمت نمی‌تواند منفی باشد.</value>
+  </data>
+  <data name="ad.validation.expiryPast" xml:space="preserve">
+    <value>تاریخ انقضا باید در آینده باشد.</value>
+  </data>
+  <data name="ad.field.title" xml:space="preserve">
+    <value>عنوان آگهی</value>
+  </data>
+  <data name="ad.field.description" xml:space="preserve">
+    <value>شرح آگهی</value>
+  </data>
+  <data name="ad.approvedLocked" xml:space="preserve">
+    <value>آگهی تأییدشده قابل ویرایش نیست؛ آگهی جدید ثبت کنید.</value>
+  </data>
+  <data name="ad.validation.statusInvalid" xml:space="preserve">
+    <value>وضعیت آگهی نامعتبر است.</value>
+  </data>
+  <data name="ad.created" xml:space="preserve">
+    <value>آگهی ثبت شد و در انتظار تأیید است.</value>
+  </data>
+  <data name="ad.updated" xml:space="preserve">
+    <value>آگهی به‌روزرسانی شد.</value>
+  </data>
+  <data name="ad.statusChanged" xml:space="preserve">
+    <value>وضعیت آگهی تغییر کرد.</value>
+  </data>
+  <data name="expo.validation.rangeInvalid" xml:space="preserve">
+    <value>پایان نمایشگاه باید بعد از شروع باشد.</value>
+  </data>
+  <data name="expo.validation.cityRequired" xml:space="preserve">
+    <value>شهر نمایشگاه الزامی است.</value>
+  </data>
+  <data name="expo.field.title" xml:space="preserve">
+    <value>عنوان نمایشگاه</value>
+  </data>
+  <data name="expo.validation.slugInvalid" xml:space="preserve">
+    <value>اسلاگ نمایشگاه باید ۳ تا ۹۰ کاراکتر لاتین کوچک، رقم یا خط تیره باشد.</value>
+  </data>
+  <data name="expo.validation.partyInvalid" xml:space="preserve">
+    <value>نمایشگاه یا شرکت نامعتبر است.</value>
+  </data>
+  <data name="expo.validation.boothNumberLength" xml:space="preserve">
+    <value>شمارهٔ سالن و غرفه الزامی و حداکثر ۲۰ کاراکتر است.</value>
+  </data>
+  <data name="expo.validation.boothStatusInvalid" xml:space="preserve">
+    <value>وضعیت غرفه نامعتبر است.</value>
+  </data>
+  <data name="expo.notFound" xml:space="preserve">
+    <value>نمایشگاه پیدا نشد.</value>
+  </data>
+  <data name="expo.notPublished" xml:space="preserve">
+    <value>این نمایشگاه هنوز منتشر نشده است.</value>
+  </data>
+  <data name="expo.companyProfileRequired" xml:space="preserve">
+    <value>ابتدا پروفایل شرکت را تکمیل کنید.</value>
+  </data>
+  <data name="expo.booth.notFound" xml:space="preserve">
+    <value>غرفه پیدا نشد.</value>
+  </data>
+  <data name="expo.booth.slotTaken" xml:space="preserve">
+    <value>این جایگاه قبلاً درخواست شده است.</value>
+  </data>
+  <data name="expo.created" xml:space="preserve">
+    <value>نمایشگاه ایجاد شد.</value>
+  </data>
+  <data name="expo.publishChanged" xml:space="preserve">
+    <value>وضعیت انتشار نمایشگاه تغییر کرد.</value>
+  </data>
+  <data name="expo.booth.requested" xml:space="preserve">
+    <value>درخواست غرفه ثبت شد.</value>
+  </data>
+  <data name="expo.booth.statusChanged" xml:space="preserve">
+    <value>وضعیت غرفه تغییر کرد.</value>
+  </data>
+  <data name="billing.plan.priceNegative" xml:space="preserve">
+    <value>قیمت پلن نمی‌تواند منفی باشد.</value>
+  </data>
+  <data name="billing.plan.durationRange" xml:space="preserve">
+    <value>مدت پلن باید بین ۱ تا ۳۶۵۰ روز باشد.</value>
+  </data>
+  <data name="billing.plan.sortNegative" xml:space="preserve">
+    <value>ترتیب نمایش پلن نمی‌تواند منفی باشد.</value>
+  </data>
+  <data name="billing.plan.limitNegative" xml:space="preserve">
+    <value>{0} نمی‌تواند منفی باشد.</value>
+  </data>
+  <data name="billing.plan.limit.products" xml:space="preserve">
+    <value>سقف محصول</value>
+  </data>
+  <data name="billing.plan.limit.devices" xml:space="preserve">
+    <value>سقف دستگاه</value>
+  </data>
+  <data name="billing.plan.limit.members" xml:space="preserve">
+    <value>سقف اعضا</value>
+  </data>
+  <data name="billing.plan.limit.storage" xml:space="preserve">
+    <value>سقف فضا</value>
+  </data>
+  <data name="billing.plan.slugInvalid" xml:space="preserve">
+    <value>اسلاگ پلن باید ۲ تا ۶۰ کاراکتر لاتین کوچک، رقم یا خط تیره باشد.</value>
+  </data>
+  <data name="billing.plan.titleLength" xml:space="preserve">
+    <value>عنوان پلن باید بین ۲ تا ۱۲۰ کاراکتر باشد.</value>
+  </data>
+  <data name="billing.plan.audienceInvalid" xml:space="preserve">
+    <value>نقش پلن معتبر نیست.</value>
+  </data>
+  <data name="billing.plan.notFound" xml:space="preserve">
+    <value>پلن پیدا نشد.</value>
+  </data>
+  <data name="billing.plan.notFoundAlt" xml:space="preserve">
+    <value>پلن یافت نشد.</value>
+  </data>
+  <data name="billing.plan.inactive" xml:space="preserve">
+    <value>این پلن غیرفعال است.</value>
+  </data>
+  <data name="billing.plan.slugTaken" xml:space="preserve">
+    <value>این اسلاگ قبلاً برای پلن دیگری ثبت شده است.</value>
+  </data>
+  <data name="billing.order.invalid" xml:space="preserve">
+    <value>سفارش نامعتبر است.</value>
+  </data>
+  <data name="billing.order.amountNegative" xml:space="preserve">
+    <value>مبلغ سفارش نمی‌تواند منفی باشد.</value>
+  </data>
+  <data name="billing.order.alreadyPaid" xml:space="preserve">
+    <value>این سفارش قبلاً پرداخت شده است.</value>
+  </data>
+  <data name="billing.order.cancelledPay" xml:space="preserve">
+    <value>سفارش لغوشده قابل پرداخت نیست.</value>
+  </data>
+  <data name="billing.order.paidCancel" xml:space="preserve">
+    <value>سفارش پرداخت‌شده قابل لغو نیست.</value>
+  </data>
+  <data name="billing.order.notFound" xml:space="preserve">
+    <value>سفارش پیدا نشد.</value>
+  </data>
+  <data name="billing.invoice.numberLength" xml:space="preserve">
+    <value>شمارهٔ فاکتور باید بین ۳ تا ۴۰ کاراکتر باشد.</value>
+  </data>
+  <data name="billing.invoice.statusLocked" xml:space="preserve">
+    <value>وضعیت این فاکتور قابل تغییر نیست.</value>
+  </data>
+  <data name="billing.invoice.duplicateNumber" xml:space="preserve">
+    <value>شمارهٔ فاکتور تکراری است.</value>
+  </data>
+  <data name="billing.invoice.notFound" xml:space="preserve">
+    <value>فاکتور پیدا نشد.</value>
+  </data>
+  <data name="billing.plan.created" xml:space="preserve">
+    <value>پلن ایجاد شد.</value>
+  </data>
+  <data name="billing.plan.updated" xml:space="preserve">
+    <value>پلن به‌روزرسانی شد.</value>
+  </data>
+  <data name="billing.plan.activated" xml:space="preserve">
+    <value>پلن فعال شد.</value>
+  </data>
+  <data name="billing.plan.deactivated" xml:space="preserve">
+    <value>پلن غیرفعال شد.</value>
+  </data>
+  <data name="billing.order.created" xml:space="preserve">
+    <value>سفارش ایجاد شد.</value>
+  </data>
+  <data name="billing.order.paid" xml:space="preserve">
+    <value>سفارش پرداخت شد.</value>
+  </data>
+  <data name="billing.invoice.issued" xml:space="preserve">
+    <value>فاکتور صادر شد.</value>
+  </data>
+  <data name="billing.invoice.paid" xml:space="preserve">
+    <value>فاکتور پرداخت شد.</value>
+  </data>
+  <data name="chat.conversation.participantsInvalid" xml:space="preserve">
+    <value>کاربران گفت‌وگو نامعتبر است.</value>
+  </data>
+  <data name="chat.conversation.selfNotAllowed" xml:space="preserve">
+    <value>گفت‌وگو با خودتان ممکن نیست.</value>
+  </data>
+  <data name="chat.conversation.notFound" xml:space="preserve">
+    <value>گفت‌وگو پیدا نشد.</value>
+  </data>
+  <data name="chat.conversation.notOwned" xml:space="preserve">
+    <value>این گفت‌وگو متعلق به شما نیست.</value>
+  </data>
+  <data name="chat.message.bodyLength" xml:space="preserve">
+    <value>متن پیام باید بین ۱ تا ۴۰۰۰ کاراکتر باشد.</value>
+  </data>
+  <data name="chat.message.sent" xml:space="preserve">
+    <value>پیام ارسال شد.</value>
+  </data>
+  <data name="chat.recipientRequired" xml:space="preserve">
+    <value>گیرندهٔ پیام مشخص نیست.</value>
+  </data>
+  <data name="chat.notification.userInvalid" xml:space="preserve">
+    <value>کاربر اعلان نامعتبر است.</value>
+  </data>
+  <data name="chat.notification.kindInvalid" xml:space="preserve">
+    <value>نوع اعلان نامعتبر است.</value>
+  </data>
+  <data name="chat.notification.titleLength" xml:space="preserve">
+    <value>عنوان اعلان باید بین ۲ تا ۲۰۰ کاراکتر باشد.</value>
+  </data>
+  <data name="chat.notification.notFound" xml:space="preserve">
+    <value>اعلان پیدا نشد.</value>
+  </data>
+  <data name="chat.notification.notOwned" xml:space="preserve">
+    <value>این اعلان متعلق به شما نیست.</value>
+  </data>
+  <data name="chat.notification.read" xml:space="preserve">
+    <value>اعلان خوانده شد.</value>
+  </data>
+  <data name="chat.notification.allRead" xml:space="preserve">
+    <value>همهٔ اعلان‌ها خوانده شد.</value>
+  </data>
+  <data name="chat.conversation.read" xml:space="preserve">
+    <value>گفت‌وگو خوانده شد.</value>
+  </data>
+  <data name="livestock.validation.farmInvalid" xml:space="preserve">
+    <value>دامداری نامعتبر است.</value>
+  </data>
+  <data name="livestock.validation.tagLength" xml:space="preserve">
+    <value>شمارهٔ گوشواره باید بین ۱ تا ۴۰ کاراکتر باشد.</value>
+  </data>
+  <data name="livestock.validation.speciesInvalid" xml:space="preserve">
+    <value>گونهٔ دام نامعتبر است.</value>
+  </data>
+  <data name="livestock.validation.weightRange" xml:space="preserve">
+    <value>وزن دام باید بین ۰ تا ۵۰۰۰ کیلوگرم باشد.</value>
+  </data>
+  <data name="livestock.validation.statusInvalid" xml:space="preserve">
+    <value>وضعیت دام نامعتبر است.</value>
+  </data>
+  <data name="livestock.tagTaken" xml:space="preserve">
+    <value>این شمارهٔ گوشواره در دامداری ثبت شده است.</value>
+  </data>
+  <data name="livestock.notFound" xml:space="preserve">
+    <value>دام موردنظر پیدا نشد.</value>
+  </data>
+  <data name="livestock.created" xml:space="preserve">
+    <value>دام ثبت شد.</value>
+  </data>
+  <data name="livestock.updated" xml:space="preserve">
+    <value>اطلاعات دام به‌روزرسانی شد.</value>
+  </data>
+  <data name="livestock.deleted" xml:space="preserve">
+    <value>دام حذف شد.</value>
+  </data>
+  <data name="file.validation.ownerInvalid" xml:space="preserve">
+    <value>مالک فایل نامعتبر است.</value>
+  </data>
+  <data name="file.validation.nameRequired" xml:space="preserve">
+    <value>نام فایل الزامی است.</value>
+  </data>
+  <data name="file.validation.nameLength" xml:space="preserve">
+    <value>نام فایل حداکثر {0} کاراکتر است.</value>
+  </data>
+  <data name="file.validation.storageKeyInvalid" xml:space="preserve">
+    <value>کلید ذخیره‌سازی فایل نامعتبر است.</value>
+  </data>
+  <data name="file.validation.sizeInvalid" xml:space="preserve">
+    <value>حجم فایل نامعتبر است.</value>
+  </data>
+  <data name="file.validation.sizeTooLarge" xml:space="preserve">
+    <value>حجم فایل بیش از حد مجاز است (حداکثر {0} مگابایت).</value>
+  </data>
+  <data name="file.validation.typeNotAllowed" xml:space="preserve">
+    <value>نوع فایل مجاز نیست. مجاز: تصویر (JPEG/PNG/WebP)، ویدئو (MP4/WebM)، سند (PDF/Word/Excel).</value>
+  </data>
+  <data name="file.notFound" xml:space="preserve">
+    <value>فایل موردنظر پیدا نشد.</value>
+  </data>
+  <data name="file.forbidden" xml:space="preserve">
+    <value>به این فایل دسترسی ندارید.</value>
+  </data>
+  <data name="file.contentMissing" xml:space="preserve">
+    <value>محتوای فایل در مخزن موجود نیست.</value>
+  </data>
+  <data name="file.deleteForbidden" xml:space="preserve">
+    <value>اجازهٔ حذف این فایل را ندارید.</value>
+  </data>
+  <data name="file.uploadMissing" xml:space="preserve">
+    <value>فایلی برای آپلود ارسال نشده است.</value>
+  </data>
+  <data name="file.deleted" xml:space="preserve">
+    <value>فایل حذف شد.</value>
+  </data>
+  <data name="cms.validation.slugInvalid" xml:space="preserve">
+    <value>اسلاگ صفحه باید ۲ تا ۹۰ کاراکتر لاتین کوچک، رقم یا خط تیره باشد.</value>
+  </data>
+  <data name="cms.field.pageTitle" xml:space="preserve">
+    <value>عنوان صفحه</value>
+  </data>
+  <data name="cms.field.pageBody" xml:space="preserve">
+    <value>متن صفحه</value>
+  </data>
+  <data name="cms.field.question" xml:space="preserve">
+    <value>پرسش</value>
+  </data>
+  <data name="cms.field.answer" xml:space="preserve">
+    <value>پاسخ</value>
+  </data>
+  <data name="cms.field.messageBody" xml:space="preserve">
+    <value>متن پیام</value>
+  </data>
+  <data name="cms.contact.nameLength" xml:space="preserve">
+    <value>نام باید بین ۲ تا ۱۲۰ کاراکتر باشد.</value>
+  </data>
+  <data name="cms.contact.mobileInvalid" xml:space="preserve">
+    <value>شمارهٔ موبایل معتبر نیست.</value>
+  </data>
+  <data name="cms.contact.emailInvalid" xml:space="preserve">
+    <value>ایمیل معتبر نیست.</value>
+  </data>
+  <data name="cms.page.notFound" xml:space="preserve">
+    <value>صفحه موردنظر پیدا نشد.</value>
+  </data>
+  <data name="cms.contact.notFound" xml:space="preserve">
+    <value>پیام موردنظر پیدا نشد.</value>
+  </data>
+  <data name="cms.faq.notFound" xml:space="preserve">
+    <value>پرسش متداول پیدا نشد.</value>
+  </data>
+  <data name="admin.roles.selfChangeNotAllowed" xml:space="preserve">
+    <value>تغییر نقش حساب خودتان مجاز نیست.</value>
+  </data>
+  <data name="admin.roleRequest.notFound" xml:space="preserve">
+    <value>درخواست نقش پیدا نشد.</value>
+  </data>
+  <data name="admin.roleRequest.statusInvalid" xml:space="preserve">
+    <value>وضعیت درخواست نامعتبر است.</value>
+  </data>
+  <data name="admin.roleRequest.updated" xml:space="preserve">
+    <value>وضعیت درخواست نقش به‌روزرسانی شد.</value>
+  </data>
+  <data name="admin.roles.removeNotAllowed" xml:space="preserve">
+    <value>حذف نقش مجاز نیست؛ فقط فعال یا غیرفعال کنید.</value>
+  </data>
+  <data name="admin.user.notFound" xml:space="preserve">
+    <value>کاربر پیدا نشد.</value>
+  </data>
+  <data name="admin.roles.atLeastOne" xml:space="preserve">
+    <value>حداقل یک نقش لازم است.</value>
+  </data>
+  <data name="admin.roles.invalid" xml:space="preserve">
+    <value>نقش نامعتبر: {0}</value>
+  </data>
+  <data name="admin.status.selfDeactivateNotAllowed" xml:space="preserve">
+    <value>غیرفعال‌کردن حساب خودتان مجاز نیست.</value>
+  </data>
+  <data name="admin.report.rangeInvalid" xml:space="preserve">
+    <value>بازهٔ گزارش نامعتبر است.</value>
+  </data>
+  <data name="admin.user.statusChanged" xml:space="preserve">
+    <value>وضعیت کاربر تغییر کرد.</value>
+  </data>
+  <data name="admin.user.sessionsRevoked" xml:space="preserve">
+    <value>همهٔ نشست‌های کاربر باطل شد.</value>
+  </data>
+  <data name="admin.roles.updated" xml:space="preserve">
+    <value>نقش‌های کاربر به‌روزرسانی شد.</value>
+  </data>
+  <data name="admin.rolePermissions.updated" xml:space="preserve">
+    <value>مجوزهای نقش به‌روزرسانی شد.</value>
+  </data>
+  <data name="admin.rolePermissions.adminLocked" xml:space="preserve">
+    <value>مجوزهای نقش مدیر غیرقابل‌تغییر است.</value>
+  </data>
+  <data name="admin.rolePermissions.invalid" xml:space="preserve">
+    <value>نقش «{0}» نامعتبر است.</value>
+  </data>
+  <data name="admin.rolePermissions.unknown" xml:space="preserve">
+    <value>مجوز(های) ناشناخته: {0}</value>
+  </data>
+  <data name="finance.payout.ownerInvalid" xml:space="preserve">
+    <value>مالک درخواست نامعتبر است.</value>
+  </data>
+  <data name="finance.payout.amountPositive" xml:space="preserve">
+    <value>مبلغ تسویه باید بزرگ‌تر از صفر باشد.</value>
+  </data>
+  <data name="finance.payout.ibanInvalid" xml:space="preserve">
+    <value>شمارهٔ شبا معتبر نیست (IR + ۲۴ رقم).</value>
+  </data>
+  <data name="finance.transaction.saleTitle" xml:space="preserve">
+    <value>فروش از استعلام پذیرفته‌شده</value>
+  </data>
+  <data name="finance.transaction.payoutTitle" xml:space="preserve">
+    <value>درخواست تسویه</value>
+  </data>
+  <data name="finance.payout.exceedsAvailable" xml:space="preserve">
+    <value>مبلغ درخواستی از موجودی قابل برداشت بیشتر است.</value>
+  </data>
+  <data name="finance.payout.created" xml:space="preserve">
+    <value>درخواست تسویه ثبت شد.</value>
+  </data>
+  <data name="dictionary.category.keyRequired" xml:space="preserve">
+    <value>کلید دسته‌بندی الزامی است.</value>
+  </data>
+  <data name="dictionary.category.keyMaxLength" xml:space="preserve">
+    <value>کلید دسته‌بندی حداکثر {0} کاراکتر است.</value>
+  </data>
+  <data name="dictionary.category.nameRequired" xml:space="preserve">
+    <value>نام دسته‌بندی الزامی است.</value>
+  </data>
+  <data name="dictionary.category.nameMaxLength" xml:space="preserve">
+    <value>نام دسته‌بندی حداکثر {0} کاراکتر است.</value>
+  </data>
+  <data name="dictionary.category.typeInvalid" xml:space="preserve">
+    <value>نوع دسته‌بندی نامعتبر است. مجاز: product، job، ad، service، article، livestock، checklist.</value>
+  </data>
+  <data name="dictionary.city.provinceInvalid" xml:space="preserve">
+    <value>استان شهر نامعتبر است.</value>
+  </data>
+  <data name="dictionary.city.nameRequired" xml:space="preserve">
+    <value>نام شهر الزامی است.</value>
+  </data>
+  <data name="dictionary.city.nameMaxLength" xml:space="preserve">
+    <value>نام شهر حداکثر {0} کاراکتر است.</value>
+  </data>
+  <data name="dictionary.province.nameRequired" xml:space="preserve">
+    <value>نام استان الزامی است.</value>
+  </data>
+  <data name="dictionary.province.nameMaxLength" xml:space="preserve">
+    <value>نام استان حداکثر {0} کاراکتر است.</value>
+  </data>
+  <data name="dictionary.province.slugRequired" xml:space="preserve">
+    <value>شناسهٔ لاتین استان الزامی است.</value>
+  </data>
+  <data name="dictionary.province.slugMaxLength" xml:space="preserve">
+    <value>شناسهٔ لاتین استان حداکثر {0} کاراکتر است.</value>
+  </data>
+  <data name="site.search.minLength" xml:space="preserve">
+    <value>عبارت جست‌وجو باید حداقل ۲ کاراکتر باشد.</value>
+  </data>
+  <data name="site.search.maxLength" xml:space="preserve">
+    <value>عبارت جست‌وجو حداکثر ۸۰ کاراکتر است.</value>
+  </data>
+  <data name="site.page.saved" xml:space="preserve">
+    <value>صفحه ذخیره شد.</value>
+  </data>
+  <data name="site.faq.created" xml:space="preserve">
+    <value>پرسش متداول ایجاد شد.</value>
+  </data>
+  <data name="site.faq.updated" xml:space="preserve">
+    <value>پرسش متداول به‌روزرسانی شد.</value>
+  </data>
+  <data name="site.contact.submitted" xml:space="preserve">
+    <value>پیام شما ثبت شد.</value>
+  </data>
+  <data name="site.contact.statusChanged" xml:space="preserve">
+    <value>وضعیت پیام تغییر کرد.</value>
+  </data>
+
+  <data name="site.validation.languageRequired" xml:space="preserve">
+    <value>حداقل یک زبان باید فعال باشد.</value>
+  </data>
+  <data name="site.validation.languageInvalid" xml:space="preserve">
+    <value>کد زبان معتبر نیست.</value>
+  </data>
+  <data name="site.validation.countryInvalid" xml:space="preserve">
+    <value>کد کشور معتبر نیست.</value>
+  </data>
+  <data name="site.validation.defaultLanguageInvalid" xml:space="preserve">
+    <value>زبان پیش‌فرض باید یکی از زبان‌های فعال باشد.</value>
+  </data>
+  <data name="site.settings.saved" xml:space="preserve">
+    <value>تنظیمات سایت ذخیره شد.</value>
+  </data>
+  <data name="moderation.reasonRequired" xml:space="preserve">
+    <value>برای رد/تعلیق/آرشیو، وارد کردن دلیل (حداقل ۵ کاراکتر) الزامی است.</value>
+  </data>
+  <data name="support.validation.cannedTitle" xml:space="preserve">
+    <value>عنوان پاسخ آماده باید بین ۲ تا ۱۵۰ کاراکتر باشد.</value>
+  </data>
+  <data name="support.validation.cannedBody" xml:space="preserve">
+    <value>متن پاسخ آماده باید بین ۵ تا ۴۰۰۰ کاراکتر باشد.</value>
+  </data>
+  <data name="support.validation.assigneeInvalid" xml:space="preserve">
+    <value>مسئول انتخاب‌شده باید یکی از اعضای فعال پشتیبانی باشد.</value>
+  </data>
+  <data name="support.ticket.assigned" xml:space="preserve"><value>مسئول تیکت تغییر کرد.</value></data>
+  <data name="support.ticket.noteAdded" xml:space="preserve"><value>یادداشت داخلی ثبت شد.</value></data>
+  <data name="support.canned.notFound" xml:space="preserve"><value>پاسخ آماده پیدا نشد.</value></data>
+  <data name="support.canned.created" xml:space="preserve"><value>پاسخ آماده ایجاد شد.</value></data>
+  <data name="support.canned.updated" xml:space="preserve"><value>پاسخ آماده به‌روزرسانی شد.</value></data>
+  <data name="support.canned.deleted" xml:space="preserve"><value>پاسخ آماده حذف شد.</value></data>
+  <data name="support.report.idsInvalid" xml:space="preserve"><value>هدف گزارش نامعتبر است.</value></data>
+  <data name="support.report.targetInvalid" xml:space="preserve"><value>نوع هدف گزارش نامعتبر است.</value></data>
+  <data name="support.report.reasonInvalid" xml:space="preserve"><value>دلیل گزارش نامعتبر است.</value></data>
+  <data name="support.report.descriptionLength" xml:space="preserve"><value>توضیح گزارش باید بین ۵ تا ۲۰۰۰ کاراکتر باشد.</value></data>
+  <data name="support.report.statusInvalid" xml:space="preserve"><value>وضعیت گزارش نامعتبر است.</value></data>
+  <data name="support.report.notFound" xml:space="preserve"><value>گزارش پیدا نشد.</value></data>
+  <data name="support.report.duplicate" xml:space="preserve"><value>برای این هدف یک گزارش باز دارید.</value></data>
+  <data name="support.report.self" xml:space="preserve"><value>نمی‌توانید خودتان را گزارش کنید.</value></data>
+  <data name="support.report.created" xml:space="preserve"><value>گزارش تخلف ثبت شد.</value></data>
+  <data name="support.report.statusChanged" xml:space="preserve"><value>وضعیت گزارش تغییر کرد.</value></data>
+  <data name="verification.idsInvalid" xml:space="preserve"><value>هدف تأیید هویت نامعتبر است.</value></data>
+  <data name="verification.targetInvalid" xml:space="preserve"><value>نوع هدف تأیید هویت نامعتبر است.</value></data>
+  <data name="verification.statusInvalid" xml:space="preserve"><value>وضعیت تأیید هویت نامعتبر است.</value></data>
+  <data name="verification.notOwned" xml:space="preserve"><value>این پروفایل متعلق به شما نیست.</value></data>
+  <data name="verification.duplicate" xml:space="preserve"><value>برای این پروفایل یک درخواست باز دارید.</value></data>
+  <data name="verification.notFound" xml:space="preserve"><value>درخواست تأیید هویت پیدا نشد.</value></data>
+  <data name="verification.reviewInvalid" xml:space="preserve"><value>تصمیم/دلیل بررسی نامعتبر است.</value></data>
+  <data name="verification.created" xml:space="preserve"><value>درخواست تأیید هویت ثبت شد.</value></data>
+  <data name="verification.reviewed" xml:space="preserve"><value>وضعیت تأیید هویت ثبت شد.</value></data>
+  <data name="site.search.typeInvalid" xml:space="preserve"><value>نوع جست‌وجو نامعتبر است.</value></data>
+  <data name="job.application.withdrawNotAllowed" xml:space="preserve"><value>این درخواست قابل انصراف نیست.</value></data>
+  <data name="job.application.answerRequired" xml:space="preserve"><value>پاسخ به سوالات اجباری آگهی الزامی است.</value></data>
+  <data name="job.application.resumeRequired" xml:space="preserve"><value>برای این آگهی ارسال رزومه (PDF یا Word) الزامی است.</value></data>
+  <data name="job.validation.applicationModeInvalid" xml:space="preserve"><value>نوع تقاضای استخدام نامعتبر است.</value></data>
+  <data name="job.applicationWithdrawn" xml:space="preserve"><value>از درخواست انصراف داده شد.</value></data>
+  <data name="dictionary.category.orderInvalid" xml:space="preserve"><value>ترتیب نمایش نامعتبر است.</value></data>
+  <data name="dictionary.category.priceInvalid" xml:space="preserve"><value>قیمت جایگاه نامعتبر است.</value></data>
+  <data name="dictionary.category.durationInvalid" xml:space="preserve"><value>مدت نمایش باید حداقل یک روز باشد.</value></data>
+  <data name="dictionary.category.duplicate" xml:space="preserve"><value>این کلید قبلاً تعریف شده است.</value></data>
+  <data name="dictionary.category.notFound" xml:space="preserve"><value>آیتم کاتالوگ پیدا نشد.</value></data>
+  <data name="dictionary.category.created" xml:space="preserve"><value>آیتم کاتالوگ ایجاد شد.</value></data>
+  <data name="dictionary.category.updated" xml:space="preserve"><value>آیتم کاتالوگ به‌روزرسانی شد.</value></data>
+  <data name="staffRole.nameInvalid" xml:space="preserve"><value>نام نقش باید بین ۲ تا ۱۲۰ کاراکتر باشد.</value></data>
+  <data name="staffRole.baseRoleInvalid" xml:space="preserve"><value>نقش پایه نامعتبر است.</value></data>
+  <data name="staffRole.notFound" xml:space="preserve"><value>نقش پیدا نشد.</value></data>
+  <data name="staffRole.inactive" xml:space="preserve"><value>این نقش غیرفعال است.</value></data>
+  <data name="staffRole.mobileRequired" xml:space="preserve"><value>شمارهٔ موبایل کاربر را وارد کنید.</value></data>
+  <data name="staffRole.userNotFound" xml:space="preserve"><value>کاربری با این موبایل پیدا نشد.</value></data>
+  <data name="staffRole.alreadyAssigned" xml:space="preserve"><value>این کاربر قبلاً به نقش اختصاص یافته است.</value></data>
+  <data name="staffRole.assignmentNotFound" xml:space="preserve"><value>اختصاص نقش پیدا نشد.</value></data>
+  <data name="ad.campaign.invalid" xml:space="preserve"><value>درخواست تبلیغ نامعتبر است.</value></data>
+  <data name="ad.campaign.titleLength" xml:space="preserve"><value>عنوان درخواست تبلیغ باید بین ۳ تا ۲۰۰ کاراکتر باشد.</value></data>
+  <data name="ad.campaign.notFound" xml:space="preserve"><value>درخواست تبلیغ پیدا نشد.</value></data>
+  <data name="ad.campaign.statusInvalid" xml:space="preserve"><value>وضعیت درخواست تبلیغ نامعتبر است.</value></data>
+  <data name="ad.inquiry.notFound" xml:space="preserve"><value>آگهی استعلام پیدا نشد.</value></data>
+  <data name="ad.inquiry.invalid" xml:space="preserve"><value>اطلاعات آگهی استعلام نامعتبر است.</value></data>
+  <data name="ad.inquiry.ownOffer" xml:space="preserve"><value>نمی‌توانید برای آگهی خودتان پیشنهاد ثبت کنید.</value></data>
+  <data name="ad.inquiry.notOwned" xml:space="preserve"><value>این آگهی استعلام متعلق به شما نیست.</value></data>
+  <data name="ad.inquiry.answerRequired" xml:space="preserve"><value>پاسخ به سوالات اجباری الزامی است.</value></data>
+  <data name="ad.offer.invalid" xml:space="preserve"><value>اطلاعات پیشنهاد نامعتبر است.</value></data>
+  <data name="ad.offer.notFound" xml:space="preserve"><value>پیشنهاد پیدا نشد.</value></data>
+  <data name="company.delegation.staffInvalid" xml:space="preserve"><value>کارمند انتخاب‌شده عضو این شرکت نیست.</value></data>
+  <data name="company.delegation.expiryPast" xml:space="preserve"><value>تاریخ پایان تفویض باید در آینده باشد.</value></data>
+  <data name="company.delegation.notFound" xml:space="preserve"><value>تفویض دسترسی پیدا نشد.</value></data>
+  <data name="contribution.invalid" xml:space="preserve"><value>اطلاعات مشارکت نامعتبر است.</value></data>
+  <data name="contribution.notFound" xml:space="preserve"><value>مشارکت پیدا نشد.</value></data>
+  <data name="site.validation.mediaLimitInvalid" xml:space="preserve"><value>محدودیت حجم رسانه نامعتبر است.</value></data>
+  <data name="site.validation.mediaSizeInvalid" xml:space="preserve"><value>ابعاد رسانه نامعتبر است.</value></data>
+  <data name="product.video.invalid" xml:space="preserve"><value>ویدئوی محصول نامعتبر است.</value></data>
+  <data name="product.video.notFound" xml:space="preserve"><value>ویدئو پیدا نشد.</value></data>
+  <data name="product.doc.limit" xml:space="preserve"><value>حداکثر تعداد مستند مجاز پلن شما {{0}} مورد است.</value></data>
+  <data name="product.video.limitCount" xml:space="preserve"><value>حداکثر تعداد ویدئوی مجاز پلن شما {{0}} مورد است.</value></data>
+  <data name="product.video.limitSize" xml:space="preserve"><value>حجم کل ویدئوها از سقف پلن ({{0}} مگابایت) بیشتر می‌شود.</value></data>
+  <data name="product.review.requiresDocsAccess" xml:space="preserve"><value>برای ثبت نظر، ابتدا باید دسترسی مشاهدهٔ مستندات این محصول تأیید شود.</value></data>
+  <data name="product.question.invalid" xml:space="preserve"><value>پرسش نامعتبر است.</value></data>
+  <data name="product.question.length" xml:space="preserve"><value>متن پرسش باید بین ۳ تا ۱۵۰۰ کاراکتر باشد.</value></data>
+  <data name="product.question.notFound" xml:space="preserve"><value>پرسش پیدا نشد.</value></data>
+  <data name="product.answer.length" xml:space="preserve"><value>متن پاسخ باید بین ۲ تا ۲۰۰۰ کاراکتر باشد.</value></data>
+  <data name="billing.plan.limit.productVideos" xml:space="preserve"><value>تعداد ویدئو</value></data>
+  <data name="billing.plan.limit.videoMb" xml:space="preserve"><value>حجم ویدئو</value></data>
+  <data name="farm.verified" xml:space="preserve">
+    <value>دامداری تأیید/رد شد.</value>
+  </data>
+  <data name="support.validation.requestTypeInvalid" xml:space="preserve">
+    <value>نوع درخواست نامعتبر است.</value>
+  </data>
+  <data name="support.validation.productRequired" xml:space="preserve">
+    <value>انتخاب تجهیز الزامی است.</value>
+  </data>
+  <data name="support.validation.productNotOwned" xml:space="preserve">
+    <value>این تجهیز در فهرست دستگاه‌های تأییدشده شما نیست.</value>
+  </data>
+  <data name="support.validation.farmRequired" xml:space="preserve">
+    <value>انتخاب دامداری الزامی است.</value>
+  </data>
+  <data name="support.validation.farmNotOwned" xml:space="preserve">
+    <value>این دامداری متعلق به شما نیست.</value>
+  </data>
+  <data name="support.validation.farmProvinceRequired" xml:space="preserve">
+    <value>دامداری انتخاب‌شده استان مشخصی ندارد.</value>
+  </data>
+  <data name="support.validation.noProviders" xml:space="preserve">
+    <value>در استان شما ارائه‌دهنده‌ای ثبت نشده است.</value>
+  </data>
+  <data name="support.validation.recipientInvalid" xml:space="preserve">
+    <value>دریافت‌کننده درخواست نامعتبر است.</value>
+  </data>
+  <data name="support.request.cancelAfterStart" xml:space="preserve">
+    <value>پس از شروع رسیدگی امکان لغو درخواست وجود ندارد.</value>
+  </data>
+  <data name="support.request.read" xml:space="preserve">
+    <value>درخواست خوانده شد.</value>
+  </data>
+  <data name="support.request.editLocked" xml:space="preserve">
+    <value>ویرایش درخواست پس از شروع رسیدگی امکان‌پذیر نیست.</value>
+  </data>
+  <data name="support.validation.providerOnlyAccept" xml:space="preserve">
+    <value>برای این نقش فقط ثبت «حاضر به همکاری هستم» مجاز است.</value>
+  </data>
+  <data name="support.request.updated" xml:space="preserve">
+    <value>درخواست ویرایش شد.</value>
+  </data>
+  <data name="provider.document.notFound" xml:space="preserve">
+    <value>مدرک پیدا نشد.</value>
+  </data>
+  <data name="provider.document.saved" xml:space="preserve">
+    <value>مدرک ذخیره شد.</value>
+  </data>
+  <data name="provider.document.deleted" xml:space="preserve">
+    <value>مدرک حذف شد.</value>
+  </data>
+  <data name="provider.document.notOwner" xml:space="preserve">
+    <value>این مدرک متعلق به پروفایل شما نیست.</value>
+  </data>
+  <data name="farm.delegation.memberInvalid" xml:space="preserve">
+    <value>این کاربر عضو دامداری نیست.</value>
+  </data>
+  <data name="farm.delegation.expiryPast" xml:space="preserve">
+    <value>زمان انقضا باید در آینده باشد.</value>
+  </data>
+  <data name="farm.delegation.notFound" xml:space="preserve">
+    <value>تفویض پیدا نشد.</value>
+  </data>
+  <data name="farm.delegation.created" xml:space="preserve">
+    <value>تفویض دسترسی ثبت شد.</value>
+  </data>
+  <data name="farm.delegation.revoked" xml:space="preserve">
+    <value>تفویض دسترسی لغو شد.</value>
+  </data>
+  <data name="contribution.invalidStatus" xml:space="preserve">
+    <value>وضعیت مشارکت نامعتبر است.</value>
+  </data>
+  <data name="product.lead.invalid" xml:space="preserve">
+    <value>درخواست نامعتبر است.</value>
+  </data>
+  <data name="product.lead.typeInvalid" xml:space="preserve">
+    <value>نوع درخواست نامعتبر است.</value>
+  </data>
+  <data name="product.lead.statusInvalid" xml:space="preserve">
+    <value>وضعیت درخواست نامعتبر است.</value>
+  </data>
+  <data name="product.lead.notFound" xml:space="preserve">
+    <value>درخواست پیدا نشد.</value>
+  </data>
+  <data name="product.lead.notOwner" xml:space="preserve">
+    <value>این درخواست متعلق به شرکت شما نیست.</value>
+  </data>
+  <data name="product.notPublished" xml:space="preserve">
+    <value>این محصول منتشر نشده است.</value>
+  </data>
+  <data name="product.lead.created" xml:space="preserve">
+    <value>درخواست شما ثبت شد.</value>
+  </data>
+  <data name="product.lead.statusChanged" xml:space="preserve">
+    <value>وضعیت درخواست تغییر کرد.</value>
+  </data>
+  <data name="checklist.action.autoMessageChecklist" xml:space="preserve">
+    <value>چک‌لیست «{0}» نیاز به بررسی دارد.</value>
+  </data>
+  <data name="checklist.action.settingsSaved" xml:space="preserve">
+    <value>تنظیمات اکشن چک‌لیست ذخیره شد.</value>
+  </data>
+  <data name="ad.campaign.durationInvalid" xml:space="preserve">
+    <value>مدت یا قیمت کمپین نامعتبر است.</value>
+  </data>
+  <data name="job.validation.formQuestionsRequired" xml:space="preserve">
+    <value>برای حالت فرم یا رزومه و فرم، حداقل یک سوال لازم است.</value>
+  </data>
+  <data name="ad.offer.notHandled" xml:space="preserve">
+    <value>ابتدا پیشنهاد را در وضعیت رسیدگی‌شده قرار دهید.</value>
+  </data>
+  <data name="checklist.updated" xml:space="preserve">
+    <value>چک‌لیست ویرایش شد.</value>
+  </data>
+  <data name="support.ticket.updated" xml:space="preserve">
+    <value>تیکت ویرایش شد.</value>
+  </data>
+  <data name="ad.campaign.notOwner" xml:space="preserve"><value>این درخواست تبلیغ متعلق به شما نیست.</value></data>
+  <data name="ad.campaign.locked" xml:space="preserve"><value>فقط درخواست‌های در انتظار قابل ویرایش هستند.</value></data>
+</root>

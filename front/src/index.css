@@ -1,0 +1,848 @@
+@import "tailwindcss";
+
+/* ⚠️ Tailwind v4 همهٔ فایل‌های پروژه را برای نام کلاس اسکن می‌کند — از جمله
+   Markdown. مستندات پر از کلاس «نمونه» است و باعث تولید CSS بی‌استفاده
+   می‌شود؛ این پوشه‌ها را از اسکن خارج کن.
+   اگر پوشهٔ مستند جدیدی اضافه کردی، @source not آن را هم اضافه کن. */
+@source not "../docs";
+@source not "../../docs";
+@source not "../dist";
+
+/* ==========================================================================
+   index.css — منبع یگانهٔ توکن‌های طراحی Clinic (Cool Blue)
+   --------------------------------------------------------------------------
+   قاعده: هیچ کامپوننتی رنگ خام (مثل bg-indigo-600 یا #fff) استفاده نمی‌کند؛
+   فقط توکن‌های معنایی (bg-surface، text-fg-muted، border-outline-variant ...).
+
+   پالت از پروتوتایپ HTML (تصویر مرجع پالت Cool Blue) گرفته شده تا
+   ظاهر React با صفحات طراحی‌شده یکی باشد:
+     primary   #3e738e  (سبز یشمی تیره)
+     secondary #505359  (طلایی)
+     surface   #eef3f6  (کرم روشن — پس‌زمینه)
+     کارت‌ها    #ffffff  (surface-container-lowest)
+
+   ⚠️ اگر Tailwind کلاس تولید نکرد، یعنی توکن در @theme تعریف نشده است.
+   ========================================================================== */
+
+@custom-variant dark (&:where([data-theme="dark"], [data-theme="dark"] *));
+
+/* --------------------------------------------------------------------------
+   ۰) فونت‌های محلی (آفلاین) — فایل‌ها در public/assets/fonts کپی شده‌اند.
+   -------------------------------------------------------------------------- */
+@font-face {
+  font-family: "Vazirmatn";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/assets/fonts/vazirmatn-arabic-400.woff2") format("woff2");
+  unicode-range: U+0600-06FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE80-FEFC;
+}
+@font-face {
+  font-family: "Vazirmatn";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/assets/fonts/vazirmatn-latin-400.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304,
+    U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "Vazirmatn";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("/assets/fonts/vazirmatn-arabic-500.woff2") format("woff2");
+  unicode-range: U+0600-06FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE80-FEFC;
+}
+@font-face {
+  font-family: "Vazirmatn";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("/assets/fonts/vazirmatn-latin-500.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304,
+    U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "Vazirmatn";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("/assets/fonts/vazirmatn-arabic-600.woff2") format("woff2");
+  unicode-range: U+0600-06FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE80-FEFC;
+}
+@font-face {
+  font-family: "Vazirmatn";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("/assets/fonts/vazirmatn-latin-600.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304,
+    U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "Vazirmatn";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("/assets/fonts/vazirmatn-arabic-700.woff2") format("woff2");
+  unicode-range: U+0600-06FF, U+200C-200E, U+2010-2011, U+204F, U+2E41, U+FB50-FDFF, U+FE80-FEFC;
+}
+@font-face {
+  font-family: "Vazirmatn";
+  font-style: normal;
+  font-weight: 700;
+  font-display: swap;
+  src: url("/assets/fonts/vazirmatn-latin-700.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304,
+    U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+@font-face {
+  font-family: "JetBrains Mono";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("/assets/fonts/jetbrains-mono-400.woff2") format("woff2");
+}
+@font-face {
+  font-family: "JetBrains Mono";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("/assets/fonts/jetbrains-mono-500.woff2") format("woff2");
+}
+/* نسخهٔ subset (~۱۷۵KB) — فقط آیکون‌های src/shared/ui/icon-names.txt.
+   فونت کامل (~۳٫۴MB) در scripts/fonts است؛ بازسازی: npm run icons:subset
+   ⚠️ font-display: block عمدی است: با swap، نام لاتین آیکون (مثل «search»)
+   تا بارگذاری فونت دیده می‌شد. preload در index.html این انتظار را کوتاه می‌کند. */
+@font-face {
+  font-family: "Material Symbols Outlined";
+  font-style: normal;
+  font-weight: 100 700;
+  font-display: block;
+  src: url("/assets/fonts/material-symbols-outlined.woff2") format("woff2");
+}
+
+/* --------------------------------------------------------------------------
+   ۱) توکن‌های روشن — پالت Clinic (Cool Blue)
+   -------------------------------------------------------------------------- */
+:root {
+  /* سطوح */
+  --canvas: #eef3f6;
+  --surface: #eef3f6;
+  --surface-2: #e7eef2;
+  --surface-3: #dde7ed;
+  --surface-container-lowest: #ffffff;
+  --surface-container-low: #f3f7f9;
+  --surface-container: #e9f0f4;
+  --surface-container-high: #dde7ed;
+  --surface-container-highest: #d3dfe7;
+  --surface-dim: #cdd9e2;
+  --surface-bright: #f5f9fb;
+  --surface-variant: #d6e1e8;
+  --surface-tint: #3e738e;
+
+  /* متن */
+  --fg: #1e2a30;
+  --on-surface: #1e2a30;
+  --on-background: #1e2a30;
+  --fg-muted: #45565f;
+  --on-surface-variant: #45565f;
+  --fg-subtle: #6b7d87;
+  --outline: #6b7d87;
+  --outline-variant: #c2d2db;
+
+  /* مرز */
+  --border: #d9e3e9;
+  --border-strong: #c2d2db;
+
+  /* برند */
+  --primary: #3e738e;
+  --primary-container: #3e738e;
+  --primary-light: #4f87a2;
+  --primary-hover: #356278;
+  --primary-fg: #ffffff;
+  --on-primary: #ffffff;
+  --on-primary-container: #ffffff;
+  --primary-fixed: #c6dce6;
+  --primary-fixed-dim: #a9c8d7;
+  --primary-soft: #e7f0f5;
+  --primary-soft-fg: #2c5568;
+
+  /* طلایی */
+  --secondary: #505359;
+  --secondary-container: #c6dce6;
+  --on-secondary: #ffffff;
+  --on-secondary-container: #2c3a40;
+  --secondary-fixed: #dfe4e8;
+  --secondary-fixed-dim: #bfc6cc;
+
+  /* وضعیت */
+  --success: #2f7d5b;
+  --success-soft: #e6f2ec;
+  --warning: #b8791f;
+  --warning-soft: #f6eede;
+  --danger: #b23b3b;
+  --error: #b23b3b;
+  --danger-hover: #8f2d2d;
+  --danger-soft: #f6e6e6;
+  --error-container: #f2d6d6;
+  --on-error: #ffffff;
+  --on-error-container: #7a2626;
+  --info: #2f6f9e;
+  --info-soft: #e6f0f6;
+
+  /* VIP */
+  --vip-gold: #b08d3f;
+  --vip-silver: #c2d2db;
+  --vip-bronze: #a06a3a;
+
+  /* معکوس */
+  --inverse-surface: #1e2a30;
+  --inverse-on-surface: #eef3f6;
+  --inverse-primary: #a9c8d7;
+
+  --ring: rgb(62 115 142 / 0.25);
+  --overlay: rgb(30 42 48 / 0.45);
+
+  --shadow-card: 0 1px 1px rgb(40 60 70 / 0.04), 0 2px 6px -1px rgb(40 60 70 / 0.06),
+    0 14px 34px -20px rgb(40 60 70 / 0.22);
+  --shadow-pop: 0 20px 45px -20px rgb(40 60 70 / 0.38);
+
+  --radius: 0.75rem;
+  color-scheme: light;
+}
+
+/* --------------------------------------------------------------------------
+   ۲) توکن‌های تاریک (تم اختیاری — پروتوتایپ روشن است)
+   -------------------------------------------------------------------------- */
+[data-theme="dark"] {
+  --canvas: #12181c;
+  --surface: #12181c;
+  --surface-2: #182026;
+  --surface-3: #1f282f;
+  --surface-container-lowest: #161d22;
+  --surface-container-low: #1b242a;
+  --surface-container: #212b32;
+  --surface-container-high: #29353d;
+  --surface-container-highest: #313f48;
+  --surface-dim: #0e1418;
+  --surface-bright: #1f282f;
+  --surface-variant: #313f48;
+  --surface-tint: #7fb0c7;
+
+  --fg: #e6eef2;
+  --on-surface: #e6eef2;
+  --on-background: #e6eef2;
+  --fg-muted: #b3c2ca;
+  --on-surface-variant: #b3c2ca;
+  --fg-subtle: #8496a0;
+  --outline: #8496a0;
+  --outline-variant: #37454e;
+
+  --border: #263138;
+  --border-strong: #37454e;
+
+  --primary: #7fb0c7;
+  --primary-container: #3e738e;
+  --primary-light: #9cc6da;
+  --primary-hover: #8fbccf;
+  --primary-fg: #0f1a20;
+  --on-primary: #0f1a20;
+  --on-primary-container: #ffffff;
+  --primary-fixed: #7fb0c7;
+  --primary-fixed-dim: #5f93ac;
+  --primary-soft: #1c2a31;
+  --primary-soft-fg: #c6dce6;
+
+  --secondary: #bfc6cc;
+  --secondary-container: #3a3d42;
+  --on-secondary: #1a1c1f;
+  --on-secondary-container: #dfe4e8;
+  --secondary-fixed: #bfc6cc;
+  --secondary-fixed-dim: #9aa1a8;
+
+  --success: #6fbf95;
+  --success-soft: #14281f;
+  --warning: #e0a860;
+  --warning-soft: #2e2410;
+  --danger: #e0938f;
+  --error: #e0938f;
+  --danger-hover: #f2d6d6;
+  --danger-soft: #2f1815;
+  --error-container: #4a211d;
+  --on-error: #2b0f0d;
+  --on-error-container: #f2d6d6;
+  --info: #7fb0d8;
+  --info-soft: #10242f;
+
+  --vip-gold: #d9c07a;
+  --vip-silver: #cfd6d2;
+  --vip-bronze: #d99a5b;
+
+  --inverse-surface: #e6eef2;
+  --inverse-on-surface: #1e2a30;
+  --inverse-primary: #3e738e;
+
+  --ring: rgb(127 176 199 / 0.4);
+  --overlay: rgb(8 12 14 / 0.7);
+
+  --shadow-card: 0 1px 2px rgb(0 0 0 / 0.3), 0 16px 40px -24px rgb(0 0 0 / 0.8);
+  --shadow-pop: 0 24px 60px -24px rgb(0 0 0 / 0.85);
+
+  color-scheme: dark;
+}
+
+/* --------------------------------------------------------------------------
+   ۳) نگاشت توکن‌ها به Tailwind
+   -------------------------------------------------------------------------- */
+@theme inline {
+  /* سطوح */
+  --color-canvas: var(--canvas);
+  --color-surface: var(--surface);
+  --color-surface-2: var(--surface-2);
+  --color-surface-3: var(--surface-3);
+  --color-surface-container-lowest: var(--surface-container-lowest);
+  --color-surface-container-low: var(--surface-container-low);
+  --color-surface-container: var(--surface-container);
+  --color-surface-container-high: var(--surface-container-high);
+  --color-surface-container-highest: var(--surface-container-highest);
+  --color-surface-dim: var(--surface-dim);
+  --color-surface-bright: var(--surface-bright);
+  --color-surface-variant: var(--surface-variant);
+  --color-surface-tint: var(--surface-tint);
+
+  /* متن */
+  --color-fg: var(--fg);
+  --color-fg-muted: var(--fg-muted);
+  --color-fg-subtle: var(--fg-subtle);
+  --color-on-surface: var(--on-surface);
+  --color-on-surface-variant: var(--on-surface-variant);
+  --color-on-background: var(--on-background);
+  --color-outline: var(--outline);
+  --color-outline-variant: var(--outline-variant);
+
+  /* مرز */
+  --color-border: var(--border);
+  --color-border-strong: var(--border-strong);
+
+  /* برند */
+  --color-primary: var(--primary);
+  --color-primary-container: var(--primary-container);
+  --color-primary-light: var(--primary-light);
+  --color-primary-hover: var(--primary-hover);
+  --color-primary-fg: var(--primary-fg);
+  --color-on-primary: var(--on-primary);
+  --color-on-primary-container: var(--on-primary-container);
+  --color-primary-fixed: var(--primary-fixed);
+  --color-primary-fixed-dim: var(--primary-fixed-dim);
+  --color-primary-soft: var(--primary-soft);
+  --color-primary-soft-fg: var(--primary-soft-fg);
+
+  --color-secondary: var(--secondary);
+  --color-secondary-container: var(--secondary-container);
+  --color-on-secondary: var(--on-secondary);
+  --color-on-secondary-container: var(--on-secondary-container);
+  --color-secondary-fixed: var(--secondary-fixed);
+  --color-secondary-fixed-dim: var(--secondary-fixed-dim);
+
+  /* وضعیت */
+  --color-success: var(--success);
+  --color-success-soft: var(--success-soft);
+  --color-warning: var(--warning);
+  --color-warning-soft: var(--warning-soft);
+  --color-danger: var(--danger);
+  --color-error: var(--error);
+  --color-danger-hover: var(--danger-hover);
+  --color-danger-soft: var(--danger-soft);
+  --color-error-container: var(--error-container);
+  --color-on-error: var(--on-error);
+  --color-on-error-container: var(--on-error-container);
+  --color-info: var(--info);
+  --color-info-soft: var(--info-soft);
+
+  /* VIP و معکوس */
+  --color-vip-gold: var(--vip-gold);
+  --color-vip-silver: var(--vip-silver);
+  --color-vip-bronze: var(--vip-bronze);
+  --color-inverse-surface: var(--inverse-surface);
+  --color-inverse-on-surface: var(--inverse-on-surface);
+  --color-inverse-primary: var(--inverse-primary);
+
+  --color-overlay: var(--overlay);
+
+  /* سایه/شعاع */
+  --shadow-card: var(--shadow-card);
+  --shadow-pop: var(--shadow-pop);
+  --shadow-header: 0 1px 2px rgb(40 60 70 / 0.04), 0 6px 20px -12px rgb(40 60 70 / 0.18);
+  --shadow-nav: 0 8px 28px rgb(62 115 142 / 0.14);
+  --shadow-nav-bar: 0 -2px 12px rgb(62 115 142 / 0.05);
+  --radius-card: var(--radius);
+
+  /* فونت */
+  --font-sans: "Vazirmatn", "IRANSans", "Segoe UI", Tahoma, system-ui, sans-serif;
+  --font-mono: "JetBrains Mono", "Cascadia Code", Consolas, monospace;
+
+  /* تایپ‌اسکیل پروتوتایپ */
+  --text-display-lg: 3rem;
+  --text-display-lg--line-height: 3.75rem;
+  --text-display-lg--letter-spacing: -0.02em;
+  --text-display-lg--font-weight: 700;
+
+  --text-headline-lg: 2rem;
+  --text-headline-lg--line-height: 2.5rem;
+  --text-headline-lg--letter-spacing: -0.015em;
+  --text-headline-lg--font-weight: 600;
+
+  --text-headline-lg-mobile: 1.5rem;
+  --text-headline-lg-mobile--line-height: 2rem;
+  --text-headline-lg-mobile--font-weight: 600;
+
+  --text-headline-md: 1.5rem;
+  --text-headline-md--line-height: 2rem;
+  --text-headline-md--font-weight: 600;
+
+  --text-headline-sm: 1.25rem;
+  --text-headline-sm--line-height: 1.75rem;
+  --text-headline-sm--font-weight: 600;
+
+  --text-title-md: 1.125rem;
+  --text-title-md--line-height: 1.6rem;
+  --text-title-md--font-weight: 500;
+
+  --text-body-lg: 1rem;
+  --text-body-lg--line-height: 1.65rem;
+  --text-body-lg--font-weight: 400;
+
+  --text-body-md: 0.875rem;
+  --text-body-md--line-height: 1.5rem;
+  --text-body-md--font-weight: 400;
+
+  --text-body-sm: 0.75rem;
+  --text-body-sm--line-height: 1.25rem;
+  --text-body-sm--font-weight: 400;
+
+  --text-label-md: 0.8125rem;
+  --text-label-md--line-height: 1.2rem;
+  --text-label-md--letter-spacing: 0.02em;
+  --text-label-md--font-weight: 500;
+
+  --text-label-sm: 0.6875rem;
+  --text-label-sm--line-height: 1rem;
+  --text-label-sm--letter-spacing: 0.04em;
+  --text-label-sm--font-weight: 500;
+
+  /* آیکون متریال */
+  --font-material: "Material Symbols Outlined";
+}
+
+/* --------------------------------------------------------------------------
+   ۴) پایه
+   -------------------------------------------------------------------------- */
+@layer base {
+  * {
+    border-color: var(--border);
+  }
+
+  html {
+    -webkit-text-size-adjust: 100%;
+    scroll-behavior: smooth;
+  }
+
+  /* فونت هر زبان از رجیستری (`languages.json` → `data-font` روی <html>).
+     Vazirmatn با unicode-range فقط زیرمجموعهٔ همان زبان را دانلود می‌کند؛
+     برای زبان‌های `system` فونت سیستمی بدون دانلود اضافه استفاده می‌شود. */
+  html[data-font="system"] {
+    --font-sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+  }
+
+  html,
+  body {
+    width: 100%;
+    margin: 0;
+    padding: 0;
+    background-color: var(--canvas);
+    font-family: var(--font-sans);
+  }
+
+  body {
+    @apply text-fg antialiased;
+    min-height: 100dvh;
+    overscroll-behavior-y: none;
+    -webkit-tap-highlight-color: transparent;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-weight: 700;
+  }
+
+  /* هم‌رفتار با پروتوتایپ: فاصلهٔ ابتدا/انتهای محتوا حذف می‌شود */
+  main > :first-child {
+    margin-top: 0 !important;
+  }
+
+  main > :last-child {
+    margin-bottom: 0 !important;
+  }
+
+  /* عددهای فارسی در فرم‌ها راست‌چین نشوند */
+  input[type="number"] {
+    direction: ltr;
+    text-align: right;
+  }
+
+  ::selection {
+    background: rgb(62 115 142 / 0.1);
+  }
+
+  :focus-visible {
+    outline: 2px solid var(--primary);
+    outline-offset: 2px;
+  }
+
+  /* اسکرول‌بار نازک و هم‌رنگ تم */
+  * {
+    scrollbar-width: thin;
+    scrollbar-color: var(--border-strong) transparent;
+  }
+
+  *::-webkit-scrollbar {
+    width: 10px;
+    height: 10px;
+  }
+
+  *::-webkit-scrollbar-thumb {
+    background: var(--border-strong);
+    border-radius: 999px;
+    border: 3px solid transparent;
+    background-clip: content-box;
+  }
+
+  *::-webkit-scrollbar-track {
+    background: transparent;
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    *,
+    *::before,
+    *::after {
+      animation-duration: 0.01ms !important;
+      animation-iteration-count: 1 !important;
+      transition-duration: 0.01ms !important;
+      scroll-behavior: auto !important;
+    }
+  }
+}
+
+/* --------------------------------------------------------------------------
+   ۵) آیکون متریال (هم‌نام با کلاس پروتوتایپ)
+   -------------------------------------------------------------------------- */
+/* ⚠️ داخل لایهٔ components تعریف می‌شود تا یوتیلیتی‌های سایز
+   (مثل `text-[20px]`) بتوانند font-size را بازنویسی کنند؛ در CSS بدون لایه،
+   این قاعده بر utilities غلبه می‌کرد و همهٔ آیکون‌ها ۲۴px می‌ماندند. */
+@layer components {
+  .material-symbols-outlined {
+    font-family: "Material Symbols Outlined";
+    font-weight: normal;
+    font-style: normal;
+    font-size: 24px;
+    line-height: 1;
+    letter-spacing: normal;
+    text-transform: none;
+    display: inline-block;
+    white-space: nowrap;
+    word-wrap: normal;
+    direction: ltr;
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+    text-rendering: optimizeLegibility;
+    font-feature-settings: "liga";
+    font-variation-settings: "FILL" 0, "wght" 400, "GRAD" 0, "opsz" 24;
+    flex-shrink: 0;
+  }
+
+  /* آیکون جهت‌دار (فلش/شِورون جریان خواندن): در LTR آینه می‌شود تا جهت
+     «جلو/عقب» درست بماند؛ در RTL دست‌نخورده است. */
+  [dir="ltr"] .icon-mirror {
+    transform: scaleX(-1);
+  }
+}
+
+/* --------------------------------------------------------------------------
+   ۶) کلاس‌های کمکی مشترک پروتوتایپ
+   -------------------------------------------------------------------------- */
+@layer utilities {
+  .glass {
+    background: rgb(238 243 246 / 0.85);
+    backdrop-filter: blur(20px);
+    -webkit-backdrop-filter: blur(20px);
+  }
+
+  [data-theme="dark"] .glass {
+    background: rgb(18 24 28 / 0.85);
+  }
+
+  .pb-safe {
+    padding-bottom: env(safe-area-inset-bottom, 0px);
+  }
+
+  .pt-safe {
+    padding-top: env(safe-area-inset-top, 0px);
+  }
+
+  .no-scrollbar::-webkit-scrollbar {
+    display: none;
+  }
+
+  .no-scrollbar {
+    -ms-overflow-style: none;
+    scrollbar-width: none;
+  }
+
+  .scroll-smooth-x {
+    scroll-behavior: smooth;
+    -webkit-overflow-scrolling: touch;
+  }
+
+  /* کلاس‌های اسنپ پروتوتایپ (در HTML داخل <style> صفحه تعریف شده بودند) */
+  .snap-x-mandatory {
+    scroll-snap-type: x mandatory;
+  }
+
+  .snap-start {
+    scroll-snap-align: start;
+  }
+
+  .animate-fade-in {
+    animation: fade-in 0.4s ease-out;
+  }
+
+  .animate-pulse-dot {
+    animation: pulse-dot 2s ease-in-out infinite;
+  }
+
+  .animate-pulse-soft {
+    animation: pulse-soft 3s ease-in-out infinite;
+  }
+
+  .animate-shake {
+    animation: shake 0.4s ease-out;
+  }
+
+  .slider-360 {
+    -webkit-appearance: none;
+    appearance: none;
+    height: 6px;
+    border-radius: 9999px;
+    background: var(--surface-container);
+    outline: none;
+  }
+
+  .slider-360::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+    width: 22px;
+    height: 22px;
+    border-radius: 50%;
+    background: var(--primary);
+    cursor: pointer;
+    box-shadow: 0 2px 6px rgb(62 115 142 / 0.3);
+    border: 3px solid #ffffff;
+  }
+
+  .slider-360::-moz-range-thumb {
+    width: 22px;
+    height: 22px;
+    border-radius: 50%;
+    background: var(--primary);
+    cursor: pointer;
+    box-shadow: 0 2px 6px rgb(62 115 142 / 0.3);
+    border: 3px solid #ffffff;
+  }
+
+  /* فقط موبایل: در دسکتاپ همین گرید با کلاس‌های `md:hidden` / `md:grid`
+     جایگزین می‌شود، پس این قاعده نباید `display` دسکتاپ را بازنویسی کند. */
+  @media (width < 48rem) {
+    .product-grid-horizontal {
+      display: grid;
+      grid-template-rows: repeat(2, auto);
+      grid-auto-flow: column;
+      grid-auto-columns: minmax(280px, 280px);
+      gap: 12px;
+      overflow-x: auto;
+      scroll-snap-type: x mandatory;
+    }
+  }
+
+  /* اعداد لاتین در متن فارسی بدون شکستن جهت */
+  .num {
+    font-variant-numeric: tabular-nums;
+    unicode-bidi: plaintext;
+  }
+
+  /* نوبار پایین موبایل — دایرهٔ شناور روی تب فعال */
+  .ifarm-bn .ifarm-nb-circle {
+    position: absolute;
+    top: -18px;
+    left: 50%;
+    transform: translateX(-50%) scale(0.6);
+    width: 52px;
+    height: 52px;
+    border-radius: 9999px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #4f87a2, #3e738e);
+    color: #ffffff;
+    border: 4px solid #eef3f6;
+    box-shadow: 0 6px 16px rgb(62 115 142 / 0.35);
+    opacity: 0;
+    pointer-events: none;
+    transition: opacity 0.3s, transform 0.3s;
+    z-index: 1;
+  }
+
+  .ifarm-bn li.is-active .ifarm-nb-circle {
+    opacity: 1;
+    transform: translateX(-50%) scale(1);
+  }
+
+  .ifarm-bn li.is-active .ifarm-nb-ico {
+    opacity: 0;
+  }
+
+  .ifarm-bn a,
+  .ifarm-bn .ifarm-nb-ico {
+    transition: color 0.25s, opacity 0.25s;
+  }
+}
+
+@layer components {
+  .card {
+    @apply bg-surface-container-lowest border border-outline-variant/40 rounded-card shadow-card;
+  }
+
+  /* کارت تعاملی (قابل‌کلیک/KPI): بلند شدن ملایم هنگام hover — طبق ترند
+     «elevation به‌عنوان نشانهٔ تعامل»، بدون شلوغی. */
+  .card-interactive {
+    transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+  }
+  .card-interactive:hover {
+    transform: translateY(-2px);
+    border-color: var(--border-strong);
+    box-shadow: var(--shadow-pop);
+  }
+  @media (prefers-reduced-motion: reduce) {
+    .card-interactive:hover {
+      transform: none;
+    }
+  }
+
+  .surface-muted {
+    @apply bg-surface-container-low text-on-surface-variant;
+  }
+
+  .skeleton {
+    @apply rounded-md bg-surface-container;
+    position: relative;
+    overflow: hidden;
+  }
+
+  .skeleton::after {
+    content: "";
+    position: absolute;
+    inset: 0;
+    transform: translateX(-100%);
+    background: linear-gradient(90deg, transparent, rgb(255 255 255 / 0.18), transparent);
+    animation: shimmer 1.6s infinite;
+  }
+
+  .animate-in {
+    animation: fade-slide-in 0.22s ease-out both;
+  }
+
+  .animate-pop {
+    animation: pop-in 0.16s ease-out both;
+  }
+}
+
+@keyframes shimmer {
+  100% {
+    transform: translateX(100%);
+  }
+}
+
+@keyframes fade-slide-in {
+  from {
+    opacity: 0;
+    transform: translateY(6px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes pop-in {
+  from {
+    opacity: 0;
+    transform: scale(0.97);
+  }
+  to {
+    opacity: 1;
+    transform: scale(1);
+  }
+}
+
+@keyframes pulse-dot {
+  0%,
+  100% {
+    opacity: 1;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.5;
+    transform: scale(0.8);
+  }
+}
+
+@keyframes pulse-soft {
+  0%,
+  100% {
+    opacity: 0.4;
+    transform: scale(1);
+  }
+  50% {
+    opacity: 0.7;
+    transform: scale(1.05);
+  }
+}
+
+@keyframes fade-in {
+  from {
+    opacity: 0;
+    transform: translateY(8px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes shake {
+  0%,
+  100% {
+    transform: translateX(0);
+  }
+  25% {
+    transform: translateX(-8px);
+  }
+  75% {
+    transform: translateX(8px);
+  }
+}

@@ -1,0 +1,88 @@
+{
+  "header": {
+    "close": "Close",
+    "back": "Back",
+    "search": "Search",
+    "save": "Save",
+    "share": "Share",
+    "notifications": "Notifications",
+    "backHome": "Back to home",
+    "backToAdmin": "Back to admin panel",
+    "searchProducts": "Search products...",
+    "searchHint": "Search products, companies...",
+    "appTitle": "Multispecialty Clinic",
+    "brandSubtitle": "Dental, OB-GYN, general practice and sonography"
+  },
+  "notFound": {
+    "title": "Page not found",
+    "body": "This address does not exist or has moved."
+  },
+  "account": {
+    "profile": "My profile",
+    "settings": "Account settings",
+    "signInAria": "Sign in to account",
+    "signIn": "Sign in",
+    "menuAria": "Account menu",
+    "guestName": "User",
+    "loggingOut": "Signing out…",
+    "logout": "Sign out"
+  },
+  "groups": {
+    "ops": "Operations",
+    "settings": "Settings"
+  },
+  "nav": {
+    "home": "Home",
+    "siteHome": "Site home",
+    "clinicAppointments": "Appointments and reception",
+    "clinicPatients": "Patients",
+    "clinicDoctors": "Doctors and hours",
+    "lockedAria": "{{label}} — sign-in required",
+    "clinicPanel": "Clinic Panel",
+    "clinicQueue": "Queue",
+    "myAppointments": "My appointments",
+    "clinicBilling": "Billing",
+    "clinicReports": "Reports",
+    "clinicSpecialties": "Specialties",
+    "clinicWaitlist": "Waitlist",
+    "clinicInventory": "Inventory",
+    "panelHome": "Dashboard"
+  },
+  "panels": {
+    "clinic": {
+      "label": "Clinic panel",
+      "search": "Search patients, doctors and appointments..."
+    }
+  },
+  "guest": {
+    "signInToast": "Sign in to your account"
+  },
+  "guards": {
+    "preparingSession": "Preparing your session…",
+    "roleTitle": "This panel is not for your role",
+    "roleBody": "Sign in with an account that has the relevant role, or use your own panel."
+  },
+  "pageLoader": {
+    "label": "Loading page…",
+    "logoAlt": "iFarm Plus logo"
+  },
+  "errorBoundary": {
+    "title": "An unexpected error occurred",
+    "body": "The page did not load correctly. You can reload the page; if the problem continues, report the ID below to support.",
+    "reload": "Reload page"
+  },
+  "legal": {
+    "termsTitle": "Terms of Use",
+    "termsBody": "The clinic platform terms of use will be added soon.",
+    "privacyTitle": "Privacy Policy",
+    "privacyBody": "The privacy policy and patient-data protection terms will be added soon."
+  },
+  "forbidden": {
+    "title": "Access denied",
+    "body": "You do not have permission to access this area."
+  },
+  "logout": "Sign out",
+  "doctor": {
+    "board": "Waiting board"
+  }
+}

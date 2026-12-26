@@ -1,0 +1,59 @@
+# ============================================================================
+#  .gitignore بک‌اند — خروجی ساخت، ابزارها و **همهٔ** فایل‌های حاوی راز
+# ============================================================================
+
+## ساخت و ابزار
+bin/
+obj/
+[Bb]in/
+[Oo]bj/
+.vs/
+.vscode/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.DotSettings.user
+.vshost.exe*
+_ReSharper*/
+[Tt]est[Rr]esult*/
+TestResults/
+coverage/
+*.coverage
+*.coveragexml
+
+## تنظیمات محلی و رازها
+.env
+.env.*
+!.env.example
+appsettings.Local.json
+appsettings.*.Local.json
+secrets.json
+*.pfx
+*.p12
+*.key
+*.pem
+
+## لاگ‌ها و داده‌های محلی
+logs/
+*.log
+App_Data/
+uploads/
+*.db
+*.mdf
+*.ldf
+*.sqlite
+*.sqlite3
+
+## سیستم‌عامل
+.DS_Store
+Thumbs.db
+desktop.ini
+
+## ابزارهای موقت
+.build-*/
+.ef-out/
+*.tmp
+*.bak
+*.orig
+*.rej

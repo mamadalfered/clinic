@@ -1,0 +1,11 @@
+{
+  "name": "clinic",
+  "version": "0.1.0",
+  "private": true,
+  "description": "ریشهٔ مخزن iFarm Plus — اسکریپت‌های بررسی و ابزار مشترک بین بک‌اند و فرانت.",
+  "scripts": {
+    "check:docs": "node scripts/check-docs.mjs",
+    "check:backend:structure": "node scripts/check-backend-structure.mjs",
+    "guide:build": "node scripts/build-guide.mjs"
+  }
+}

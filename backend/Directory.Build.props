@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  Directory.Build.props — تنظیمات مشترک همهٔ پروژه‌های بک‌اند.
+
+  ۱) NuGetAudit=false: بررسی آسیب‌پذیری بسته‌ها به اتصال زندهٔ NuGet نیاز دارد.
+     روی ماشین آفلاین هر restore هشدار NU1900 می‌دهد و قاعدهٔ «build با صفر
+     هشدار» را می‌شکند. بازبینی وابستگی‌ها باید در CI با شبکه انجام شود.
+  ۲) TreatWarningsAsErrors عمداً روشن **نیست** تا هشدارهای ناخواسته در
+     شروع کار پروژه build را متوقف نکنند؛ ولی هدف، صفر هشدار است.
+
+  LangVersion=latest و Nullable در هر پروژه جدا تنظیم می‌شود (شفاف‌تر است).
+-->
+<Project>
+
+  <PropertyGroup>
+    <NuGetAudit>false</NuGetAudit>
+    <EnforceCodeStyleInBuild>false</EnforceCodeStyleInBuild>
+    <GenerateDocumentationFile>false</GenerateDocumentationFile>
+    <Deterministic>true</Deterministic>
+    <InvariantGlobalization>false</InvariantGlobalization>
+  </PropertyGroup>
+
+</Project>

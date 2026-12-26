@@ -1,0 +1,30 @@
+# ============================================================================
+#  .dockerignore — context ساخت ایمیج‌ها را کوچک و امن نگه می‌دارد.
+#  ⚠️ بدون این فایل، node_modules/bin/obj میزبان وارد ایمیج می‌شود و build
+#     را می‌شکند یا معماری اشتباه می‌آورد.
+# ============================================================================
+
+**/node_modules
+**/bin
+**/obj
+**/dist
+**/dist-ssr
+**/coverage
+**/TestResults
+**/.vs
+**/.vite
+**/.preview
+
+.git
+.gitignore
+.gitattributes
+.github
+
+**/.env
+**/.env.local
+**/.env.*.local
+deploy/.env
+
+*.log
+*.md
+!README.md

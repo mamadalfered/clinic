@@ -1,0 +1,6 @@
+{
+  "src/features/admin/components/AdminVipBlock.jsx": {
+    "rules": ["record-array"],
+    "reason": "آرایهٔ `candidates` دادهٔ استاتیک نیست: سه شاخه از /api/providers، /api/companies و /api/farms گرفته می‌شود و تنها ساختار شیء (نگاشت entity/kind) در جا نوشته شده. شیءهای `specialties: ''` و `ratingAverage: 0` پیش‌فرض خالی‌اند نه مقدار نمونه. منبع حقیقت API است و `constants.js` هیچ رکوردی ندارد."
+  }
+}

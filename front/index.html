@@ -1,0 +1,102 @@
+<!doctype html>
+<html lang="fa" dir="rtl" data-theme="light">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover"
+    />
+    <meta name="color-scheme" content="light dark" />
+    <meta name="theme-color" content="#3e738e" />
+    <meta name="description" content="کلینیک سلامت — نوبت‌دهی و پذیرش" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <!-- آیکون‌ها بخشی از اولین رنگ‌آمیزی‌اند؛ preload انتظار font-display: block را کم می‌کند. -->
+    <link
+      rel="preload"
+      href="/assets/fonts/material-symbols-outlined.woff2"
+      as="font"
+      type="font/woff2"
+      crossorigin
+    />
+    <title>کلینیک سلامت</title>
+  </head>
+  <body class="bg-surface text-on-surface antialiased flex flex-col min-h-screen selection:bg-primary/10">
+    <div id="root">
+      <!-- اسپلش برند: تا آماده‌شدن React، لوگو و نام کلینیک دیده شود (پالت Cool Blue). -->
+      <div
+        style="
+          min-height: 100dvh;
+          display: grid;
+          place-items: center;
+          background: radial-gradient(120% 120% at 50% 0%, #eef3f6 0%, #dfe9ef 60%, #c6dce6 100%);
+          font-family: Vazirmatn, Tahoma, 'Segoe UI', sans-serif;
+        "
+      >
+        <div style="display: flex; flex-direction: column; align-items: center; gap: 18px">
+          <svg
+            width="96"
+            height="96"
+            viewBox="0 0 512 512"
+            role="img"
+            aria-label="کلینیک سلامت"
+            style="
+              filter: drop-shadow(0 10px 24px rgba(47, 90, 110, 0.28));
+              animation: clinik-pop 0.6s cubic-bezier(0.22, 1, 0.36, 1) both;
+            "
+          >
+            <defs>
+              <linearGradient id="spBg" x1="0" y1="0" x2="1" y2="1">
+                <stop offset="0" stop-color="#4a829e" />
+                <stop offset="1" stop-color="#2f5a6e" />
+              </linearGradient>
+            </defs>
+            <rect width="512" height="512" rx="120" fill="url(#spBg)" />
+            <g fill="#ffffff">
+              <rect x="224" y="120" width="64" height="272" rx="30" />
+              <rect x="120" y="224" width="272" height="64" rx="30" />
+            </g>
+            <path
+              d="M132 256 h44 l18 -34 26 68 20 -42 14 8 h86"
+              fill="none"
+              stroke="#c6dce6"
+              stroke-width="14"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            />
+          </svg>
+          <div style="text-align: center">
+            <p style="margin: 0; font-size: 22px; font-weight: 800; color: #2f5a6e; letter-spacing: 0.2px">
+              کلینیک سلامت
+            </p>
+            <p style="margin: 4px 0 0; font-size: 13px; color: #5b7583">در حال آماده‌سازی سامانه…</p>
+          </div>
+          <div style="width: 148px; height: 4px; border-radius: 999px; background: rgba(47, 90, 110, 0.16); overflow: hidden">
+            <div style="width: 40%; height: 100%; border-radius: 999px; background: #3e738e; animation: clinik-slide 1.1s ease-in-out infinite"></div>
+          </div>
+        </div>
+      </div>
+      <style>
+        @keyframes clinik-pop {
+          from {
+            opacity: 0;
+            transform: scale(0.82);
+          }
+          to {
+            opacity: 1;
+            transform: scale(1);
+          }
+        }
+        @keyframes clinik-slide {
+          0% {
+            transform: translateX(-120%);
+          }
+          100% {
+            transform: translateX(320%);
+          }
+        }
+      </style>
+    </div>
+    <noscript>برای استفاده از این سامانه، جاوااسکریپت مرورگر باید فعال باشد.</noscript>
+    <script type="module" src="/src/main.jsx"></script>
+  </body>
+</html>

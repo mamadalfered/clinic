@@ -1,0 +1,39 @@
+using Clinic.Application.Common.Authorization;
+using Clinic.Application.Features.Care.DTOs;
+using Clinic.Core.Common;
+using Clinic.Core.Common.Security;
+using Clinic.Core.Exceptions;
+using Clinic.Core.Features.Care.Interfaces.Repositories;
+using Clinic.Core.Interfaces.Repositories;
+
+namespace Clinic.Application.Features.Care.UseCases;
+
+/// <summary>تنظیم/پاک‌کردن گروه خونی بیمار.</summary>
+public sealed class SetPatientBloodTypeUseCase
+{
+    private readonly IPatientRepository _patients;
+    private readonly IUnitOfWork _unitOfWork;
+    private readonly ICurrentUser _currentUser;
+
+    public SetPatientBloodTypeUseCase(IPatientRepository patients, IUnitOfWork unitOfWork,
+        ICurrentUser currentUser)
+    {
+        _patients = patients;
+        _unitOfWork = unitOfWork;
+        _currentUser = currentUser;
+    }
+
+    public async Task<PatientDto> ExecuteAsync(Guid patientId, SetBloodTypeRequest request,
+        CancellationToken cancellationToken = default)
+    {
+        _currentUser.RequirePermission(PermissionKeys.CareWrite);
+
+        var patient = await _patients.GetByIdAsync(patientId, cancellationToken)
+            ?? throw new NotFoundException("بیمار پیدا نشد.");
+
+        patient.SetBloodType(request.BloodType, DateTime.UtcNow);
+        await _unitOfWork.SaveChangesAsync(cancellationToken);
+
+        return CareMapper.ToDto(patient);
+    }
+}

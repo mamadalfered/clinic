@@ -1,0 +1,1912 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <data name="api.success" xml:space="preserve">
+    <value>Operation completed successfully.</value>
+  </data>
+  <data name="api.created" xml:space="preserve">
+    <value>Created successfully.</value>
+  </data>
+  <data name="api.unauthorized" xml:space="preserve">
+    <value>Authentication is required or the token has expired.</value>
+  </data>
+  <data name="api.forbidden" xml:space="preserve">
+    <value>You do not have access to this section.</value>
+  </data>
+  <data name="api.invalidModel" xml:space="preserve">
+    <value>The submitted data is not valid.</value>
+  </data>
+  <data name="api.invalidRequest" xml:space="preserve">
+    <value>The request is not valid.</value>
+  </data>
+  <data name="api.unexpected" xml:space="preserve">
+    <value>An unexpected server error occurred. Please try again later.</value>
+  </data>
+  <data name="api.rateLimited" xml:space="preserve">
+    <value>Too many requests. Please try again in a moment.</value>
+  </data>
+  <data name="auth.invalidCredentials" xml:space="preserve">
+    <value>Incorrect email or password.</value>
+  </data>
+  <data name="auth.accountUnavailable" xml:space="preserve">
+    <value>Your account is not available.</value>
+  </data>
+  <data name="auth.sessionInvalid" xml:space="preserve">
+    <value>Your session is not valid. Please sign in again.</value>
+  </data>
+  <data name="auth.sessionRevoked" xml:space="preserve">
+    <value>Your session has been revoked. Please sign in again.</value>
+  </data>
+  <data name="auth.sessionExpired" xml:space="preserve">
+    <value>Your session has expired. Please sign in again.</value>
+  </data>
+  <data name="auth.invalidOtpPurpose" xml:space="preserve">
+    <value>The one-time code purpose is not valid.</value>
+  </data>
+  <data name="auth.mobileInvalid" xml:space="preserve">
+    <value>The mobile number is not valid. Example: +989123456789</value>
+  </data>
+  <data name="auth.userNotFound" xml:space="preserve">
+    <value>User not found.</value>
+  </data>
+  <data name="auth.userNotIdentified" xml:space="preserve">
+    <value>User could not be identified.</value>
+  </data>
+  <data name="auth.invalidCode" xml:space="preserve">
+    <value>The verification code is incorrect.</value>
+  </data>
+  <data name="auth.invalidCodeWithAttempts" xml:space="preserve">
+    <value>The verification code is incorrect. ({0} attempts remaining.)</value>
+  </data>
+  <data name="auth.codeRequired" xml:space="preserve">
+    <value>Enter the verification code.</value>
+  </data>
+  <data name="auth.noCodeRequested" xml:space="preserve">
+    <value>No code was requested for this number. Please request a new one.</value>
+  </data>
+  <data name="auth.codeExpired" xml:space="preserve">
+    <value>The verification code has expired. Please request a new one.</value>
+  </data>
+  <data name="auth.tooManyAttempts" xml:space="preserve">
+    <value>Too many failed attempts. Please request a new code.</value>
+  </data>
+  <data name="auth.codeAlreadyUsed" xml:space="preserve">
+    <value>This code has already been used. Please request a new one.</value>
+  </data>
+  <data name="auth.accountDisabled" xml:space="preserve">
+    <value>Your account is disabled. Please contact support.</value>
+  </data>
+  <data name="auth.profileAlreadyCompleted" xml:space="preserve">
+    <value>Your profile is already complete.</value>
+  </data>
+  <data name="auth.roleNotAllowed" xml:space="preserve">
+    <value>The selected role is not allowed.</value>
+  </data>
+  <data name="auth.roleAlreadyActive" xml:space="preserve">
+    <value>This role is already active for you.</value>
+  </data>
+  <data name="auth.rolePendingApproval" xml:space="preserve">
+    <value>Your request for this role is awaiting admin approval.</value>
+  </data>
+  <data name="auth.roleInactive" xml:space="preserve">
+    <value>This role has been disabled and only an admin can enable it.</value>
+  </data>
+  <data name="auth.sensitiveOwnerInvalid" xml:space="preserve">
+    <value>The request owner is not valid.</value>
+  </data>
+  <data name="auth.sensitiveFieldNotAllowed" xml:space="preserve">
+    <value>This field cannot be changed through a sensitive change request.</value>
+  </data>
+  <data name="auth.sensitiveAlreadyReviewed" xml:space="preserve">
+    <value>This request has already been reviewed.</value>
+  </data>
+  <data name="auth.validation.emailRequired" xml:space="preserve">
+    <value>Email is required.</value>
+  </data>
+  <data name="auth.validation.emailMaxLength" xml:space="preserve">
+    <value>Email cannot exceed 256 characters.</value>
+  </data>
+  <data name="auth.validation.emailInvalid" xml:space="preserve">
+    <value>The email format is not valid.</value>
+  </data>
+  <data name="auth.validation.passwordRequired" xml:space="preserve">
+    <value>Password is required.</value>
+  </data>
+  <data name="auth.validation.passwordMinLength" xml:space="preserve">
+    <value>Password must be at least 8 characters.</value>
+  </data>
+  <data name="auth.validation.passwordMaxLength" xml:space="preserve">
+    <value>Password cannot exceed 128 characters.</value>
+  </data>
+  <data name="auth.validation.refreshTokenRequired" xml:space="preserve">
+    <value>Refresh token is required.</value>
+  </data>
+  <data name="auth.validation.refreshTokenInvalid" xml:space="preserve">
+    <value>The refresh token is not valid.</value>
+  </data>
+  <data name="auth.validation.mobileRequired" xml:space="preserve">
+    <value>Mobile number is required.</value>
+  </data>
+  <data name="auth.validation.mobileInvalid" xml:space="preserve">
+    <value>The mobile number is not valid.</value>
+  </data>
+  <data name="auth.validation.purposeInvalid" xml:space="preserve">
+    <value>The request purpose is not valid.</value>
+  </data>
+  <data name="auth.validation.codeRequired" xml:space="preserve">
+    <value>The verification code is required.</value>
+  </data>
+  <data name="auth.validation.codeInvalid" xml:space="preserve">
+    <value>The verification code is not valid.</value>
+  </data>
+  <data name="auth.validation.roleRequired" xml:space="preserve">
+    <value>Choosing a role is required.</value>
+  </data>
+  <data name="auth.validation.roleInvalid" xml:space="preserve">
+    <value>The role is not valid.</value>
+  </data>
+  <data name="auth.validation.fullNameRequired" xml:space="preserve">
+    <value>Full name is required.</value>
+  </data>
+  <data name="auth.validation.fullNameMinLength" xml:space="preserve">
+    <value>Full name must be at least 3 characters.</value>
+  </data>
+  <data name="auth.validation.fullNameMaxLength" xml:space="preserve">
+    <value>Full name cannot exceed 200 characters.</value>
+  </data>
+  <data name="auth.validation.fieldRequired" xml:space="preserve">
+    <value>Choosing a field is required.</value>
+  </data>
+  <data name="auth.validation.fieldInvalid" xml:space="preserve">
+    <value>The field is not valid.</value>
+  </data>
+  <data name="auth.validation.newValueRequired" xml:space="preserve">
+    <value>The new value is required.</value>
+  </data>
+  <data name="auth.validation.newValueMaxLength" xml:space="preserve">
+    <value>The new value cannot exceed 500 characters.</value>
+  </data>
+  <data name="auth.otpSent" xml:space="preserve">
+    <value>Verification code sent.</value>
+  </data>
+  <data name="auth.loginSuccess" xml:space="preserve">
+    <value>Signed in successfully.</value>
+  </data>
+  <data name="auth.logoutSuccess" xml:space="preserve">
+    <value>You have been signed out.</value>
+  </data>
+  <data name="auth.profileUpdated" xml:space="preserve">
+    <value>Profile updated.</value>
+  </data>
+  <data name="auth.profileCompleted" xml:space="preserve">
+    <value>Profile completed.</value>
+  </data>
+  <data name="auth.sensitiveChangeSubmitted" xml:space="preserve">
+    <value>Your request was submitted and is awaiting approval.</value>
+  </data>
+  <data name="validation.textMinLength" xml:space="preserve">
+    <value>{0} must be at least {1} characters.</value>
+  </data>
+  <data name="validation.textMaxLength" xml:space="preserve">
+    <value>{0} cannot exceed {1} characters.</value>
+  </data>
+  <data name="validation.valueMaxLength" xml:space="preserve">
+    <value>The value cannot exceed {0} characters.</value>
+  </data>
+  <data name="company.field.name" xml:space="preserve">
+    <value>Company name</value>
+  </data>
+  <data name="company.field.projectTitle" xml:space="preserve">
+    <value>Project title</value>
+  </data>
+  <data name="company.validation.industryInvalid" xml:space="preserve">
+    <value>The company industry group is not valid.</value>
+  </data>
+  <data name="company.validation.ownerInvalid" xml:space="preserve">
+    <value>The company owner is not valid.</value>
+  </data>
+  <data name="company.validation.statusInvalid" xml:space="preserve">
+    <value>The company status is not valid.</value>
+  </data>
+  <data name="company.validation.slugLength" xml:space="preserve">
+    <value>The company address must be between 3 and 80 characters.</value>
+  </data>
+  <data name="company.validation.slugChars" xml:space="preserve">
+    <value>The company address may only contain Latin letters, digits and hyphens.</value>
+  </data>
+  <data name="company.validation.staffInvalid" xml:space="preserve">
+    <value>The company or user is not valid.</value>
+  </data>
+  <data name="company.validation.projectCompanyInvalid" xml:space="preserve">
+    <value>The company is not valid.</value>
+  </data>
+  <data name="company.notFound" xml:space="preserve">
+    <value>Company not found.</value>
+  </data>
+  <data name="company.featuredNeedsVerify" xml:space="preserve">
+    <value>Only a verified company can be featured.</value>
+  </data>
+  <data name="company.alreadyExists" xml:space="preserve">
+    <value>You have already registered a company.</value>
+  </data>
+  <data name="company.slugTaken" xml:space="preserve">
+    <value>This company address is already in use.</value>
+  </data>
+  <data name="company.userNotFound" xml:space="preserve">
+    <value>No user was found with these details.</value>
+  </data>
+  <data name="company.ownerCannotBeStaff" xml:space="preserve">
+    <value>The company owner cannot be added as staff.</value>
+  </data>
+  <data name="company.userAlreadyStaff" xml:space="preserve">
+    <value>This user is already a company staff member.</value>
+  </data>
+  <data name="company.staffLimit" xml:space="preserve">
+    <value>A company can have at most {0} staff members.</value>
+  </data>
+  <data name="company.mobileOrEmailRequired" xml:space="preserve">
+    <value>The user's mobile number or email is required.</value>
+  </data>
+  <data name="company.userNotStaff" xml:space="preserve">
+    <value>This user is not a company staff member.</value>
+  </data>
+  <data name="company.projectNotFound" xml:space="preserve">
+    <value>Project not found.</value>
+  </data>
+  <data name="farm.field.name" xml:space="preserve">
+    <value>Farm name</value>
+  </data>
+  <data name="farm.notFound" xml:space="preserve">
+    <value>Farm not found.</value>
+  </data>
+  <data name="farm.featuredNeedsActive" xml:space="preserve">
+    <value>Only an active farm can be featured.</value>
+  </data>
+  <data name="farm.forbidden" xml:space="preserve">
+    <value>You do not have access to this farm.</value>
+  </data>
+  <data name="farm.editForbidden" xml:space="preserve">
+    <value>You are not allowed to change this farm.</value>
+  </data>
+  <data name="farm.userNotFound" xml:space="preserve">
+    <value>No user was found with these details.</value>
+  </data>
+  <data name="farm.memberAlready" xml:space="preserve">
+    <value>This user is already a farm member.</value>
+  </data>
+  <data name="farm.mobileOrEmailRequired" xml:space="preserve">
+    <value>The user's mobile number or email is required.</value>
+  </data>
+  <data name="farm.ownerCannotRemove" xml:space="preserve">
+    <value>The farm owner cannot be removed.</value>
+  </data>
+  <data name="farm.userNotMember" xml:space="preserve">
+    <value>This user is not a farm member.</value>
+  </data>
+  <data name="farm.validation.ownerInvalid" xml:space="preserve">
+    <value>The farm owner is not valid.</value>
+  </data>
+  <data name="farm.validation.herdRange" xml:space="preserve">
+    <value>The herd size must be between 0 and 1,000,000.</value>
+  </data>
+  <data name="farm.validation.establishedYear" xml:space="preserve">
+    <value>The establishment year is not valid.</value>
+  </data>
+  <data name="farm.validation.nameLength" xml:space="preserve">
+    <value>Farm name must be between 3 and 160 characters.</value>
+  </data>
+  <data name="farm.validation.memberInvalid" xml:space="preserve">
+    <value>The farm or user is not valid.</value>
+  </data>
+  <data name="farm.validation.roleInvalid" xml:space="preserve">
+    <value>The farm member role is not valid.</value>
+  </data>
+  <data name="farm.validation.herdCountInvalid" xml:space="preserve">
+    <value>The herd count is not valid.</value>
+  </data>
+  <data name="farm.validation.mortalityTooHigh" xml:space="preserve">
+    <value>Mortality cannot exceed the herd count.</value>
+  </data>
+  <data name="farm.validation.milkNegative" xml:space="preserve">
+    <value>Milk amount cannot be negative.</value>
+  </data>
+  <data name="farm.validation.reportTitleLength" xml:space="preserve">
+    <value>Report title must be between 3 and 200 characters.</value>
+  </data>
+  <data name="farm.validation.historyScope" xml:space="preserve">
+    <value>Checklist history scope must be 'managers' or 'members'.</value>
+  </data>
+  <data name="farm.historyVisibilitySaved" xml:space="preserve">
+    <value>Checklist history visibility saved.</value>
+  </data>
+  <data name="checklist.entitlementRequired" xml:space="preserve">
+    <value>This checklist is available only to farms that purchased the product.</value>
+  </data>
+  <data name="checklist.farmRequired" xml:space="preserve">
+    <value>Select a farm to run a product checklist.</value>
+  </data>
+  <data name="checklist.historyForbidden" xml:space="preserve">
+    <value>You are not allowed to view this checklist history.</value>
+  </data>
+  <data name="checklist.visibilityForbidden" xml:space="preserve">
+    <value>Only the farm owner or manager can set history visibility.</value>
+  </data>
+  <data name="checklist.action.idsInvalid" xml:space="preserve">
+    <value>Invalid checklist or question id for the action.</value>
+  </data>
+  <data name="checklist.action.triggerInvalid" xml:space="preserve">
+    <value>Invalid action trigger value.</value>
+  </data>
+  <data name="checklist.action.templateMax" xml:space="preserve">
+    <value>Action message can be at most {0} characters.</value>
+  </data>
+  <data name="checklist.action.recipientRequired" xml:space="preserve">
+    <value>Select at least one recipient for the action.</value>
+  </data>
+  <data name="checklist.action.mobilesMax" xml:space="preserve">
+    <value>At most {0} custom mobile numbers per action.</value>
+  </data>
+  <data name="checklist.action.mobileInvalid" xml:space="preserve">
+    <value>Recipient mobile number is invalid.</value>
+  </data>
+  <data name="checklist.action.channelInvalid" xml:space="preserve">
+    <value>Invalid action channel.</value>
+  </data>
+  <data name="checklist.action.statusInvalid" xml:space="preserve">
+    <value>Invalid action delivery status.</value>
+  </data>
+  <data name="checklist.rule.notFound" xml:space="preserve">
+    <value>Action rule not found.</value>
+  </data>
+  <data name="checklist.rule.triggerMismatch" xml:space="preserve">
+    <value>The trigger does not match this question's type or options.</value>
+  </data>
+  <data name="checklist.rule.saved" xml:space="preserve">
+    <value>Action rules saved.</value>
+  </data>
+  <data name="checklist.rule.tooMany" xml:space="preserve">
+    <value>At most {0} rules per question.</value>
+  </data>
+  <data name="checklist.rule.duplicateTrigger" xml:space="preserve">
+    <value>Only one rule is allowed per answer.</value>
+  </data>
+  <data name="checklist.action.notificationTitle" xml:space="preserve">
+    <value>Device checklist alert</value>
+  </data>
+  <data name="checklist.action.answerYes" xml:space="preserve">
+    <value>Yes</value>
+  </data>
+  <data name="checklist.action.answerNo" xml:space="preserve">
+    <value>No</value>
+  </data>
+  <data name="checklist.action.autoMessage" xml:space="preserve">
+    <value>Checklist "{0}" at farm "{1}": answer "{2}" = {3}</value>
+  </data>
+  <data name="company.created" xml:space="preserve">
+    <value>Company registered and awaiting approval.</value>
+  </data>
+  <data name="company.updated" xml:space="preserve">
+    <value>Company information updated.</value>
+  </data>
+  <data name="company.statusChanged" xml:space="preserve">
+    <value>Company status changed.</value>
+  </data>
+  <data name="company.staffAdded" xml:space="preserve">
+    <value>Staff member added to the company.</value>
+  </data>
+  <data name="company.staffRemoved" xml:space="preserve">
+    <value>Staff member removed from the company.</value>
+  </data>
+  <data name="company.projectCreated" xml:space="preserve">
+    <value>Project created.</value>
+  </data>
+  <data name="company.projectUpdated" xml:space="preserve">
+    <value>Project updated.</value>
+  </data>
+  <data name="farm.created" xml:space="preserve">
+    <value>Farm registered.</value>
+  </data>
+  <data name="farm.updated" xml:space="preserve">
+    <value>Farm updated.</value>
+  </data>
+  <data name="farm.profileSaved" xml:space="preserve">
+    <value>Farm profile saved.</value>
+  </data>
+  <data name="farm.statusChanged" xml:space="preserve">
+    <value>Farm status changed.</value>
+  </data>
+  <data name="farm.memberAdded" xml:space="preserve">
+    <value>Member added to the farm.</value>
+  </data>
+  <data name="farm.memberRemoved" xml:space="preserve">
+    <value>Member removed from the farm.</value>
+  </data>
+  <data name="farm.reportCreated" xml:space="preserve">
+    <value>Report created.</value>
+  </data>
+  <data name="validation.textLengthRange" xml:space="preserve">
+    <value>{0} must be between {1} and {2} characters.</value>
+  </data>
+  <data name="company.profileRequired" xml:space="preserve">
+    <value>Complete your company profile first.</value>
+  </data>
+  <data name="product.field.title" xml:space="preserve">
+    <value>Product title</value>
+  </data>
+  <data name="product.field.unit" xml:space="preserve">
+    <value>Sales unit</value>
+  </data>
+  <data name="product.validation.ownerInvalid" xml:space="preserve">
+    <value>The company owning the product is not valid.</value>
+  </data>
+  <data name="product.validation.priceNegative" xml:space="preserve">
+    <value>Product price cannot be negative.</value>
+  </data>
+  <data name="product.validation.minOrderRange" xml:space="preserve">
+    <value>The minimum order must be between 1 and 100,000.</value>
+  </data>
+  <data name="product.validation.discountRange" xml:space="preserve">
+    <value>The discount percentage must be between 0 and 90.</value>
+  </data>
+  <data name="product.validation.statusInvalid" xml:space="preserve">
+    <value>The product status is not valid.</value>
+  </data>
+  <data name="product.publishNeedsPrice" xml:space="preserve">
+    <value>A product without a price cannot be published.</value>
+  </data>
+  <data name="product.validation.slugInvalid" xml:space="preserve">
+    <value>The product slug must be 3 to 80 lowercase Latin letters, digits or hyphens.</value>
+  </data>
+  <data name="product.notFound" xml:space="preserve">
+    <value>Product not found.</value>
+  </data>
+  <data name="product.notOwned" xml:space="preserve">
+    <value>This product does not belong to your company.</value>
+  </data>
+  <data name="product.slugTaken" xml:space="preserve">
+    <value>This product slug is already in use.</value>
+  </data>
+  <data name="product.companyNotFound" xml:space="preserve">
+    <value>Your company could not be found.</value>
+  </data>
+  <data name="product.manufacturerNotFound" xml:space="preserve">
+    <value>The product's manufacturer could not be found.</value>
+  </data>
+  <data name="product.unpublishedQuote" xml:space="preserve">
+    <value>You cannot request a quote for an unpublished product.</value>
+  </data>
+  <data name="product.doc.notFound" xml:space="preserve">
+    <value>Document not found.</value>
+  </data>
+  <data name="product.doc.notOwned" xml:space="preserve">
+    <value>This document does not belong to your company.</value>
+  </data>
+  <data name="product.doc.invalid" xml:space="preserve">
+    <value>The product or document file is not valid.</value>
+  </data>
+  <data name="product.doc.titleLength" xml:space="preserve">
+    <value>The document title must be between 1 and 160 characters.</value>
+  </data>
+  <data name="product.docAccess.notFound" xml:space="preserve">
+    <value>Access request not found.</value>
+  </data>
+  <data name="product.docAccess.reviewed" xml:space="preserve">
+    <value>This access request has already been reviewed.</value>
+  </data>
+  <data name="product.docAccess.decisionInvalid" xml:space="preserve">
+    <value>The review status must be approved or rejected.</value>
+  </data>
+  <data name="product.docAccess.notOwned" xml:space="preserve">
+    <value>This request does not belong to your company's products.</value>
+  </data>
+  <data name="product.docAccess.ownProduct" xml:space="preserve">
+    <value>This product belongs to you and its documents are already open to you.</value>
+  </data>
+  <data name="product.docAccess.pending" xml:space="preserve">
+    <value>Your request is awaiting company approval.</value>
+  </data>
+  <data name="product.docAccess.alreadyApproved" xml:space="preserve">
+    <value>Your access to this product's documents has already been approved.</value>
+  </data>
+  <data name="product.docAccess.idsInvalid" xml:space="preserve">
+    <value>The access request identifiers are not valid.</value>
+  </data>
+  <data name="product.docAccess.noteMaxLength" xml:space="preserve">
+    <value>The note must be at most 500 characters.</value>
+  </data>
+  <data name="product.quote.notFound" xml:space="preserve">
+    <value>Quote request not found.</value>
+  </data>
+  <data name="product.quote.notOwned" xml:space="preserve">
+    <value>This quote request does not belong to your company.</value>
+  </data>
+  <data name="product.quote.idsInvalid" xml:space="preserve">
+    <value>The quote request identifiers are not valid.</value>
+  </data>
+  <data name="product.quote.quantityPositive" xml:space="preserve">
+    <value>The requested quantity must be greater than zero.</value>
+  </data>
+  <data name="product.quote.alreadyAnswered" xml:space="preserve">
+    <value>This quote request has already been answered.</value>
+  </data>
+  <data name="product.quote.priceNegative" xml:space="preserve">
+    <value>The offered price cannot be negative.</value>
+  </data>
+  <data name="product.created" xml:space="preserve">
+    <value>Product created.</value>
+  </data>
+  <data name="product.updated" xml:space="preserve">
+    <value>Product updated.</value>
+  </data>
+  <data name="product.statusChanged" xml:space="preserve">
+    <value>Product status changed.</value>
+  </data>
+  <data name="product.docAdded" xml:space="preserve">
+    <value>Product document added.</value>
+  </data>
+  <data name="product.docRemoved" xml:space="preserve">
+    <value>Product document removed.</value>
+  </data>
+  <data name="product.quoteCreated" xml:space="preserve">
+    <value>Quote request submitted.</value>
+  </data>
+  <data name="product.quoteAnswered" xml:space="preserve">
+    <value>Quote answer recorded.</value>
+  </data>
+  <data name="product.quoteRejected" xml:space="preserve">
+    <value>Quote request rejected.</value>
+  </data>
+  <data name="product.docAccessRequested" xml:space="preserve">
+    <value>Access request submitted and sent to the company.</value>
+  </data>
+  <data name="product.docAccessDecided" xml:space="preserve">
+    <value>Access request status recorded.</value>
+  </data>
+  <data name="checklist.field.title" xml:space="preserve">
+    <value>Checklist title</value>
+  </data>
+  <data name="checklist.validation.itemTypeInvalid" xml:space="preserve">
+    <value>The checklist question type is not valid.</value>
+  </data>
+  <data name="checklist.validation.ownerInvalid" xml:space="preserve">
+    <value>The company owning the checklist is not valid.</value>
+  </data>
+  <data name="checklist.validation.scopeInvalid" xml:space="preserve">
+    <value>The checklist scope is not valid.</value>
+  </data>
+  <data name="checklist.validation.productInvalid" xml:space="preserve">
+    <value>The selected product is not valid.</value>
+  </data>
+  <data name="checklist.validation.statusInvalid" xml:space="preserve">
+    <value>The checklist status is not valid.</value>
+  </data>
+  <data name="checklist.validation.itemTextLength" xml:space="preserve">
+    <value>The question text must be between 3 and 1,200 characters.</value>
+  </data>
+  <data name="checklist.validation.orderInvalid" xml:space="preserve">
+    <value>The question order is not valid.</value>
+  </data>
+  <data name="checklist.validation.optionsMin" xml:space="preserve">
+    <value>An option-based question must have at least two options.</value>
+  </data>
+  <data name="checklist.validation.optionsMax" xml:space="preserve">
+    <value>Each question can have at most {0} options.</value>
+  </data>
+  <data name="checklist.validation.optionLengthMax" xml:space="preserve">
+    <value>Each option can be at most {0} characters.</value>
+  </data>
+  <data name="checklist.validation.optionsDuplicate" xml:space="preserve">
+    <value>Question options must not be duplicated.</value>
+  </data>
+  <data name="checklist.validation.productRequired" xml:space="preserve">
+    <value>Select a product for the checklist.</value>
+  </data>
+  <data name="checklist.validation.productNotFound" xml:space="preserve">
+    <value>The selected product could not be found.</value>
+  </data>
+  <data name="checklist.publishNeedsItems" xml:space="preserve">
+    <value>A checklist without items cannot be published.</value>
+  </data>
+  <data name="checklist.publishedLocked" xml:space="preserve">
+    <value>A published checklist's items cannot be edited.</value>
+  </data>
+  <data name="checklist.item.notFound" xml:space="preserve">
+    <value>Checklist item not found.</value>
+  </data>
+  <data name="checklist.notFound" xml:space="preserve">
+    <value>Checklist not found.</value>
+  </data>
+  <data name="checklist.notOwned" xml:space="preserve">
+    <value>This checklist does not belong to your company.</value>
+  </data>
+  <data name="checklist.run.idsInvalid" xml:space="preserve">
+    <value>The checklist run identifiers are not valid.</value>
+  </data>
+  <data name="checklist.run.closed" xml:space="preserve">
+    <value>This checklist is closed and cannot be edited.</value>
+  </data>
+  <data name="checklist.run.alreadyCompleted" xml:space="preserve">
+    <value>This checklist has already been closed.</value>
+  </data>
+  <data name="checklist.run.notPublished" xml:space="preserve">
+    <value>This checklist has not been published yet.</value>
+  </data>
+  <data name="checklist.run.notFound" xml:space="preserve">
+    <value>Checklist run not found.</value>
+  </data>
+  <data name="checklist.run.notOwned" xml:space="preserve">
+    <value>This run does not belong to you.</value>
+  </data>
+  <data name="checklist.answer.idsInvalid" xml:space="preserve">
+    <value>The answer identifiers are not valid.</value>
+  </data>
+  <data name="checklist.answer.itemMismatch" xml:space="preserve">
+    <value>The submitted question does not belong to this checklist.</value>
+  </data>
+  <data name="checklist.answer.required" xml:space="preserve">
+    <value>An answer is required for the question “{0}”.</value>
+  </data>
+  <data name="checklist.answer.textMaxLength" xml:space="preserve">
+    <value>The explanatory answer can be at most {0} characters.</value>
+  </data>
+  <data name="checklist.answer.singleOption" xml:space="preserve">
+    <value>Select only one option for a single-choice question.</value>
+  </data>
+  <data name="checklist.answer.optionInvalid" xml:space="preserve">
+    <value>The selected option is not one of this question's answers.</value>
+  </data>
+  <data name="checklist.created" xml:space="preserve">
+    <value>Checklist created.</value>
+  </data>
+  <data name="checklist.itemAdded" xml:space="preserve">
+    <value>Item added.</value>
+  </data>
+  <data name="checklist.itemRemoved" xml:space="preserve">
+    <value>Item removed.</value>
+  </data>
+  <data name="checklist.statusChanged" xml:space="preserve">
+    <value>Checklist status changed.</value>
+  </data>
+  <data name="checklist.runStarted" xml:space="preserve">
+    <value>Checklist run started.</value>
+  </data>
+  <data name="checklist.runSubmitted" xml:space="preserve">
+    <value>Checklist run submitted.</value>
+  </data>
+  <data name="job.field.title" xml:space="preserve">
+    <value>Job title</value>
+  </data>
+  <data name="job.field.description" xml:space="preserve">
+    <value>Job description</value>
+  </data>
+  <data name="job.field.fullName" xml:space="preserve">
+    <value>Full name</value>
+  </data>
+  <data name="job.validation.companyInvalid" xml:space="preserve">
+    <value>The hiring company is not valid.</value>
+  </data>
+  <data name="job.validation.cooperationTypeInvalid" xml:space="preserve">
+    <value>The employment type is not valid.</value>
+  </data>
+  <data name="job.validation.expiresInFuture" xml:space="preserve">
+    <value>The expiry date must be in the future.</value>
+  </data>
+  <data name="job.validation.statusInvalid" xml:space="preserve">
+    <value>The job status is not valid.</value>
+  </data>
+  <data name="job.validation.slugInvalid" xml:space="preserve">
+    <value>The job slug must be 3 to 90 lowercase Latin letters, digits or hyphens.</value>
+  </data>
+  <data name="job.validation.salaryNegative" xml:space="preserve">
+    <value>Salary cannot be negative.</value>
+  </data>
+  <data name="job.validation.salaryMaxLessThanMin" xml:space="preserve">
+    <value>The maximum salary must not be less than the minimum.</value>
+  </data>
+  <data name="job.validation.seekerCategoryInvalid" xml:space="preserve">
+    <value>The jobseeker category is not valid.</value>
+  </data>
+  <data name="job.validation.resumeUserInvalid" xml:space="preserve">
+    <value>The resume user is not valid.</value>
+  </data>
+  <data name="job.validation.expectedSalaryNegative" xml:space="preserve">
+    <value>The expected salary cannot be negative.</value>
+  </data>
+  <data name="job.application.idsInvalid" xml:space="preserve">
+    <value>The application identifiers are not valid.</value>
+  </data>
+  <data name="job.application.coverLetterMax" xml:space="preserve">
+    <value>The cover letter must be at most 3,000 characters.</value>
+  </data>
+  <data name="job.application.statusInvalid" xml:space="preserve">
+    <value>The application status is not valid.</value>
+  </data>
+  <data name="job.application.hiredLocked" xml:space="preserve">
+    <value>A hired application cannot be changed.</value>
+  </data>
+  <data name="job.application.alreadyApplied" xml:space="preserve">
+    <value>You have already applied to this job.</value>
+  </data>
+  <data name="job.application.notFound" xml:space="preserve">
+    <value>Application not found.</value>
+  </data>
+  <data name="job.application.notOwned" xml:space="preserve">
+    <value>This application does not belong to your company.</value>
+  </data>
+  <data name="job.notFound" xml:space="preserve">
+    <value>Job not found.</value>
+  </data>
+  <data name="job.notOwned" xml:space="preserve">
+    <value>This job does not belong to your company.</value>
+  </data>
+  <data name="job.notOpen" xml:space="preserve">
+    <value>This job is not open.</value>
+  </data>
+  <data name="job.seekerNotFound" xml:space="preserve">
+    <value>Jobseeker not found.</value>
+  </data>
+  <data name="job.slugTaken" xml:space="preserve">
+    <value>This job slug is already in use.</value>
+  </data>
+  <data name="job.created" xml:space="preserve">
+    <value>Job created.</value>
+  </data>
+  <data name="job.updated" xml:space="preserve">
+    <value>Job updated.</value>
+  </data>
+  <data name="job.statusChanged" xml:space="preserve">
+    <value>Job status changed.</value>
+  </data>
+  <data name="job.applicationCreated" xml:space="preserve">
+    <value>Application submitted.</value>
+  </data>
+  <data name="job.applicationStatusChanged" xml:space="preserve">
+    <value>Application status changed.</value>
+  </data>
+  <data name="job.resumeSaved" xml:space="preserve">
+    <value>Resume saved.</value>
+  </data>
+  <data name="job.saved" xml:space="preserve">
+    <value>Job saved.</value>
+  </data>
+  <data name="job.unsaved" xml:space="preserve">
+    <value>Job removed from saved.</value>
+  </data>
+  <data name="job.rejectionReasonRequired" xml:space="preserve">
+    <value>A rejection reason is required when rejecting an ad.</value>
+  </data>
+  <data name="job.approved" xml:space="preserve">
+    <value>The ad was approved and published.</value>
+  </data>
+  <data name="job.rejected" xml:space="preserve">
+    <value>The ad was rejected.</value>
+  </data>
+  <data name="vet.case.idsInvalid" xml:space="preserve">
+    <value>The animal, farm or veterinarian of the case is invalid.</value>
+  </data>
+  <data name="vet.case.complaintLength" xml:space="preserve">
+    <value>The chief complaint must be between 3 and 500 characters.</value>
+  </data>
+  <data name="vet.case.followUpBeforeVisit" xml:space="preserve">
+    <value>The follow-up date cannot be earlier than the visit date.</value>
+  </data>
+  <data name="vet.case.closedLocked" xml:space="preserve">
+    <value>A closed case cannot be edited; reopen it first.</value>
+  </data>
+  <data name="vet.case.notFound" xml:space="preserve">
+    <value>Clinical case not found.</value>
+  </data>
+  <data name="vet.case.forbidden" xml:space="preserve">
+    <value>You do not have access to this clinical case.</value>
+  </data>
+  <data name="vet.case.statusInvalid" xml:space="preserve">
+    <value>The case status is invalid.</value>
+  </data>
+  <data name="vet.case.animalNotFound" xml:space="preserve">
+    <value>The requested animal was not found.</value>
+  </data>
+  <data name="vet.case.created" xml:space="preserve">
+    <value>Clinical case created.</value>
+  </data>
+  <data name="vet.case.updated" xml:space="preserve">
+    <value>Clinical case updated.</value>
+  </data>
+  <data name="vet.case.statusChanged" xml:space="preserve">
+    <value>Case status changed.</value>
+  </data>
+  <data name="consulting.note.idsInvalid" xml:space="preserve">
+    <value>The appointment or consultant of the note is invalid.</value>
+  </data>
+  <data name="consulting.note.contentLength" xml:space="preserve">
+    <value>The note content must be between 2 and 4000 characters.</value>
+  </data>
+  <data name="consulting.note.appointmentNotFound" xml:space="preserve">
+    <value>The requested appointment was not found.</value>
+  </data>
+  <data name="consulting.note.notProvider" xml:space="preserve">
+    <value>This appointment does not belong to you.</value>
+  </data>
+  <data name="consulting.note.saved" xml:space="preserve">
+    <value>Session note saved.</value>
+  </data>
+  <data name="consulting.note.deleted" xml:space="preserve">
+    <value>Session note deleted.</value>
+  </data>
+  <data name="support.field.requestTitle" xml:space="preserve">
+    <value>Request title</value>
+  </data>
+  <data name="support.field.requestDescription" xml:space="preserve">
+    <value>Request description</value>
+  </data>
+  <data name="support.field.ticketSubject" xml:space="preserve">
+    <value>Ticket subject</value>
+  </data>
+  <data name="support.field.ticketBody" xml:space="preserve">
+    <value>Ticket message</value>
+  </data>
+  <data name="support.field.complaintSubject" xml:space="preserve">
+    <value>Complaint subject</value>
+  </data>
+  <data name="support.field.complaintBody" xml:space="preserve">
+    <value>Complaint message</value>
+  </data>
+  <data name="support.validation.requesterInvalid" xml:space="preserve">
+    <value>The requester is not valid.</value>
+  </data>
+  <data name="support.validation.budgetNegative" xml:space="preserve">
+    <value>The budget cannot be negative.</value>
+  </data>
+  <data name="support.validation.requestStatusInvalid" xml:space="preserve">
+    <value>The request status is not valid.</value>
+  </data>
+  <data name="support.validation.ticketUserInvalid" xml:space="preserve">
+    <value>The ticket user is not valid.</value>
+  </data>
+  <data name="support.validation.priorityInvalid" xml:space="preserve">
+    <value>The ticket priority is not valid.</value>
+  </data>
+  <data name="support.validation.ticketStatusInvalid" xml:space="preserve">
+    <value>The ticket status is not valid.</value>
+  </data>
+  <data name="support.validation.complaintUserInvalid" xml:space="preserve">
+    <value>The complaint user is not valid.</value>
+  </data>
+  <data name="support.validation.complaintStatusInvalid" xml:space="preserve">
+    <value>The complaint status is not valid.</value>
+  </data>
+  <data name="support.validation.reviewStatusInvalid" xml:space="preserve">
+    <value>The review status is not valid.</value>
+  </data>
+  <data name="support.request.locked" xml:space="preserve">
+    <value>This request is closed and cannot be changed.</value>
+  </data>
+  <data name="support.request.statusChanged" xml:space="preserve">
+    <value>Request status changed.</value>
+  </data>
+  <data name="support.adRequest.idsInvalid" xml:space="preserve">
+    <value>The request identifiers are not valid.</value>
+  </data>
+  <data name="support.adRequest.messageLength" xml:space="preserve">
+    <value>The request message must be between 2 and 2,000 characters.</value>
+  </data>
+  <data name="support.adRequest.pendingLocked" xml:space="preserve">
+    <value>Restoring the pending status is not possible.</value>
+  </data>
+  <data name="support.adRequest.notFound" xml:space="preserve">
+    <value>Request not found.</value>
+  </data>
+  <data name="support.adRequest.created" xml:space="preserve">
+    <value>Your request has been submitted.</value>
+  </data>
+  <data name="support.ticket.notFound" xml:space="preserve">
+    <value>Ticket not found.</value>
+  </data>
+  <data name="support.ticket.notOwner" xml:space="preserve">
+    <value>This ticket does not belong to you.</value>
+  </data>
+  <data name="support.ticket.changeForbidden" xml:space="preserve">
+    <value>You are not allowed to change this ticket's status.</value>
+  </data>
+  <data name="support.ticket.closedForReply" xml:space="preserve">
+    <value>A closed ticket cannot be replied to.</value>
+  </data>
+  <data name="support.ticket.created" xml:space="preserve">
+    <value>Ticket created.</value>
+  </data>
+  <data name="support.ticket.replied" xml:space="preserve">
+    <value>Reply posted.</value>
+  </data>
+  <data name="support.ticket.statusChanged" xml:space="preserve">
+    <value>Ticket status changed.</value>
+  </data>
+  <data name="support.reply.length" xml:space="preserve">
+    <value>The reply must be between 2 and 4,000 characters.</value>
+  </data>
+  <data name="support.complaint.notFound" xml:space="preserve">
+    <value>Complaint not found.</value>
+  </data>
+  <data name="support.complaint.created" xml:space="preserve">
+    <value>Complaint submitted.</value>
+  </data>
+  <data name="support.complaint.statusChanged" xml:space="preserve">
+    <value>Complaint status changed.</value>
+  </data>
+  <data name="support.review.idsInvalid" xml:space="preserve">
+    <value>The review identifiers are not valid.</value>
+  </data>
+  <data name="support.review.targetInvalid" xml:space="preserve">
+    <value>The review target type is not valid.</value>
+  </data>
+  <data name="support.review.scoreRange" xml:space="preserve">
+    <value>The rating must be between 1 and 5.</value>
+  </data>
+  <data name="support.review.bodyMax" xml:space="preserve">
+    <value>The review must be at most 2,000 characters.</value>
+  </data>
+  <data name="support.review.alreadyExists" xml:space="preserve">
+    <value>You have already reviewed this item.</value>
+  </data>
+  <data name="support.review.notFound" xml:space="preserve">
+    <value>Review not found.</value>
+  </data>
+  <data name="support.review.created" xml:space="preserve">
+    <value>Your review has been submitted and is awaiting approval.</value>
+  </data>
+  <data name="support.review.statusChanged" xml:space="preserve">
+    <value>Review status changed.</value>
+  </data>
+  <data name="support.favorite.idsInvalid" xml:space="preserve">
+    <value>The favorite identifiers are not valid.</value>
+  </data>
+  <data name="support.favorite.targetInvalid" xml:space="preserve">
+    <value>The target type is not valid.</value>
+  </data>
+  <data name="support.favorite.notFound" xml:space="preserve">
+    <value>Favorite not found.</value>
+  </data>
+  <data name="support.favorite.added" xml:space="preserve">
+    <value>Added to favorites.</value>
+  </data>
+  <data name="support.favorite.removed" xml:space="preserve">
+    <value>Removed from favorites.</value>
+  </data>
+  <data name="support.serviceRequest.notFound" xml:space="preserve">
+    <value>Service request not found.</value>
+  </data>
+  <data name="support.serviceRequest.notOwner" xml:space="preserve">
+    <value>This request does not belong to you.</value>
+  </data>
+  <data name="support.serviceRequest.created" xml:space="preserve">
+    <value>Service request created.</value>
+  </data>
+  <data name="ad.notFound" xml:space="preserve">
+    <value>Ad not found.</value>
+  </data>
+  <data name="ad.notOwned" xml:space="preserve">
+    <value>This ad does not belong to you.</value>
+  </data>
+  <data name="content.field.articleTitle" xml:space="preserve">
+    <value>Article title</value>
+  </data>
+  <data name="content.field.articleBody" xml:space="preserve">
+    <value>Article body</value>
+  </data>
+  <data name="content.field.videoTitle" xml:space="preserve">
+    <value>Video title</value>
+  </data>
+  <data name="content.field.courseTitle" xml:space="preserve">
+    <value>Course title</value>
+  </data>
+  <data name="content.validation.authorInvalid" xml:space="preserve">
+    <value>The author is not valid.</value>
+  </data>
+  <data name="content.validation.articleStatusInvalid" xml:space="preserve">
+    <value>The article status is not valid.</value>
+  </data>
+  <data name="content.validation.slugInvalid" xml:space="preserve">
+    <value>The slug must be 3 to 90 lowercase Latin letters, digits or hyphens.</value>
+  </data>
+  <data name="content.validation.commentLength" xml:space="preserve">
+    <value>The comment must be between 2 and 2,000 characters.</value>
+  </data>
+  <data name="content.validation.storyFileInvalid" xml:space="preserve">
+    <value>The story file is not valid.</value>
+  </data>
+  <data name="content.validation.storyKindInvalid" xml:space="preserve">
+    <value>The story kind is not valid.</value>
+  </data>
+  <data name="content.validation.bannerImageInvalid" xml:space="preserve">
+    <value>The banner image is not valid.</value>
+  </data>
+  <data name="content.validation.bannerRangeInvalid" xml:space="preserve">
+    <value>The display end must be after the start.</value>
+  </data>
+  <data name="content.validation.bannerPlacementInvalid" xml:space="preserve">
+    <value>The banner placement is not valid.</value>
+  </data>
+  <data name="content.validation.videoUrlRequired" xml:space="preserve">
+    <value>The video URL is required.</value>
+  </data>
+  <data name="content.validation.videoDurationRange" xml:space="preserve">
+    <value>The video duration must be between 0 and 7,200 seconds.</value>
+  </data>
+  <data name="content.validation.lessonTitleLength" xml:space="preserve">
+    <value>The lesson title must be between 3 and 200 characters.</value>
+  </data>
+  <data name="content.validation.lessonDurationRange" xml:space="preserve">
+    <value>The lesson duration must be between 0 and 600 minutes.</value>
+  </data>
+  <data name="content.course.publishNeedsLessons" xml:space="preserve">
+    <value>A course without lessons cannot be published.</value>
+  </data>
+  <data name="content.article.notFound" xml:space="preserve">
+    <value>Article not found.</value>
+  </data>
+  <data name="content.article.statusForbidden" xml:space="preserve">
+    <value>You are not allowed to change this article's status.</value>
+  </data>
+  <data name="content.article.slugTaken" xml:space="preserve">
+    <value>This article slug is already in use.</value>
+  </data>
+  <data name="content.article.notAuthor" xml:space="preserve">
+    <value>You did not write this article.</value>
+  </data>
+  <data name="content.article.created" xml:space="preserve">
+    <value>Article created.</value>
+  </data>
+  <data name="content.article.updated" xml:space="preserve">
+    <value>Article updated.</value>
+  </data>
+  <data name="content.article.statusChanged" xml:space="preserve">
+    <value>Article status changed.</value>
+  </data>
+  <data name="content.comment.notPublished" xml:space="preserve">
+    <value>Comments cannot be posted on an unpublished article.</value>
+  </data>
+  <data name="content.comment.notFound" xml:space="preserve">
+    <value>Comment not found.</value>
+  </data>
+  <data name="content.comment.created" xml:space="preserve">
+    <value>Comment posted.</value>
+  </data>
+  <data name="content.comment.statusChanged" xml:space="preserve">
+    <value>Comment status changed.</value>
+  </data>
+  <data name="content.story.notFound" xml:space="preserve">
+    <value>Story not found.</value>
+  </data>
+  <data name="content.story.created" xml:space="preserve">
+    <value>Story created.</value>
+  </data>
+  <data name="content.story.deactivated" xml:space="preserve">
+    <value>Story deactivated.</value>
+  </data>
+  <data name="content.banner.notFound" xml:space="preserve">
+    <value>Banner not found.</value>
+  </data>
+  <data name="content.banner.created" xml:space="preserve">
+    <value>Banner created.</value>
+  </data>
+  <data name="content.banner.updated" xml:space="preserve">
+    <value>Banner updated.</value>
+  </data>
+  <data name="content.banner.deactivated" xml:space="preserve">
+    <value>Banner deactivated.</value>
+  </data>
+  <data name="content.video.notFound" xml:space="preserve">
+    <value>Video not found.</value>
+  </data>
+  <data name="content.video.created" xml:space="preserve">
+    <value>Video created.</value>
+  </data>
+  <data name="content.video.statusChanged" xml:space="preserve">
+    <value>Video publish status changed.</value>
+  </data>
+  <data name="content.course.notFound" xml:space="preserve">
+    <value>Course not found.</value>
+  </data>
+  <data name="content.course.created" xml:space="preserve">
+    <value>Course created.</value>
+  </data>
+  <data name="content.course.statusChanged" xml:space="preserve">
+    <value>Course publish status changed.</value>
+  </data>
+  <data name="content.lesson.added" xml:space="preserve">
+    <value>Lesson added.</value>
+  </data>
+  <data name="provider.validation.ownerInvalid" xml:space="preserve">
+    <value>The profile owner is not valid.</value>
+  </data>
+  <data name="provider.validation.kindInvalid" xml:space="preserve">
+    <value>The provider kind is not valid.</value>
+  </data>
+  <data name="provider.validation.ratingRange" xml:space="preserve">
+    <value>The rating must be between 1 and 5.</value>
+  </data>
+  <data name="provider.validation.experienceRange" xml:space="preserve">
+    <value>Experience must be between 0 and 60 years.</value>
+  </data>
+  <data name="provider.validation.workingDayInvalid" xml:space="preserve">
+    <value>Working day is invalid.</value>
+  </data>
+  <data name="provider.validation.workingTimeInvalid" xml:space="preserve">
+    <value>End time must be after start time.</value>
+  </data>
+  <data name="provider.validation.documentTitle" xml:space="preserve">
+    <value>Document title is invalid.</value>
+  </data>
+  <data name="provider.validation.documentStatus" xml:space="preserve">
+    <value>Document status is invalid.</value>
+  </data>
+  <data name="provider.validation.displayNameLength" xml:space="preserve">
+    <value>The display name must be between 3 and 160 characters.</value>
+  </data>
+  <data name="provider.validation.offeringProviderInvalid" xml:space="preserve">
+    <value>The provider is not valid.</value>
+  </data>
+  <data name="provider.validation.offeringTitleLength" xml:space="preserve">
+    <value>The service title must be between 3 and 160 characters.</value>
+  </data>
+  <data name="provider.validation.offeringDurationRange" xml:space="preserve">
+    <value>The service duration must be between 5 and 480 minutes.</value>
+  </data>
+  <data name="provider.validation.priceNegative" xml:space="preserve">
+    <value>The price cannot be negative.</value>
+  </data>
+  <data name="provider.validation.appointmentPartyInvalid" xml:space="preserve">
+    <value>The provider or requester is not valid.</value>
+  </data>
+  <data name="provider.validation.appointmentPast" xml:space="preserve">
+    <value>The appointment time must be in the future.</value>
+  </data>
+  <data name="provider.validation.appointmentTooFar" xml:space="preserve">
+    <value>Appointments can be booked at most 120 days ahead.</value>
+  </data>
+  <data name="provider.validation.appointmentStatusInvalid" xml:space="preserve">
+    <value>The appointment status is not valid.</value>
+  </data>
+  <data name="provider.appointment.completedLocked" xml:space="preserve">
+    <value>A completed appointment cannot be changed.</value>
+  </data>
+  <data name="provider.appointment.cancelledRestoreOnly" xml:space="preserve">
+    <value>A cancelled appointment can only be set back to pending.</value>
+  </data>
+  <data name="provider.notFound" xml:space="preserve">
+    <value>Service provider not found.</value>
+  </data>
+  <data name="provider.profileRequired" xml:space="preserve">
+    <value>Complete your provider profile first.</value>
+  </data>
+  <data name="provider.offering.notFound" xml:space="preserve">
+    <value>Service not found.</value>
+  </data>
+  <data name="provider.offering.notOwned" xml:space="preserve">
+    <value>This service does not belong to you.</value>
+  </data>
+  <data name="provider.offering.created" xml:space="preserve">
+    <value>Service created.</value>
+  </data>
+  <data name="provider.offering.updated" xml:space="preserve">
+    <value>Service updated.</value>
+  </data>
+  <data name="provider.offering.deleted" xml:space="preserve">
+    <value>Service deleted.</value>
+  </data>
+  <data name="provider.appointment.notFound" xml:space="preserve">
+    <value>Appointment not found.</value>
+  </data>
+  <data name="provider.appointment.notOwned" xml:space="preserve">
+    <value>This appointment does not belong to you.</value>
+  </data>
+  <data name="provider.appointment.statusProviderOnly" xml:space="preserve">
+    <value>Only the provider may change the appointment status.</value>
+  </data>
+  <data name="provider.appointment.slotTaken" xml:space="preserve">
+    <value>Another appointment is already booked for this time.</value>
+  </data>
+  <data name="provider.appointment.created" xml:space="preserve">
+    <value>Appointment request submitted.</value>
+  </data>
+  <data name="provider.appointment.statusChanged" xml:space="preserve">
+    <value>Appointment status changed.</value>
+  </data>
+  <data name="provider.saved" xml:space="preserve">
+    <value>Provider profile saved.</value>
+  </data>
+  <data name="provider.verified" xml:space="preserve">
+    <value>Verification status changed.</value>
+  </data>
+  <data name="provider.featured" xml:space="preserve">
+    <value>Featured list updated.</value>
+  </data>
+  <data name="ad.validation.ownerInvalid" xml:space="preserve">
+    <value>The ad owner is not valid.</value>
+  </data>
+  <data name="ad.validation.priceNegative" xml:space="preserve">
+    <value>The price cannot be negative.</value>
+  </data>
+  <data name="ad.validation.expiryPast" xml:space="preserve">
+    <value>The expiry date must be in the future.</value>
+  </data>
+  <data name="ad.field.title" xml:space="preserve">
+    <value>Ad title</value>
+  </data>
+  <data name="ad.field.description" xml:space="preserve">
+    <value>Ad description</value>
+  </data>
+  <data name="ad.approvedLocked" xml:space="preserve">
+    <value>An approved ad cannot be edited; submit a new ad.</value>
+  </data>
+  <data name="ad.validation.statusInvalid" xml:space="preserve">
+    <value>The ad status is not valid.</value>
+  </data>
+  <data name="ad.created" xml:space="preserve">
+    <value>Ad submitted and awaiting approval.</value>
+  </data>
+  <data name="ad.updated" xml:space="preserve">
+    <value>Ad updated.</value>
+  </data>
+  <data name="ad.statusChanged" xml:space="preserve">
+    <value>Ad status changed.</value>
+  </data>
+  <data name="expo.validation.rangeInvalid" xml:space="preserve">
+    <value>The exhibition end must be after the start.</value>
+  </data>
+  <data name="expo.validation.cityRequired" xml:space="preserve">
+    <value>The exhibition city is required.</value>
+  </data>
+  <data name="expo.field.title" xml:space="preserve">
+    <value>Exhibition title</value>
+  </data>
+  <data name="expo.validation.slugInvalid" xml:space="preserve">
+    <value>The exhibition slug must be 3 to 90 lowercase Latin letters, digits or hyphens.</value>
+  </data>
+  <data name="expo.validation.partyInvalid" xml:space="preserve">
+    <value>The exhibition or company is not valid.</value>
+  </data>
+  <data name="expo.validation.boothNumberLength" xml:space="preserve">
+    <value>The hall and booth numbers are required and at most 20 characters.</value>
+  </data>
+  <data name="expo.validation.boothStatusInvalid" xml:space="preserve">
+    <value>The booth status is not valid.</value>
+  </data>
+  <data name="expo.notFound" xml:space="preserve">
+    <value>Exhibition not found.</value>
+  </data>
+  <data name="expo.notPublished" xml:space="preserve">
+    <value>This exhibition has not been published yet.</value>
+  </data>
+  <data name="expo.companyProfileRequired" xml:space="preserve">
+    <value>Complete your company profile first.</value>
+  </data>
+  <data name="expo.booth.notFound" xml:space="preserve">
+    <value>Booth not found.</value>
+  </data>
+  <data name="expo.booth.slotTaken" xml:space="preserve">
+    <value>This booth slot has already been requested.</value>
+  </data>
+  <data name="expo.created" xml:space="preserve">
+    <value>Exhibition created.</value>
+  </data>
+  <data name="expo.publishChanged" xml:space="preserve">
+    <value>Exhibition publish status changed.</value>
+  </data>
+  <data name="expo.booth.requested" xml:space="preserve">
+    <value>Booth request submitted.</value>
+  </data>
+  <data name="expo.booth.statusChanged" xml:space="preserve">
+    <value>Booth status changed.</value>
+  </data>
+  <data name="billing.plan.priceNegative" xml:space="preserve">
+    <value>The plan price cannot be negative.</value>
+  </data>
+  <data name="billing.plan.durationRange" xml:space="preserve">
+    <value>The plan duration must be between 1 and 3650 days.</value>
+  </data>
+  <data name="billing.plan.sortNegative" xml:space="preserve">
+    <value>The plan display order cannot be negative.</value>
+  </data>
+  <data name="billing.plan.limitNegative" xml:space="preserve">
+    <value>{0} cannot be negative.</value>
+  </data>
+  <data name="billing.plan.limit.products" xml:space="preserve">
+    <value>Product limit</value>
+  </data>
+  <data name="billing.plan.limit.devices" xml:space="preserve">
+    <value>Device limit</value>
+  </data>
+  <data name="billing.plan.limit.members" xml:space="preserve">
+    <value>Member limit</value>
+  </data>
+  <data name="billing.plan.limit.storage" xml:space="preserve">
+    <value>Storage limit</value>
+  </data>
+  <data name="billing.plan.slugInvalid" xml:space="preserve">
+    <value>The plan slug must be 2 to 60 lowercase Latin letters, digits, or hyphens.</value>
+  </data>
+  <data name="billing.plan.titleLength" xml:space="preserve">
+    <value>The plan title must be between 2 and 120 characters.</value>
+  </data>
+  <data name="billing.plan.audienceInvalid" xml:space="preserve">
+    <value>The plan audience is not valid.</value>
+  </data>
+  <data name="billing.plan.notFound" xml:space="preserve">
+    <value>Plan not found.</value>
+  </data>
+  <data name="billing.plan.notFoundAlt" xml:space="preserve">
+    <value>Plan not found.</value>
+  </data>
+  <data name="billing.plan.inactive" xml:space="preserve">
+    <value>This plan is inactive.</value>
+  </data>
+  <data name="billing.plan.slugTaken" xml:space="preserve">
+    <value>This slug is already used by another plan.</value>
+  </data>
+  <data name="billing.order.invalid" xml:space="preserve">
+    <value>The order is not valid.</value>
+  </data>
+  <data name="billing.order.amountNegative" xml:space="preserve">
+    <value>The order amount cannot be negative.</value>
+  </data>
+  <data name="billing.order.alreadyPaid" xml:space="preserve">
+    <value>This order has already been paid.</value>
+  </data>
+  <data name="billing.order.cancelledPay" xml:space="preserve">
+    <value>A cancelled order cannot be paid.</value>
+  </data>
+  <data name="billing.order.paidCancel" xml:space="preserve">
+    <value>A paid order cannot be cancelled.</value>
+  </data>
+  <data name="billing.order.notFound" xml:space="preserve">
+    <value>Order not found.</value>
+  </data>
+  <data name="billing.invoice.numberLength" xml:space="preserve">
+    <value>The invoice number must be between 3 and 40 characters.</value>
+  </data>
+  <data name="billing.invoice.statusLocked" xml:space="preserve">
+    <value>This invoice status cannot be changed.</value>
+  </data>
+  <data name="billing.invoice.duplicateNumber" xml:space="preserve">
+    <value>The invoice number is duplicated.</value>
+  </data>
+  <data name="billing.invoice.notFound" xml:space="preserve">
+    <value>Invoice not found.</value>
+  </data>
+  <data name="billing.plan.created" xml:space="preserve">
+    <value>Plan created.</value>
+  </data>
+  <data name="billing.plan.updated" xml:space="preserve">
+    <value>Plan updated.</value>
+  </data>
+  <data name="billing.plan.activated" xml:space="preserve">
+    <value>Plan activated.</value>
+  </data>
+  <data name="billing.plan.deactivated" xml:space="preserve">
+    <value>Plan deactivated.</value>
+  </data>
+  <data name="billing.order.created" xml:space="preserve">
+    <value>Order created.</value>
+  </data>
+  <data name="billing.order.paid" xml:space="preserve">
+    <value>Order paid.</value>
+  </data>
+  <data name="billing.invoice.issued" xml:space="preserve">
+    <value>Invoice issued.</value>
+  </data>
+  <data name="billing.invoice.paid" xml:space="preserve">
+    <value>Invoice paid.</value>
+  </data>
+  <data name="chat.conversation.participantsInvalid" xml:space="preserve">
+    <value>The conversation participants are not valid.</value>
+  </data>
+  <data name="chat.conversation.selfNotAllowed" xml:space="preserve">
+    <value>You cannot start a conversation with yourself.</value>
+  </data>
+  <data name="chat.conversation.notFound" xml:space="preserve">
+    <value>Conversation not found.</value>
+  </data>
+  <data name="chat.conversation.notOwned" xml:space="preserve">
+    <value>This conversation does not belong to you.</value>
+  </data>
+  <data name="chat.message.bodyLength" xml:space="preserve">
+    <value>The message text must be between 1 and 4000 characters.</value>
+  </data>
+  <data name="chat.message.sent" xml:space="preserve">
+    <value>Message sent.</value>
+  </data>
+  <data name="chat.recipientRequired" xml:space="preserve">
+    <value>The message recipient is not specified.</value>
+  </data>
+  <data name="chat.notification.userInvalid" xml:space="preserve">
+    <value>The notification user is not valid.</value>
+  </data>
+  <data name="chat.notification.kindInvalid" xml:space="preserve">
+    <value>The notification type is not valid.</value>
+  </data>
+  <data name="chat.notification.titleLength" xml:space="preserve">
+    <value>The notification title must be between 2 and 200 characters.</value>
+  </data>
+  <data name="chat.notification.notFound" xml:space="preserve">
+    <value>Notification not found.</value>
+  </data>
+  <data name="chat.notification.notOwned" xml:space="preserve">
+    <value>This notification does not belong to you.</value>
+  </data>
+  <data name="chat.notification.read" xml:space="preserve">
+    <value>Notification marked as read.</value>
+  </data>
+  <data name="chat.notification.allRead" xml:space="preserve">
+    <value>All notifications marked as read.</value>
+  </data>
+  <data name="chat.conversation.read" xml:space="preserve">
+    <value>Conversation marked as read.</value>
+  </data>
+  <data name="livestock.validation.farmInvalid" xml:space="preserve">
+    <value>The livestock farm is not valid.</value>
+  </data>
+  <data name="livestock.validation.tagLength" xml:space="preserve">
+    <value>The ear tag number must be between 1 and 40 characters.</value>
+  </data>
+  <data name="livestock.validation.speciesInvalid" xml:space="preserve">
+    <value>The livestock species is not valid.</value>
+  </data>
+  <data name="livestock.validation.weightRange" xml:space="preserve">
+    <value>The livestock weight must be between 0 and 5000 kilograms.</value>
+  </data>
+  <data name="livestock.validation.statusInvalid" xml:space="preserve">
+    <value>The livestock status is not valid.</value>
+  </data>
+  <data name="livestock.tagTaken" xml:space="preserve">
+    <value>This ear tag number is already registered on the farm.</value>
+  </data>
+  <data name="livestock.notFound" xml:space="preserve">
+    <value>The requested livestock was not found.</value>
+  </data>
+  <data name="livestock.created" xml:space="preserve">
+    <value>Livestock registered.</value>
+  </data>
+  <data name="livestock.updated" xml:space="preserve">
+    <value>Livestock updated.</value>
+  </data>
+  <data name="livestock.deleted" xml:space="preserve">
+    <value>Livestock deleted.</value>
+  </data>
+  <data name="file.validation.ownerInvalid" xml:space="preserve">
+    <value>The file owner is not valid.</value>
+  </data>
+  <data name="file.validation.nameRequired" xml:space="preserve">
+    <value>The file name is required.</value>
+  </data>
+  <data name="file.validation.nameLength" xml:space="preserve">
+    <value>The file name must be at most {0} characters.</value>
+  </data>
+  <data name="file.validation.storageKeyInvalid" xml:space="preserve">
+    <value>The file storage key is not valid.</value>
+  </data>
+  <data name="file.validation.sizeInvalid" xml:space="preserve">
+    <value>The file size is not valid.</value>
+  </data>
+  <data name="file.validation.sizeTooLarge" xml:space="preserve">
+    <value>The file size exceeds the limit (maximum {0} MB).</value>
+  </data>
+  <data name="file.validation.typeNotAllowed" xml:space="preserve">
+    <value>This file type is not allowed. Allowed: images (JPEG/PNG/WebP), videos (MP4/WebM), documents (PDF/Word/Excel).</value>
+  </data>
+  <data name="file.notFound" xml:space="preserve">
+    <value>The requested file was not found.</value>
+  </data>
+  <data name="file.forbidden" xml:space="preserve">
+    <value>You do not have access to this file.</value>
+  </data>
+  <data name="file.contentMissing" xml:space="preserve">
+    <value>The file content is not available in storage.</value>
+  </data>
+  <data name="file.deleteForbidden" xml:space="preserve">
+    <value>You are not allowed to delete this file.</value>
+  </data>
+  <data name="file.uploadMissing" xml:space="preserve">
+    <value>No file was sent for upload.</value>
+  </data>
+  <data name="file.deleted" xml:space="preserve">
+    <value>File deleted.</value>
+  </data>
+  <data name="cms.validation.slugInvalid" xml:space="preserve">
+    <value>The page slug must be 2 to 90 lowercase Latin letters, digits, or hyphens.</value>
+  </data>
+  <data name="cms.field.pageTitle" xml:space="preserve">
+    <value>Page title</value>
+  </data>
+  <data name="cms.field.pageBody" xml:space="preserve">
+    <value>Page body</value>
+  </data>
+  <data name="cms.field.question" xml:space="preserve">
+    <value>Question</value>
+  </data>
+  <data name="cms.field.answer" xml:space="preserve">
+    <value>Answer</value>
+  </data>
+  <data name="cms.field.messageBody" xml:space="preserve">
+    <value>Message body</value>
+  </data>
+  <data name="cms.contact.nameLength" xml:space="preserve">
+    <value>The name must be between 2 and 120 characters.</value>
+  </data>
+  <data name="cms.contact.mobileInvalid" xml:space="preserve">
+    <value>The mobile number is not valid.</value>
+  </data>
+  <data name="cms.contact.emailInvalid" xml:space="preserve">
+    <value>The email address is not valid.</value>
+  </data>
+  <data name="cms.page.notFound" xml:space="preserve">
+    <value>The requested page was not found.</value>
+  </data>
+  <data name="cms.contact.notFound" xml:space="preserve">
+    <value>The requested message was not found.</value>
+  </data>
+  <data name="cms.faq.notFound" xml:space="preserve">
+    <value>The FAQ item was not found.</value>
+  </data>
+  <data name="admin.roles.selfChangeNotAllowed" xml:space="preserve">
+    <value>You cannot change your own account roles.</value>
+  </data>
+  <data name="admin.roleRequest.notFound" xml:space="preserve">
+    <value>Role request not found.</value>
+  </data>
+  <data name="admin.roleRequest.statusInvalid" xml:space="preserve">
+    <value>Invalid role request status.</value>
+  </data>
+  <data name="admin.roleRequest.updated" xml:space="preserve">
+    <value>Role request status updated.</value>
+  </data>
+  <data name="admin.roles.removeNotAllowed" xml:space="preserve">
+    <value>Removing a role is not allowed; activate or deactivate it instead.</value>
+  </data>
+  <data name="admin.user.notFound" xml:space="preserve">
+    <value>User not found.</value>
+  </data>
+  <data name="admin.roles.atLeastOne" xml:space="preserve">
+    <value>At least one role is required.</value>
+  </data>
+  <data name="admin.roles.invalid" xml:space="preserve">
+    <value>Invalid role: {0}</value>
+  </data>
+  <data name="admin.status.selfDeactivateNotAllowed" xml:space="preserve">
+    <value>You cannot deactivate your own account.</value>
+  </data>
+  <data name="admin.report.rangeInvalid" xml:space="preserve">
+    <value>The report range is not valid.</value>
+  </data>
+  <data name="admin.user.statusChanged" xml:space="preserve">
+    <value>User status changed.</value>
+  </data>
+  <data name="admin.user.sessionsRevoked" xml:space="preserve">
+    <value>All user sessions revoked.</value>
+  </data>
+  <data name="admin.roles.updated" xml:space="preserve">
+    <value>User roles updated.</value>
+  </data>
+  <data name="admin.rolePermissions.updated" xml:space="preserve">
+    <value>Role permissions updated.</value>
+  </data>
+  <data name="admin.rolePermissions.adminLocked" xml:space="preserve">
+    <value>Administrator role permissions cannot be changed.</value>
+  </data>
+  <data name="admin.rolePermissions.invalid" xml:space="preserve">
+    <value>Role '{0}' is invalid.</value>
+  </data>
+  <data name="admin.rolePermissions.unknown" xml:space="preserve">
+    <value>Unknown permission(s): {0}</value>
+  </data>
+  <data name="finance.payout.ownerInvalid" xml:space="preserve">
+    <value>The payout requester is not valid.</value>
+  </data>
+  <data name="finance.payout.amountPositive" xml:space="preserve">
+    <value>The payout amount must be greater than zero.</value>
+  </data>
+  <data name="finance.payout.ibanInvalid" xml:space="preserve">
+    <value>The IBAN is not valid (IR + 24 digits).</value>
+  </data>
+  <data name="finance.transaction.saleTitle" xml:space="preserve">
+    <value>Sale from accepted quote</value>
+  </data>
+  <data name="finance.transaction.payoutTitle" xml:space="preserve">
+    <value>Payout request</value>
+  </data>
+  <data name="finance.payout.exceedsAvailable" xml:space="preserve">
+    <value>The requested amount exceeds the available balance.</value>
+  </data>
+  <data name="finance.payout.created" xml:space="preserve">
+    <value>Payout request created.</value>
+  </data>
+  <data name="dictionary.category.keyRequired" xml:space="preserve">
+    <value>Category key is required.</value>
+  </data>
+  <data name="dictionary.category.keyMaxLength" xml:space="preserve">
+    <value>Category key must be at most {0} characters.</value>
+  </data>
+  <data name="dictionary.category.nameRequired" xml:space="preserve">
+    <value>Category name is required.</value>
+  </data>
+  <data name="dictionary.category.nameMaxLength" xml:space="preserve">
+    <value>Category name must be at most {0} characters.</value>
+  </data>
+  <data name="dictionary.category.typeInvalid" xml:space="preserve">
+    <value>Invalid category type. Allowed: product, job, ad, service, article, livestock, checklist.</value>
+  </data>
+  <data name="dictionary.city.provinceInvalid" xml:space="preserve">
+    <value>The city province is not valid.</value>
+  </data>
+  <data name="dictionary.city.nameRequired" xml:space="preserve">
+    <value>City name is required.</value>
+  </data>
+  <data name="dictionary.city.nameMaxLength" xml:space="preserve">
+    <value>City name must be at most {0} characters.</value>
+  </data>
+  <data name="dictionary.province.nameRequired" xml:space="preserve">
+    <value>Province name is required.</value>
+  </data>
+  <data name="dictionary.province.nameMaxLength" xml:space="preserve">
+    <value>Province name must be at most {0} characters.</value>
+  </data>
+  <data name="dictionary.province.slugRequired" xml:space="preserve">
+    <value>Province slug is required.</value>
+  </data>
+  <data name="dictionary.province.slugMaxLength" xml:space="preserve">
+    <value>Province slug must be at most {0} characters.</value>
+  </data>
+  <data name="site.search.minLength" xml:space="preserve">
+    <value>The search term must be at least 2 characters.</value>
+  </data>
+  <data name="site.search.maxLength" xml:space="preserve">
+    <value>The search term must be at most 80 characters.</value>
+  </data>
+  <data name="site.page.saved" xml:space="preserve">
+    <value>Page saved.</value>
+  </data>
+  <data name="site.faq.created" xml:space="preserve">
+    <value>FAQ item created.</value>
+  </data>
+  <data name="site.faq.updated" xml:space="preserve">
+    <value>FAQ item updated.</value>
+  </data>
+  <data name="site.contact.submitted" xml:space="preserve">
+    <value>Your message has been submitted.</value>
+  </data>
+  <data name="site.contact.statusChanged" xml:space="preserve">
+    <value>Message status changed.</value>
+  </data>
+
+  <data name="site.validation.languageRequired" xml:space="preserve">
+    <value>At least one language must be enabled.</value>
+  </data>
+  <data name="site.validation.languageInvalid" xml:space="preserve">
+    <value>The language code is not valid.</value>
+  </data>
+  <data name="site.validation.countryInvalid" xml:space="preserve">
+    <value>The country code is not valid.</value>
+  </data>
+  <data name="site.validation.defaultLanguageInvalid" xml:space="preserve">
+    <value>The default language must be one of the enabled languages.</value>
+  </data>
+  <data name="site.settings.saved" xml:space="preserve">
+    <value>Site settings saved.</value>
+  </data>
+  <data name="moderation.reasonRequired" xml:space="preserve">
+    <value>A reason of at least 5 characters is required for reject/suspend/archive.</value>
+  </data>
+  <data name="support.validation.cannedTitle" xml:space="preserve">
+    <value>Canned response title must be 2–150 characters.</value>
+  </data>
+  <data name="support.validation.cannedBody" xml:space="preserve">
+    <value>Canned response body must be 5–4000 characters.</value>
+  </data>
+  <data name="support.validation.assigneeInvalid" xml:space="preserve">
+    <value>The assignee must be an active support agent.</value>
+  </data>
+  <data name="support.ticket.assigned" xml:space="preserve"><value>Ticket assignee changed.</value></data>
+  <data name="support.ticket.noteAdded" xml:space="preserve"><value>Internal note added.</value></data>
+  <data name="support.canned.notFound" xml:space="preserve"><value>Canned response not found.</value></data>
+  <data name="support.canned.created" xml:space="preserve"><value>Canned response created.</value></data>
+  <data name="support.canned.updated" xml:space="preserve"><value>Canned response updated.</value></data>
+  <data name="support.canned.deleted" xml:space="preserve"><value>Canned response deleted.</value></data>
+  <data name="support.report.idsInvalid" xml:space="preserve"><value>Report target is invalid.</value></data>
+  <data name="support.report.targetInvalid" xml:space="preserve"><value>Report target type is invalid.</value></data>
+  <data name="support.report.reasonInvalid" xml:space="preserve"><value>Report reason is invalid.</value></data>
+  <data name="support.report.descriptionLength" xml:space="preserve"><value>Report description must be 5–2000 characters.</value></data>
+  <data name="support.report.statusInvalid" xml:space="preserve"><value>Report status is invalid.</value></data>
+  <data name="support.report.notFound" xml:space="preserve"><value>Report not found.</value></data>
+  <data name="support.report.duplicate" xml:space="preserve"><value>You already have an open report for this target.</value></data>
+  <data name="support.report.self" xml:space="preserve"><value>You cannot report yourself.</value></data>
+  <data name="support.report.created" xml:space="preserve"><value>Report submitted.</value></data>
+  <data name="support.report.statusChanged" xml:space="preserve"><value>Report status changed.</value></data>
+  <data name="verification.idsInvalid" xml:space="preserve"><value>Verification target is invalid.</value></data>
+  <data name="verification.targetInvalid" xml:space="preserve"><value>Verification target type is invalid.</value></data>
+  <data name="verification.statusInvalid" xml:space="preserve"><value>Verification status is invalid.</value></data>
+  <data name="verification.notOwned" xml:space="preserve"><value>This profile is not yours.</value></data>
+  <data name="verification.duplicate" xml:space="preserve"><value>An open verification request already exists.</value></data>
+  <data name="verification.notFound" xml:space="preserve"><value>Verification request not found.</value></data>
+  <data name="verification.reviewInvalid" xml:space="preserve"><value>Review decision/reason is invalid.</value></data>
+  <data name="verification.created" xml:space="preserve"><value>Verification request submitted.</value></data>
+  <data name="verification.reviewed" xml:space="preserve"><value>Verification status saved.</value></data>
+  <data name="site.search.typeInvalid" xml:space="preserve"><value>Invalid search type.</value></data>
+  <data name="job.application.withdrawNotAllowed" xml:space="preserve"><value>This application cannot be withdrawn.</value></data>
+  <data name="job.application.answerRequired" xml:space="preserve"><value>Answers to required job questions are mandatory.</value></data>
+  <data name="job.application.resumeRequired" xml:space="preserve"><value>A resume (PDF or Word) is required for this job.</value></data>
+  <data name="job.validation.applicationModeInvalid" xml:space="preserve"><value>Invalid job application mode.</value></data>
+  <data name="job.applicationWithdrawn" xml:space="preserve"><value>Application withdrawn.</value></data>
+  <data name="dictionary.category.orderInvalid" xml:space="preserve"><value>Invalid display order.</value></data>
+  <data name="dictionary.category.priceInvalid" xml:space="preserve"><value>Invalid placement price.</value></data>
+  <data name="dictionary.category.durationInvalid" xml:space="preserve"><value>Duration must be at least one day.</value></data>
+  <data name="dictionary.category.duplicate" xml:space="preserve"><value>This key already exists.</value></data>
+  <data name="dictionary.category.notFound" xml:space="preserve"><value>Catalog item not found.</value></data>
+  <data name="dictionary.category.created" xml:space="preserve"><value>Catalog item created.</value></data>
+  <data name="dictionary.category.updated" xml:space="preserve"><value>Catalog item updated.</value></data>
+  <data name="staffRole.nameInvalid" xml:space="preserve"><value>Role name must be 2-120 characters.</value></data>
+  <data name="staffRole.baseRoleInvalid" xml:space="preserve"><value>Invalid base role.</value></data>
+  <data name="staffRole.notFound" xml:space="preserve"><value>Role not found.</value></data>
+  <data name="staffRole.inactive" xml:space="preserve"><value>This role is inactive.</value></data>
+  <data name="staffRole.mobileRequired" xml:space="preserve"><value>Enter the user's mobile number.</value></data>
+  <data name="staffRole.userNotFound" xml:space="preserve"><value>No user found with this mobile number.</value></data>
+  <data name="staffRole.alreadyAssigned" xml:space="preserve"><value>This user is already assigned to the role.</value></data>
+  <data name="staffRole.assignmentNotFound" xml:space="preserve"><value>Role assignment not found.</value></data>
+  <data name="ad.campaign.invalid" xml:space="preserve"><value>Invalid ad campaign request.</value></data>
+  <data name="ad.campaign.titleLength" xml:space="preserve"><value>Campaign title must be 3-200 characters.</value></data>
+  <data name="ad.campaign.notFound" xml:space="preserve"><value>Ad campaign request not found.</value></data>
+  <data name="ad.campaign.statusInvalid" xml:space="preserve"><value>Invalid ad campaign status.</value></data>
+  <data name="ad.inquiry.notFound" xml:space="preserve"><value>Inquiry not found.</value></data>
+  <data name="ad.inquiry.invalid" xml:space="preserve"><value>Invalid inquiry data.</value></data>
+  <data name="ad.inquiry.ownOffer" xml:space="preserve"><value>You cannot offer on your own inquiry.</value></data>
+  <data name="ad.inquiry.notOwned" xml:space="preserve"><value>This inquiry does not belong to you.</value></data>
+  <data name="ad.inquiry.answerRequired" xml:space="preserve"><value>Answers to required questions are mandatory.</value></data>
+  <data name="ad.offer.invalid" xml:space="preserve"><value>Invalid offer data.</value></data>
+  <data name="ad.offer.notFound" xml:space="preserve"><value>Offer not found.</value></data>
+  <data name="company.delegation.staffInvalid" xml:space="preserve"><value>The selected staff member does not belong to this company.</value></data>
+  <data name="company.delegation.expiryPast" xml:space="preserve"><value>Delegation expiry must be in the future.</value></data>
+  <data name="company.delegation.notFound" xml:space="preserve"><value>Delegation not found.</value></data>
+  <data name="contribution.invalid" xml:space="preserve"><value>Invalid contribution data.</value></data>
+  <data name="contribution.notFound" xml:space="preserve"><value>Contribution not found.</value></data>
+  <data name="site.validation.mediaLimitInvalid" xml:space="preserve"><value>Invalid media size limit.</value></data>
+  <data name="site.validation.mediaSizeInvalid" xml:space="preserve"><value>Invalid media dimensions.</value></data>
+  <data name="product.video.invalid" xml:space="preserve"><value>Invalid product video.</value></data>
+  <data name="product.video.notFound" xml:space="preserve"><value>Video not found.</value></data>
+  <data name="product.doc.limit" xml:space="preserve"><value>Your plan allows at most {{0}} product documents.</value></data>
+  <data name="product.video.limitCount" xml:space="preserve"><value>Your plan allows at most {{0}} videos.</value></data>
+  <data name="product.video.limitSize" xml:space="preserve"><value>Total video size exceeds the plan limit ({{0}} MB).</value></data>
+  <data name="product.review.requiresDocsAccess" xml:space="preserve"><value>You need approved access to this product's documents before reviewing.</value></data>
+  <data name="product.question.invalid" xml:space="preserve"><value>Invalid question.</value></data>
+  <data name="product.question.length" xml:space="preserve"><value>Question must be 3-1500 characters.</value></data>
+  <data name="product.question.notFound" xml:space="preserve"><value>Question not found.</value></data>
+  <data name="product.answer.length" xml:space="preserve"><value>Answer must be 2-2000 characters.</value></data>
+  <data name="billing.plan.limit.productVideos" xml:space="preserve"><value>Video count</value></data>
+  <data name="billing.plan.limit.videoMb" xml:space="preserve"><value>Video size</value></data>
+  <data name="farm.verified" xml:space="preserve">
+    <value>Farm verification updated.</value>
+  </data>
+  <data name="support.validation.requestTypeInvalid" xml:space="preserve">
+    <value>Invalid request type.</value>
+  </data>
+  <data name="support.validation.productRequired" xml:space="preserve">
+    <value>Selecting equipment is required.</value>
+  </data>
+  <data name="support.validation.productNotOwned" xml:space="preserve">
+    <value>This equipment is not in your approved devices.</value>
+  </data>
+  <data name="support.validation.farmRequired" xml:space="preserve">
+    <value>Selecting a farm is required.</value>
+  </data>
+  <data name="support.validation.farmNotOwned" xml:space="preserve">
+    <value>This farm does not belong to you.</value>
+  </data>
+  <data name="support.validation.farmProvinceRequired" xml:space="preserve">
+    <value>The selected farm has no province.</value>
+  </data>
+  <data name="support.validation.noProviders" xml:space="preserve">
+    <value>No provider is registered in your province.</value>
+  </data>
+  <data name="support.validation.recipientInvalid" xml:space="preserve">
+    <value>Invalid request recipient.</value>
+  </data>
+  <data name="support.request.cancelAfterStart" xml:space="preserve">
+    <value>The request cannot be cancelled after work has started.</value>
+  </data>
+  <data name="support.request.read" xml:space="preserve">
+    <value>Request marked as read.</value>
+  </data>
+  <data name="support.request.editLocked" xml:space="preserve">
+    <value>The request cannot be edited after work has started.</value>
+  </data>
+  <data name="support.validation.providerOnlyAccept" xml:space="preserve">
+    <value>Providers may only accept cooperation.</value>
+  </data>
+  <data name="support.request.updated" xml:space="preserve">
+    <value>Request updated.</value>
+  </data>
+  <data name="provider.document.notFound" xml:space="preserve">
+    <value>Document not found.</value>
+  </data>
+  <data name="provider.document.saved" xml:space="preserve">
+    <value>Document saved.</value>
+  </data>
+  <data name="provider.document.deleted" xml:space="preserve">
+    <value>Document deleted.</value>
+  </data>
+  <data name="provider.document.notOwner" xml:space="preserve">
+    <value>This document does not belong to your profile.</value>
+  </data>
+  <data name="farm.delegation.memberInvalid" xml:space="preserve">
+    <value>This user is not a farm member.</value>
+  </data>
+  <data name="farm.delegation.expiryPast" xml:space="preserve">
+    <value>Expiry must be in the future.</value>
+  </data>
+  <data name="farm.delegation.notFound" xml:space="preserve">
+    <value>Delegation not found.</value>
+  </data>
+  <data name="farm.delegation.created" xml:space="preserve">
+    <value>Delegation created.</value>
+  </data>
+  <data name="farm.delegation.revoked" xml:space="preserve">
+    <value>Delegation revoked.</value>
+  </data>
+  <data name="contribution.invalidStatus" xml:space="preserve">
+    <value>Invalid contribution status.</value>
+  </data>
+  <data name="product.lead.invalid" xml:space="preserve">
+    <value>Invalid request.</value>
+  </data>
+  <data name="product.lead.typeInvalid" xml:space="preserve">
+    <value>Invalid request type.</value>
+  </data>
+  <data name="product.lead.statusInvalid" xml:space="preserve">
+    <value>Invalid request status.</value>
+  </data>
+  <data name="product.lead.notFound" xml:space="preserve">
+    <value>Request not found.</value>
+  </data>
+  <data name="product.lead.notOwner" xml:space="preserve">
+    <value>This request does not belong to your company.</value>
+  </data>
+  <data name="product.notPublished" xml:space="preserve">
+    <value>This product is not published.</value>
+  </data>
+  <data name="product.lead.created" xml:space="preserve">
+    <value>Your request has been submitted.</value>
+  </data>
+  <data name="product.lead.statusChanged" xml:space="preserve">
+    <value>Request status updated.</value>
+  </data>
+  <data name="checklist.action.autoMessageChecklist" xml:space="preserve">
+    <value>Checklist “{0}” requires attention.</value>
+  </data>
+  <data name="checklist.action.settingsSaved" xml:space="preserve">
+    <value>Checklist action settings saved.</value>
+  </data>
+  <data name="ad.campaign.durationInvalid" xml:space="preserve">
+    <value>Invalid campaign duration or price.</value>
+  </data>
+  <data name="job.validation.formQuestionsRequired" xml:space="preserve">
+    <value>At least one question is required for form or resume-and-form mode.</value>
+  </data>
+  <data name="ad.offer.notHandled" xml:space="preserve">
+    <value>Mark the offer as handled before finishing it.</value>
+  </data>
+  <data name="checklist.updated" xml:space="preserve">
+    <value>Checklist updated.</value>
+  </data>
+  <data name="support.ticket.updated" xml:space="preserve">
+    <value>Ticket updated.</value>
+  </data>
+  <data name="ad.campaign.notOwner" xml:space="preserve"><value>This campaign does not belong to you.</value></data>
+  <data name="ad.campaign.locked" xml:space="preserve"><value>Only pending campaigns can be edited.</value></data>
+</root>

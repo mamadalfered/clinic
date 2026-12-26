@@ -1,0 +1,115 @@
+{
+  "app": {
+    "name": "Multispecialty Clinic",
+    "tagline": "Appointments and reception",
+    "title": "Multispecialty Clinic"
+  },
+  "actions": {
+    "save": "Save",
+    "cancel": "Cancel",
+    "back": "Back",
+    "retry": "Try again",
+    "search": "Search",
+    "close": "Close"
+  },
+  "states": {
+    "loading": "Loading…",
+    "empty": "Nothing found",
+    "error": "Something went wrong"
+  },
+  "language": {
+    "label": "Language",
+    "switch": "Change language"
+  },
+  "phone": {
+    "selectCountry": "Select country",
+    "countryList": "Country list",
+    "searchCountry": "Search country or dial code…",
+    "noCountry": "No country found",
+    "numberLabel": "Mobile number",
+    "numberPlaceholder": "Mobile number",
+    "invalid": "The mobile number is not valid."
+  },
+  "roles": {
+    "admin": "System admin",
+    "manager": "Reception",
+    "user": "Patient",
+    "doctor": "Doctor",
+    "nurse": "Nurse",
+    "receptionist": "Receptionist",
+    "cashier": "Cashier",
+    "accountant": "Accountant"
+  },
+  "currency": {
+    "toman": "Toman",
+    "dollar": "Dollar"
+  },
+  "percent": "%",
+  "ui": {
+    "confirmDialog": {
+      "title": "Confirm action",
+      "confirm": "Confirm",
+      "body": "This action cannot be undone. Are you sure you want to continue?"
+    },
+    "modal": {
+      "close": "Close",
+      "closeWindow": "Close window"
+    },
+    "spinner": {
+      "loading": "Loading"
+    },
+    "emptyState": {
+      "title": "Nothing to show"
+    },
+    "errorState": {
+      "title": "Failed to load data"
+    },
+    "toast": {
+      "dismiss": "Dismiss notification"
+    },
+    "imageUpload": {
+      "select": "Select image",
+      "uploading": "Uploading…",
+      "delete": "Delete image",
+      "preview": "Preview",
+      "failed": "Image upload failed.",
+      "limitHint": "Max {{size}} KB · recommended {{width}}×{{height}} px",
+      "tooLarge": "Image is larger than {{size}} KB.",
+      "dimensions": "Image dimensions must be at most {{width}}×{{height}} px.",
+      "formats": "Formats: {{formats}}",
+      "maxSize": "Max size: {{size}} KB",
+      "dimensionsHint": "Max dimensions: {{width}}×{{height}} px"
+    },
+    "pagination": {
+      "showing": "Showing {{from}} to {{to}} of {{total}} items",
+      "aria": "Pagination",
+      "previous": "Previous page",
+      "next": "Next page"
+    },
+    "jalaliDate": {
+      "placeholder": "YYYY/MM/DD",
+      "open": "Open calendar",
+      "clear": "Clear date",
+      "time": "Time",
+      "previousMonth": "Previous month",
+      "nextMonth": "Next month",
+      "today": "Today",
+      "weekday0": "Sat",
+      "weekday1": "Sun",
+      "weekday2": "Mon",
+      "weekday3": "Tue",
+      "weekday4": "Wed",
+      "weekday5": "Thu",
+      "weekday6": "Fri"
+    }
+  },
+  "toasts": {
+    "loggedOut": "You have been signed out.",
+    "sessionExpired": "Your session has expired. Please sign in again."
+  },
+  "nav": {
+    "catalogs": "Catalogs",
+    "expos": "Expos",
+    "staffRoles": "Roles & menu"
+  }
+}

@@ -1,0 +1,28 @@
+{
+  "network": "Could not reach the server.",
+  "unauthorized": "Please sign in to continue.",
+  "forbidden": "You do not have the required access.",
+  "server": "Server error; please try again shortly.",
+  "notFound": "Nothing found.",
+  "unexpected": "An unexpected error occurred.",
+  "request": {
+    "canceled": "The request was canceled.",
+    "noSession": "Your session has expired.",
+    "expired": "Your session has expired. Please sign in again.",
+    "refreshFailed": "Failed to refresh the session.",
+    "network": "Could not reach the server. Check your network connection.",
+    "timeout": "No response from the server. The request timed out.",
+    "failed": "The request could not be completed."
+  },
+  "status": {
+    "badRequest": "The submitted data is not valid.",
+    "unauthorized": "Your session is not valid. Please sign in again.",
+    "forbidden": "You do not have access to this section.",
+    "notFound": "Nothing found.",
+    "conflict": "This record changed at the same time. Please reload the page.",
+    "tooManyRequests": "Too many requests. Please try again shortly.",
+    "unavailable": "The service is temporarily unavailable.",
+    "server": "Server error. Please try again later.",
+    "generic": "The request could not be completed."
+  }
+}

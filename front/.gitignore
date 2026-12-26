@@ -1,0 +1,33 @@
+node_modules/
+dist/
+dist-ssr/
+coverage/
+
+# متغیرهای محیطی محلی — نمونه‌ها (example) نگه داشته می‌شوند
+.env
+.env.local
+.env.*.local
+!.env.example
+!.env.development
+!.env.production
+
+# لاگ‌ها
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# ویرایشگر و سیستم‌عامل
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
+*.suo
+*.sw?
+
+# کش
+.eslintcache
+.vite/
+.preview/

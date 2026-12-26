@@ -1,0 +1,28 @@
+{
+  "default": "fa",
+  "fallback": "fa",
+  "items": {
+    "fa": {
+      "label": "Persian",
+      "nativeLabel": "فارسی",
+      "dir": "rtl",
+      "intl": "fa-IR",
+      "calendar": "persian",
+      "digits": "fa",
+      "currency": "IRR",
+      "font": "vazirmatn",
+      "status": "ready"
+    },
+    "en": {
+      "label": "English",
+      "nativeLabel": "English",
+      "dir": "ltr",
+      "intl": "en-US",
+      "calendar": "gregory",
+      "digits": "latn",
+      "currency": "USD",
+      "font": "system",
+      "status": "ready"
+    }
+  }
+}

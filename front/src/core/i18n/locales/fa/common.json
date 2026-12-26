@@ -1,0 +1,115 @@
+{
+  "app": {
+    "name": "کلینیک چندتخصصی",
+    "tagline": "نوبت‌دهی و پذیرش",
+    "title": "کلینیک چندتخصصی"
+  },
+  "actions": {
+    "save": "ذخیره",
+    "cancel": "انصراف",
+    "back": "بازگشت",
+    "retry": "تلاش دوباره",
+    "search": "جستجو",
+    "close": "بستن"
+  },
+  "states": {
+    "loading": "در حال بارگذاری…",
+    "empty": "موردی یافت نشد",
+    "error": "خطایی رخ داد"
+  },
+  "language": {
+    "label": "زبان",
+    "switch": "تغییر زبان"
+  },
+  "phone": {
+    "selectCountry": "انتخاب کشور",
+    "countryList": "فهرست کشورها",
+    "searchCountry": "جستجوی کشور یا پیش‌شماره…",
+    "noCountry": "کشوری یافت نشد",
+    "numberLabel": "شمارهٔ موبایل",
+    "numberPlaceholder": "شمارهٔ موبایل",
+    "invalid": "شمارهٔ موبایل معتبر نیست."
+  },
+  "roles": {
+    "admin": "مدیر سامانه",
+    "manager": "پذیرش / منشی",
+    "user": "بیمار",
+    "doctor": "پزشک",
+    "nurse": "پرستار",
+    "receptionist": "منشی / پذیرش",
+    "cashier": "صندوق‌دار",
+    "accountant": "حسابدار"
+  },
+  "currency": {
+    "toman": "تومان",
+    "dollar": "دلار"
+  },
+  "percent": "٪",
+  "ui": {
+    "confirmDialog": {
+      "title": "تأیید عملیات",
+      "confirm": "تأیید",
+      "body": "این عملیات قابل بازگشت نیست. آیا از انجام آن مطمئن هستید؟"
+    },
+    "modal": {
+      "close": "بستن",
+      "closeWindow": "بستن پنجره"
+    },
+    "spinner": {
+      "loading": "در حال بارگذاری"
+    },
+    "emptyState": {
+      "title": "موردی برای نمایش نیست"
+    },
+    "errorState": {
+      "title": "بارگذاری داده‌ها ناموفق بود"
+    },
+    "toast": {
+      "dismiss": "بستن اعلان"
+    },
+    "imageUpload": {
+      "select": "انتخاب تصویر",
+      "uploading": "در حال بارگذاری…",
+      "delete": "حذف تصویر",
+      "preview": "پیش‌نمایش",
+      "failed": "بارگذاری تصویر ناموفق بود.",
+      "limitHint": "حداکثر {{size}} کیلوبایت · ابعاد پیشنهادی {{width}}×{{height}} پیکسل",
+      "tooLarge": "حجم تصویر بیشتر از {{size}} کیلوبایت است.",
+      "dimensions": "ابعاد تصویر باید حداکثر {{width}}×{{height}} پیکسل باشد.",
+      "formats": "فرمت‌های مجاز: {{formats}}",
+      "maxSize": "حداکثر حجم: {{size}} کیلوبایت",
+      "dimensionsHint": "ابعاد مجاز: {{width}}×{{height}} پیکسل"
+    },
+    "pagination": {
+      "showing": "نمایش {{from}} تا {{to}} از {{total}} مورد",
+      "aria": "صفحه‌بندی",
+      "previous": "صفحهٔ قبل",
+      "next": "صفحهٔ بعد"
+    },
+    "jalaliDate": {
+      "placeholder": "۱۴۰۵/۰۲/۰۳",
+      "open": "باز کردن تقویم",
+      "clear": "پاک کردن تاریخ",
+      "time": "ساعت",
+      "previousMonth": "ماه قبل",
+      "nextMonth": "ماه بعد",
+      "today": "امروز",
+      "weekday0": "ش",
+      "weekday1": "ی",
+      "weekday2": "د",
+      "weekday3": "س",
+      "weekday4": "چ",
+      "weekday5": "پ",
+      "weekday6": "ج"
+    }
+  },
+  "toasts": {
+    "loggedOut": "از حساب کاربری خارج شدید.",
+    "sessionExpired": "نشست شما منقضی شد. لطفاً دوباره وارد شوید."
+  },
+  "nav": {
+    "catalogs": "کاتالوگ‌ها",
+    "expos": "نمایشگاه‌ها",
+    "staffRoles": "نقش‌ها و منو"
+  }
+}

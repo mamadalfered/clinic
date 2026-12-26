@@ -1,0 +1,18 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <RootNamespace>Clinic.Core</RootNamespace>
+    <AssemblyName>Clinic.Core</AssemblyName>
+  </PropertyGroup>
+
+  <!--
+    قاعدهٔ سخت: لایهٔ Core هیچ وابستگی بیرونی ندارد.
+    نه EF Core، نه ASP.NET Core، نه Serilog، نه هیچ بستهٔ NuGet.
+    اگر روزی مجبور شدی بسته‌ای اضافه کنی، یعنی چیزی که «دامنه» است
+    به «زیرساخت» نشت کرده است.
+  -->
+
+</Project>

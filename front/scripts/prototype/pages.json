@@ -1,0 +1,686 @@
+[
+ {
+  "route": "/",
+  "html": "home.html",
+  "component": "HomePage",
+  "title": "خانه"
+ },
+ {
+  "route": "/more",
+  "html": "more.html",
+  "component": "MorePage",
+  "title": "خدمات"
+ },
+ {
+  "route": "/search",
+  "html": "search.html",
+  "component": "SearchPage",
+  "title": "جستجو"
+ },
+ {
+  "route": "/notifications",
+  "html": "notifications.html",
+  "component": "NotificationsPage",
+  "title": "اعلان‌ها"
+ },
+ {
+  "route": "/about",
+  "html": "about.html",
+  "component": "AboutPage",
+  "title": "درباره ما"
+ },
+ {
+  "route": "/contact",
+  "html": "contact.html",
+  "component": "ContactPage",
+  "title": "تماس با ما"
+ },
+ {
+  "route": "/terms",
+  "html": "terms.html",
+  "component": "TermsPage",
+  "title": "قوانین و مقررات"
+ },
+ {
+  "route": "/privacy",
+  "html": "privacy.html",
+  "component": "PrivacyPage",
+  "title": "حریم خصوصی"
+ },
+ {
+  "route": "/faq",
+  "html": "faq.html",
+  "component": "FaqPage",
+  "title": "سوالات متداول"
+ },
+ {
+  "route": "/404",
+  "html": "404.html",
+  "component": "NotFoundPage",
+  "title": "صفحه پیدا نشد"
+ },
+ {
+  "route": "/news",
+  "html": "news-hub.html",
+  "component": "NewsHubPage",
+  "title": "خبرینو"
+ },
+ {
+  "route": "/news/article",
+  "html": "news/article.html",
+  "component": "NewsArticlePage",
+  "title": "مقاله"
+ },
+ {
+  "route": "/news/vip",
+  "html": "news/vip.html",
+  "component": "NewsVipPage",
+  "title": "خبرینو ویژه"
+ },
+ {
+  "route": "/news/cafe",
+  "html": "news/cafe.html",
+  "component": "NewsCafePage",
+  "title": "کافه خبر"
+ },
+ {
+  "route": "/news/news",
+  "html": "news/news.html",
+  "component": "NewsNewsPage",
+  "title": "اخبار"
+ },
+ {
+  "route": "/news/education",
+  "html": "news/education.html",
+  "component": "NewsEducationPage",
+  "title": "خبرینو آموزشی"
+ },
+ {
+  "route": "/news/continue",
+  "html": "news/continue.html",
+  "component": "NewsContinuePage",
+  "title": "ادامهٔ تماشا"
+ },
+ {
+  "route": "/education",
+  "html": "education.html",
+  "component": "EducationPage",
+  "title": "آموزش"
+ },
+ {
+  "route": "/companies",
+  "html": "companies.html",
+  "component": "CompaniesPage",
+  "title": "شرکت‌ها"
+ },
+ {
+  "route": "/company/1",
+  "html": "company-profile.html",
+  "component": "CompanyProfilePage",
+  "title": "پروفایل شرکت"
+ },
+ {
+  "route": "/livestocks",
+  "html": "livestock-farms.html",
+  "component": "LivestocksPage",
+  "title": "دامداری‌ها"
+ },
+ {
+  "route": "/livestock/1",
+  "html": "livestock-profile.html",
+  "component": "LivestockProfilePage",
+  "title": "پروفایل دامداری"
+ },
+ {
+  "route": "/expo",
+  "html": "exhibition.html",
+  "component": "ExpoPage",
+  "title": "نمایشگاه"
+ },
+ {
+  "route": "/expo/vip",
+  "html": "expo/vip.html",
+  "component": "ExpoVipPage",
+  "title": "نمایشگاه ویژه"
+ },
+ {
+  "route": "/product/1",
+  "html": "product.html",
+  "component": "ProductPage",
+  "title": "جزئیات محصول"
+ },
+ {
+  "route": "/services",
+  "html": "service-providers.html",
+  "component": "ServicesPage",
+  "title": "خدمات‌دهندگان"
+ },
+ {
+  "route": "/service/1",
+  "html": "services/detail.html",
+  "component": "ServiceDetailPage",
+  "title": "جزئیات خدمت"
+ },
+ {
+  "route": "/services/vet",
+  "html": "services/vet.html",
+  "component": "VetProfilePage",
+  "title": "پروفایل دامپزشک"
+ },
+ {
+  "route": "/services/consultant",
+  "html": "services/consultant.html",
+  "component": "ConsultantProfilePage",
+  "title": "پروفایل مشاور"
+ },
+ {
+  "route": "/jobs",
+  "html": "job-seekers.html",
+  "component": "JobsPage",
+  "title": "کارجویان"
+ },
+ {
+  "route": "/job-seeker/1",
+  "html": "jobs/detail.html",
+  "component": "JobSeekerProfilePage",
+  "title": "پروفایل کارجو"
+ },
+ {
+  "route": "/jobs/list",
+  "html": "jobs/list.html",
+  "component": "JobsListPage",
+  "title": "جستجوی شغل"
+ },
+ {
+  "route": "/jobs/apply",
+  "html": "jobs/apply.html",
+  "component": "JobApplyPage",
+  "title": "درخواست شغل"
+ },
+ {
+  "route": "/jobs/my",
+  "html": "jobs/my.html",
+  "component": "JobsMyPage",
+  "title": "درخواست‌های من"
+ },
+ {
+  "route": "/ads",
+  "html": "ads.html",
+  "component": "AdsPage",
+  "title": "آگهی‌ها"
+ },
+ {
+  "route": "/ads/1",
+  "html": "ad.html",
+  "component": "AdDetailPage",
+  "title": "جزئیات آگهی"
+ },
+ {
+  "route": "/ads/new",
+  "html": "ads/new.html",
+  "component": "AdNewPage",
+  "title": "ثبت آگهی"
+ },
+ {
+  "route": "/ads/my",
+  "html": "ads/my.html",
+  "component": "AdsMyPage",
+  "title": "آگهی‌های من"
+ },
+ {
+  "route": "/ads-request",
+  "html": "ads-request.html",
+  "component": "AdsRequestPage",
+  "title": "درخواست تبلیغات"
+ },
+ {
+  "route": "/checklist",
+  "html": "checklist/index.html",
+  "component": "ChecklistPage",
+  "title": "چک‌لیست"
+ },
+ {
+  "route": "/checklist/run",
+  "html": "checklist/run.html",
+  "component": "ChecklistRunPage",
+  "title": "اجرای چک‌لیست"
+ },
+ {
+  "route": "/checklist/result",
+  "html": "checklist/result.html",
+  "component": "ChecklistResultPage",
+  "title": "نتیجهٔ چک‌لیست"
+ },
+ {
+  "route": "/chat",
+  "html": "chat/index.html",
+  "component": "ChatListPage",
+  "title": "چت"
+ },
+ {
+  "route": "/chat/1",
+  "html": "chat/room.html",
+  "component": "ChatRoomPage",
+  "title": "اتاق گفتگو"
+ },
+ {
+  "route": "/plans",
+  "html": "plans.html",
+  "component": "PlansPage",
+  "title": "پلن‌ها"
+ },
+ {
+  "route": "/checkout",
+  "html": "checkout.html",
+  "component": "CheckoutPage",
+  "title": "پرداخت"
+ },
+ {
+  "route": "/order",
+  "html": "order.html",
+  "component": "OrderPage",
+  "title": "سفارش"
+ },
+ {
+  "route": "/booth",
+  "html": "booth.html",
+  "component": "BoothPage",
+  "title": "غرفه نمایشگاه"
+ },
+ {
+  "route": "/login",
+  "html": "login.html",
+  "component": "LoginPage",
+  "title": "ورود"
+ },
+ {
+  "route": "/complete-profile",
+  "html": "complete-profile.html",
+  "component": "CompleteProfilePage",
+  "title": "تکمیل پروفایل"
+ },
+ {
+  "route": "/profile",
+  "html": "profile/index.html",
+  "component": "ProfilePage",
+  "title": "پروفایل"
+ },
+ {
+  "route": "/profile/status",
+  "html": "profile/status.html",
+  "component": "ProfileStatusPage",
+  "title": "وضعیت حساب"
+ },
+ {
+  "route": "/profile/orders",
+  "html": "profile/orders.html",
+  "component": "ProfileOrdersPage",
+  "title": "سفارش‌های من"
+ },
+ {
+  "route": "/profile/messages",
+  "html": "profile/messages.html",
+  "component": "ProfileMessagesPage",
+  "title": "پیام‌ها"
+ },
+ {
+  "route": "/profile/checklists",
+  "html": "profile/checklists.html",
+  "component": "ProfileChecklistsPage",
+  "title": "چک‌لیست‌های من"
+ },
+ {
+  "route": "/profile/favorites",
+  "html": "profile/favorites.html",
+  "component": "ProfileFavoritesPage",
+  "title": "علاقه‌مندی‌ها"
+ },
+ {
+  "route": "/profile/settings",
+  "html": "profile/settings.html",
+  "component": "ProfileSettingsPage",
+  "title": "تنظیمات"
+ },
+ {
+  "route": "/profile/resume",
+  "html": "profile/resume.html",
+  "component": "ProfileResumePage",
+  "title": "رزومه"
+ },
+ {
+  "route": "/company/dashboard",
+  "html": "company/dashboard.html",
+  "component": "CompanyDashboardPage",
+  "title": "داشبورد شرکت"
+ },
+ {
+  "route": "/company/products",
+  "html": "company/products.html",
+  "component": "CompanyProductsPage",
+  "title": "محصولات شرکت"
+ },
+ {
+  "route": "/company/products/new",
+  "html": "company/products/new.html",
+  "component": "CompanyProductNewPage",
+  "title": "محصول جدید"
+ },
+ {
+  "route": "/company/checklists",
+  "html": "company/checklists.html",
+  "component": "CompanyChecklistsPage",
+  "title": "چک‌لیست‌های شرکت"
+ },
+ {
+  "route": "/company/requests",
+  "html": "company/requests.html",
+  "component": "CompanyRequestsPage",
+  "title": "درخواست‌های شرکت"
+ },
+ {
+  "route": "/company/quotes",
+  "html": "company/quotes.html",
+  "component": "CompanyQuotesPage",
+  "title": "استعلام قیمت"
+ },
+ {
+  "route": "/company/comments",
+  "html": "company/comments.html",
+  "component": "CompanyCommentsPage",
+  "title": "کامنت‌های شرکت"
+ },
+ {
+  "route": "/company/users",
+  "html": "company/users.html",
+  "component": "CompanyUsersPage",
+  "title": "کاربران شرکت"
+ },
+ {
+  "route": "/farm/dashboard",
+  "html": "farm/dashboard.html",
+  "component": "FarmDashboardPage",
+  "title": "داشبورد دامداری"
+ },
+ {
+  "route": "/farm/farms",
+  "html": "farm/farms.html",
+  "component": "FarmFarmsPage",
+  "title": "فارم‌ها"
+ },
+ {
+  "route": "/farm/users",
+  "html": "farm/users.html",
+  "component": "FarmUsersPage",
+  "title": "اعضای دامداری"
+ },
+ {
+  "route": "/farm/reports",
+  "html": "farm/reports.html",
+  "component": "FarmReportsPage",
+  "title": "گزارش‌ها"
+ },
+ {
+  "route": "/farm/vet-request",
+  "html": "farm/vet-request.html",
+  "component": "FarmVetRequestPage",
+  "title": "درخواست دامپزشک"
+ },
+ {
+  "route": "/farm/ads-new",
+  "html": "farm/ads-new.html",
+  "component": "FarmAdsNewPage",
+  "title": "ساخت آگهی"
+ },
+ {
+  "route": "/sv/dashboard",
+  "html": "sv/dashboard.html",
+  "component": "SvDashboardPage",
+  "title": "داشبورد خدمات"
+ },
+ {
+  "route": "/sv/requests",
+  "html": "sv/requests.html",
+  "component": "SvRequestsPage",
+  "title": "درخواست‌های خدمات"
+ },
+ {
+  "route": "/sv/profile",
+  "html": "sv/profile.html",
+  "component": "SvProfilePage",
+  "title": "پروفایل خدمات"
+ },
+ {
+  "route": "/sv/ratings",
+  "html": "sv/ratings.html",
+  "component": "SvRatingsPage",
+  "title": "امتیازات خدمات"
+ },
+ {
+  "route": "/vet/dashboard",
+  "html": "vet/dashboard.html",
+  "component": "VetDashboardPage",
+  "title": "داشبورد دامپزشک"
+ },
+ {
+  "route": "/vet/requests",
+  "html": "vet/requests.html",
+  "component": "VetRequestsPage",
+  "title": "درخواست‌های دامپزشک"
+ },
+ {
+  "route": "/vet/appointments",
+  "html": "vet/appointments.html",
+  "component": "VetAppointmentsPage",
+  "title": "نوبت‌های دامپزشک"
+ },
+ {
+  "route": "/vet/profile",
+  "html": "vet/profile.html",
+  "component": "VetProfilePage",
+  "title": "پروفایل دامپزشک (پنل)"
+ },
+ {
+  "route": "/vet/ratings",
+  "html": "vet/ratings.html",
+  "component": "VetRatingsPage",
+  "title": "امتیازات دامپزشک"
+ },
+ {
+  "route": "/consultant/dashboard",
+  "html": "consultant/dashboard.html",
+  "component": "ConsultantDashboardPage",
+  "title": "داشبورد مشاور"
+ },
+ {
+  "route": "/consultant/requests",
+  "html": "consultant/requests.html",
+  "component": "ConsultantRequestsPage",
+  "title": "درخواست‌های مشاوره"
+ },
+ {
+  "route": "/consultant/appointments",
+  "html": "consultant/appointments.html",
+  "component": "ConsultantAppointmentsPage",
+  "title": "جلسات مشاوره"
+ },
+ {
+  "route": "/consultant/profile",
+  "html": "consultant/profile.html",
+  "component": "ConsultantProfilePage",
+  "title": "پروفایل مشاور (پنل)"
+ },
+ {
+  "route": "/consultant/ratings",
+  "html": "consultant/ratings.html",
+  "component": "ConsultantRatingsPage",
+  "title": "امتیازات مشاور"
+ },
+ {
+  "route": "/seller/dashboard",
+  "html": "seller/dashboard.html",
+  "component": "SellerDashboardPage",
+  "title": "داشبورد فروشنده"
+ },
+ {
+  "route": "/seller/products",
+  "html": "seller/products.html",
+  "component": "SellerProductsPage",
+  "title": "محصولات فروشنده"
+ },
+ {
+  "route": "/seller/products/new",
+  "html": "seller/products/new.html",
+  "component": "SellerProductNewPage",
+  "title": "محصول جدید فروشنده"
+ },
+ {
+  "route": "/seller/orders",
+  "html": "seller/orders.html",
+  "component": "SellerOrdersPage",
+  "title": "سفارش‌های فروشنده"
+ },
+ {
+  "route": "/seller/messages",
+  "html": "seller/messages.html",
+  "component": "SellerMessagesPage",
+  "title": "پیام‌های فروشنده"
+ },
+ {
+  "route": "/seller/profile",
+  "html": "seller/profile.html",
+  "component": "SellerProfilePage",
+  "title": "پروفایل فروشگاه"
+ },
+ {
+  "route": "/jobseeker/dashboard",
+  "html": "jobseeker/dashboard.html",
+  "component": "JobseekerDashboardPage",
+  "title": "داشبورد کارجو"
+ },
+ {
+  "route": "/jobseeker/applications",
+  "html": "jobseeker/applications.html",
+  "component": "JobseekerApplicationsPage",
+  "title": "درخواست‌های کارجو"
+ },
+ {
+  "route": "/jobseeker/saved",
+  "html": "jobseeker/saved.html",
+  "component": "JobseekerSavedPage",
+  "title": "شغل‌های ذخیره‌شده"
+ },
+ {
+  "route": "/jobseeker/resume",
+  "html": "jobseeker/resume.html",
+  "component": "JobseekerResumePage",
+  "title": "رزومهٔ کارجو"
+ },
+ {
+  "route": "/admin",
+  "html": "superadmin.html",
+  "component": "AdminDashboardPage",
+  "title": "داشبورد سوپرادمین"
+ },
+ {
+  "route": "/admin/pending",
+  "html": "admin/pending.html",
+  "component": "AdminPendingPage",
+  "title": "در انتظار تأیید"
+ },
+ {
+  "route": "/admin/companies",
+  "html": "admin/companies.html",
+  "component": "AdminCompaniesPage",
+  "title": "مدیریت شرکت‌ها"
+ },
+ {
+  "route": "/admin/livestocks",
+  "html": "admin/livestocks.html",
+  "component": "AdminLivestocksPage",
+  "title": "مدیریت دامداری‌ها"
+ },
+ {
+  "route": "/admin/services",
+  "html": "admin/services.html",
+  "component": "AdminServicesPage",
+  "title": "مدیریت خدمات‌دهندگان"
+ },
+ {
+  "route": "/admin/jobs",
+  "html": "admin/jobs.html",
+  "component": "AdminJobsPage",
+  "title": "مدیریت کارجویان"
+ },
+ {
+  "route": "/admin/users",
+  "html": "admin/users.html",
+  "component": "AdminUsersPage",
+  "title": "مدیریت کاربران"
+ },
+ {
+  "route": "/admin/finance",
+  "html": "admin/finance.html",
+  "component": "AdminFinancePage",
+  "title": "مدیریت مالی"
+ },
+ {
+  "route": "/admin/plans",
+  "html": "admin/plans.html",
+  "component": "AdminPlansPage",
+  "title": "پلن‌ها و اشتراک"
+ },
+ {
+  "route": "/admin/invoices",
+  "html": "admin/invoices.html",
+  "component": "AdminInvoicesPage",
+  "title": "فاکتورها"
+ },
+ {
+  "route": "/admin/tickets",
+  "html": "admin/tickets.html",
+  "component": "AdminTicketsPage",
+  "title": "تیکت‌ها"
+ },
+ {
+  "route": "/admin/complaints",
+  "html": "admin/complaints.html",
+  "component": "AdminComplaintsPage",
+  "title": "شکایات"
+ },
+ {
+  "route": "/admin/news",
+  "html": "admin/news.html",
+  "component": "AdminNewsPage",
+  "title": "محتوای خبرینو"
+ },
+ {
+  "route": "/admin/ads",
+  "html": "admin/ads.html",
+  "component": "AdminAdsPage",
+  "title": "تبلیغات"
+ },
+ {
+  "route": "/admin/docs",
+  "html": "admin/docs.html",
+  "component": "AdminDocsPage",
+  "title": "مستندات سایت"
+ },
+ {
+  "route": "/admin/security",
+  "html": "admin/security.html",
+  "component": "AdminSecurityPage",
+  "title": "امنیت و IAM"
+ },
+ {
+  "route": "/admin/audit",
+  "html": "admin/audit.html",
+  "component": "AdminAuditPage",
+  "title": "Audit Log"
+ },
+ {
+  "route": "/admin/reports",
+  "html": "admin/reports.html",
+  "component": "AdminReportsPage",
+  "title": "گزارش‌گیری"
+ }
+]
